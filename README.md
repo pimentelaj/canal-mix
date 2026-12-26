@@ -1,6 +1,6 @@
 # Canal Mix
 
-[Find a team](TEAMS.md) · [Three-day game board](GAMES.md) · [Browse the channel guide](GUIDE.md) · [Refresh status](https://github.com/pimentelaj/canal-mix/actions/workflows/refresh.yml)
+[Recent series](WATCH.md) · [Recent movies](CINEMA.md) · [Find a team](TEAMS.md) · [Three-day game board](GAMES.md) · [Browse the channel guide](GUIDE.md) · [Refresh status](https://github.com/pimentelaj/canal-mix/actions/workflows/refresh.yml)
 
 **One playlist for live television, sports and on-demand viewing.** Copy this entire URL into your player, not the GitHub page address:
 
@@ -19,7 +19,11 @@ https://raw.githubusercontent.com/pimentelaj/canal-mix/main/tv.m3u
 | 01 Dominican Republic · 02 Colombia | Local television, news and music |
 | 03 Sports - … | Separate groups for NFL coverage, soccer, golf, motorsports, combat, bowling, lacrosse, outdoors, news and multisport |
 | 04 Movies Live · 05 Series Live | Scheduled programming. Tune in to what is playing now. |
-| 06 Movies on Demand · 07 Shows on Demand | Selected classic films, open shorts and individual TV episodes. Start a title when you want. |
+| 06 Movies on Demand | Films with a listed runtime of at least 40 minutes |
+| 06 Shorts on Demand | Short films under 40 minutes, including open animation |
+| 06 Silent Films on Demand | Films of any length with no audio track. The title also says “Silent - no audio.” |
+| 07 Recent Episodes on Demand | Recent news and technology programs, newest first |
+| 07 Shows on Demand | Classic TV episodes, including numbered Sherlock Holmes (1954) files |
 | 08 United States · remaining countries A–Z | Other stations grouped by origin, not viewing location |
 
 Each channel appears once. Sports take priority over other genres, then movies, then series, then country. All eligible sports entries are included, but not every game or subscription network. For example, NFL Channel has replays and coverage, not live NFL games.[3] [PGA TOUR's free viewing options](https://www.pgatour.com/products/fast-channels) and [FIFA+ on DAZN](https://www.dazn.com/en-US/help/articles/36059662270877-fifa-is-now-on-dazn) are separate provider options, not promises of live rights in this playlist.[4][5]
@@ -34,12 +38,17 @@ Each channel appears once. Sports take priority over other genres, then movies, 
 
 Lit supports on-demand media from playlists.[2] Some players show the files under groups rather than a separate library. The playlist does not supply an in-app program schedule or guarantee artwork, episode matching, full seasons or 24-hour availability.
 
+**Looking for a new series?** Open [Recent series](WATCH.md) for series and season premieres or the latest episode of a returning show. The guide filters U.S. and international web schedules to English and Spanish and uses the past 14 Eastern dates. The title opens the TVmaze episode listing; where available, a linked network opens a provider page. Check local access there. The filtered schedule is shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).[16]
+
+**Looking for a new movie?** [Recent movies](CINEMA.md) lists films dated within the past 180 days in selected U.S. Apple charts. These listings may require a rental or purchase.[17] Neither browser guide adds subscription programs, store pages or trailers as playable entries. A listed date is not proof of availability in your region.
+
 ## Change the mix
 
-Edit the inputs, **not** `tv.m3u`, `GUIDE.md` or `GAMES.md`. The playlist and channel guide are published together. If a schedule source is unavailable, the game board keeps its previous dates.
+Edit the inputs, **not** `tv.m3u`, `recent.json`, `GUIDE.md`, `GAMES.md`, `WATCH.md` or `CINEMA.md`. The playlist and channel guide are published together. If a schedule source is unavailable, the game board keeps its previous dates.
 
 - [`picks.json`](picks.json) — selected live feeds. Copy an entry and supply its public broadcaster page, exact HTTPS HLS URL, station ID, country, language and group (`country`, `sports`, `movies` or `series`). `via: iptv` requires the exact ID and URL to remain in the iptv-org index. `via: publisher` is for a reviewed, direct publisher feed. Check that it plays without a login or special headers first.
-- [`library.json`](library.json) — selected Internet Archive files and Blender Foundation shorts. Archive entries must still match the upstream URL, identifier, type, duration rules and public-domain/CC0 label. Title labels are editable. For shorts, retain the creator page and attribution.
+- [`library.json`](library.json) — selected Internet Archive files and Blender Foundation shorts. Archive entries must still match the upstream URL, identifier, type, duration rules and public-domain/CC0 label. `reviewed_seconds` and `reviewed_label` pin newly checked movie editions. The `holmes` collection has multiple numbered files for one upstream listing; retain the exact source spelling and collection order when adding episodes. Existing episode 1 and episode 23 use their own files. For open shorts, retain the creator page and attribution.[24]
+- [`recent.py`](recent.py) — public, noncommercial video feeds only. The dated snapshot in `recent.json` is automatically rebuilt. A candidate must have an approved feed, episode page, publication date and MP4 path. Use the original enclosure without changing tracking paths or removing ads. Never add a private podcast or Club TWiT feed.[14][15]
 - [`config.json`](config.json) — set minimum input and output counts and exclude channels by station ID (before `@`) or full feed ID. Removing a pick does not block automatic discovery; use `exclude_ids` to keep it out. To change the order or labels, edit `GROUPS` in [`mix.py`](mix.py) and update the corresponding minimums and tests.
 
 **This repository is public.** Never add account playlists, private or signed links, cookies, passwords or keys. Use a broadcaster's own service if a feed requires sign-in, payment or regional access.
@@ -50,21 +59,28 @@ Edit the inputs, **not** `tv.m3u`, `GUIDE.md` or `GAMES.md`. The playlist and ch
 
 ```sh
 python -m unittest -v
+python recent.py
 python mix.py
 python games.py
+python watch.py
 ```
 
-For the playlist, a failed download, invalid input, stale station report, missing group minimum, duplicate output ID or loss of more than 15% of the entries stops publication. The previous GitHub files remain available. Inspect the failing run before lowering limits. Scheduled times can vary; the workflow status shows the most recent run.
+For the playlist, a failed download, invalid input, stale station report, missing group minimum, duplicate output ID or loss of more than 15% of total entries or live stations stops publication. The previous GitHub files remain available. Inspect the failing run before lowering limits. Scheduled times can vary; the workflow status shows the most recent run.
 
 `games.py` separately reads daily public ESPN scoreboards. It checks the league and date, converts to Eastern time, and keeps the old dated board if a schedule source fails. A sports-data outage need not stop a good TV refresh. The team directory links to external schedules and is maintained separately. `sports.py` assigns known station IDs to sports groups; new sports stations appear under Multisport until categorized. To build the board locally you need the America/New_York time-zone database (install the Python `tzdata` package if absent).
 
-The job downloads listings, not video. It uses upstream health reports for the automatic live lineup. It does **not** replay every feed or recheck every manual selection daily. Availability can vary by device, location and time. No video is stored, relayed or re-encoded here.
+The job reads directories and requests a small byte range to check the file type of new episode URLs. It does not download full episodes. New or changed files must pass the MP4 header check. This is not a playback test. Only episodes in the latest 42 Eastern dates can appear in the recent group; a publisher may list fewer. On a failed episode refresh the job keeps the previous snapshot, still applying the date cutoff. The two external release guides keep their last dates on a failed listing refresh. Check the run summary for warnings.
+
+The live selection is independent of the release guides. It uses upstream health reports for the automatic live lineup. It does **not** replay every feed or recheck every manual selection daily. Availability can vary by device, location and time. No video is stored, relayed or re-encoded here.
 
 ### Where the listings come from
 
 - [Nexonic IPTV](https://github.com/nexonic-technologies/nexonic-iptv) — [station report](https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/reports/channels.json) and selected records from the [film](https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/vod/movies.m3u) and [series](https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/vod/series.m3u) catalogs. [Data: CC0](https://github.com/nexonic-technologies/nexonic-iptv/blob/main/data/LICENSE). We use the [evidence-bearing tier](https://github.com/nexonic-technologies/nexonic-iptv/blob/main/docs/SOURCE_POLICY.md), including automated domain matches, not the general community list. Automated matches are not individual rights reviews.[6][7]
 - [iptv-org/iptv](https://github.com/iptv-org/iptv) — [global playlist](https://iptv-org.github.io/iptv/index.m3u) for matching approved selections and excluding flagged URLs. [iptv-org/database](https://github.com/iptv-org/database) — countries, station metadata, categories and blocklist. [Playlist license](https://github.com/iptv-org/iptv/blob/master/LICENSE) · [Database license](https://github.com/iptv-org/database/blob/master/LICENSE).[8][9]
 - Direct publisher pages, including sports and regional news, are linked by title in the [guide](GUIDE.md). Internet Archive license labels are contributor-supplied metadata, not an independent rights determination. Blender Foundation open films link to the unmodified published files; the guide credits the source and its license label for each work.
+- [TWiT.tv](https://twit.tv) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) and [Democracy Now!](https://www.democracynow.org) · [CC BY-NC-ND 3.0 US](https://creativecommons.org/licenses/by-nc-nd/3.0/us/). Full public video episodes are linked without modification. This is an independent, unofficial, noncommercial playlist, not an affiliated app or a subscription service.[14][15]
+- Additional open shorts: **Sintel** © Blender Foundation · [durian.blender.org](https://durian.blender.org/), **Elephants Dream** © 2006 Blender Foundation · [blender.org](https://www.blender.org/) and **Tears of Steel** © Blender Foundation · [tearsofsteel.org](https://www.tearsofsteel.org/). The original releases include credits. Respectively [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) and [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).[18][19][20]
+- The archival selection focuses on early releases and cross-references later titles with public-domain catalogs. The U.S. status of a historical work does not establish the status of every version, score or restoration. Omit uncertain editions and check rights before reuse.[21][22][23]
 
 Directory licenses do not transfer rights to broadcasts, films, trademarks or logos. Respect each source's terms. To report a broken or inappropriate listing or request removal, [open an issue](https://github.com/pimentelaj/canal-mix/issues) with the title and public source page. Do not post private URLs.
 
@@ -83,3 +99,14 @@ Directory licenses do not transfer rights to broadcasts, films, trademarks or lo
 [11] https://litiptv.com/guides/how-to-organize-iptv-channels — Lit IPTV · Channel groups
 [12] https://www.nfl.com/ways-to-watch/team-schedule — NFL · Team schedules and viewing options
 [13] https://www.espn.com/where-to-watch — ESPN · Listings by league and network
+[14] https://twit.tv/about/license — TWiT.tv · Public show licensing
+[15] https://www.democracynow.org/education/resources — Democracy Now! · Noncommercial reuse
+[16] https://www.tvmaze.com/api — TVmaze · Schedule API and attribution
+[17] https://itunes.apple.com/us/rss/topmovies/limit=200/json — Apple · U.S. movie charts
+[18] https://durian.blender.org/sharing — Blender Foundation · Sintel licensing and attribution
+[19] https://orange.blender.org/blog/creative-commons-license-2 — Blender Foundation · Elephants Dream license
+[20] https://video.blender.org/api/v1/videos/8533ea43-4271-4a57-9694-e9d0b35e1aa1 — Blender Foundation · Tears of Steel release notes
+[21] https://blogs.loc.gov/copyright/2025/12/lifecycle-of-copyright-1930-works-in-the-public-domain — Library of Congress · 1930 works and U.S. public domain
+[22] https://commons.wikimedia.org/wiki/User:Spinster/WikiFlix/All — Wikimedia Commons · WikiFlix directory
+[23] https://en.wikipedia.org/wiki/List_of_films_in_the_public_domain_in_the_United_States — U.S. public domain films · Additional references
+[24] https://archive.org/details/SherlockHolmes1954 — Sherlock Holmes (1954) · Collection

@@ -11,8 +11,10 @@ from datetime import datetime, timedelta, timezone
 from itertools import chain
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from urllib.parse import quote
 from urllib.request import urlopen
 
+import recent
 import sports
 
 INFO = re.compile(r'^#EXTINF:(-?\d+)((?:[^",]|"[^"]*")*),(.*)$')
@@ -170,6 +172,8 @@ def on_demand(archive, shorts, catalogue):
             or info.get("x-licence") not in ("Public Domain Mark 1.0", "CC0 1.0")
             or info.get("x-source") != evidence
             or not 0 < info.get("duration", 0) < 86400
+            or pick.get("reviewed_label", info["x-licence"]) != info["x-licence"]
+            or abs(pick.get("reviewed_seconds", info["duration"]) - info["duration"]) > 3
         ):
             continue
         yield dict(
@@ -196,13 +200,49 @@ def on_demand(archive, shorts, catalogue):
             )
 
 
+def season_rows(season, index):
+    """This reviewed collection has one upstream record but one distinct file per episode."""
+    if not season:
+        return
+    key = "SherlockHolmes1954"
+    anchor = season["anchor"]
+    seed = {"id": key, "url": anchor, "type": "series", "name": "Sherlock Holmes (1954)"}
+    root = next(on_demand([seed], [], index), None)
+    if not root:
+        return
+    seen = set()
+    for ep in season["episodes"]:
+        n, title, seconds = ep["number"], ep["title"], ep["duration"]
+        if (
+            not 1 <= n <= 39
+            or n in seen
+            or not 1450 <= seconds <= 1750
+            or not re.fullmatch(r"[A-Za-z0-9 .',()!_-]{1,112}", title)
+        ):
+            continue
+        file = quote(f"Sherlock Holmes {n:02} {title}.mp4", safe="")
+        url = f"https://archive.org/download/{key}/{file}"
+        if public_media(url):
+            seen.add(n)
+            yield dict(
+                root,
+                id=f"ia.{key}.s01e{n:02}",
+                url=url,
+                duration=seconds,
+                name=f"Sherlock Holmes (1954) S01E{n:02} - {title}",
+            )
+
+
 GROUPS = {
     "DO": "01 Dominican Republic",
     "CO": "02 Colombia",
     "movies": "04 Movies Live",
     "series": "05 Series Live",
     "film": "06 Movies on Demand",
+    "short": "06 Shorts on Demand",
+    "silent": "06 Silent Films on Demand",
     "episode": "07 Shows on Demand",
+    "recent": "07 Recent Episodes on Demand",
     "US": "08 United States",
 }
 ORIGIN = {
@@ -210,6 +250,8 @@ ORIGIN = {
     "iptv": "iptv-org",
     "publisher": "Broadcaster",
     "archive": "Internet Archive",
+    "twit": "TWiT.tv",
+    "democracy": "Democracy Now!",
     "blender": "Blender Foundation",
 }
 
@@ -236,6 +278,13 @@ def render(rows, countries):
             group = sports.section(r["id"])
         elif r["group"] == "country":
             group = GROUPS.get(cc, countries.get(cc))
+        elif r["group"] == "episode" and r["via"] in {"twit", "democracy"}:
+            group = GROUPS["recent"]
+        elif r["group"] == "film":
+            shelf = r.get("shelf", "film")
+            if shelf not in ("film", "short", "silent"):
+                raise ValueError("Unknown movie category")
+            group = GROUPS[shelf]
         else:
             group = GROUPS[r["group"]]
         if not group or (r["duration"] == -1 and cc not in countries):
@@ -254,6 +303,7 @@ def render(rows, countries):
         ),
         "",
         (
+            "[New releases](WATCH.md) · [More films](CINEMA.md) · "
             "[Pick a team](TEAMS.md) · [Game board](GAMES.md) · [Setup and sources](README.md) · "
             "[Open the M3U](https://raw.githubusercontent.com/pimentelaj/canal-mix/main/tv.m3u)"
         ),
@@ -271,8 +321,13 @@ def render(rows, countries):
             "| Title | Origin / runtime | Source |",
             "|---|---|---|",
         ]
-        for r in sorted(items, key=lambda t: (t["name"].casefold(), t["id"])):
+        ordered = sorted(items, key=lambda t: (t["name"].casefold(), t["id"]))
+        if group == GROUPS["recent"]:
+            ordered.sort(key=lambda t: t["date"], reverse=True)
+        for r in ordered:
             key, title, seconds = r["id"], clean(r["name"]), r["duration"]
+            if r.get("shelf") == "silent":
+                title += " [Silent - no audio]"
             cc, lang = r.get("country", ""), clean(r.get("language", ""))
             attrs = {
                 "tvg-id": key,
@@ -326,6 +381,8 @@ def quality_gate(text, previous, floors):
             raise ValueError(f"{field}: {counts[field]} below required {minimum}")
     if previous and len(entries) * 100 < previous.count("#EXTINF:") * 85:
         raise ValueError("Refusing to remove over 15% of the previous playlist")
+    if previous and counts["live"] * 100 < previous.count("#EXTINF:-1 ") * 85:
+        raise ValueError("Refusing to remove over 15% of live stations")
     return counts
 
 
@@ -365,7 +422,9 @@ def assemble(inputs, config, picks, library, previous, now):
         chain(picks, official(data["nexonic"])), data["iptv"], data["channels"], blocked, restricted
     )
     library_rows = on_demand(library["archive"], library["shorts"], data["movies"] | data["series"])
-    text, guide = render(chain(live_rows, library_rows), countries)
+    added_episodes = season_rows(library.get("holmes"), data["series"])
+    new_episodes = recent.current(library.get("recent", []), now)
+    text, guide = render(chain(live_rows, library_rows, added_episodes, new_episodes), countries)
     return text, guide, quality_gate(text, previous, config["minimum"])
 
 
@@ -408,11 +467,14 @@ def refresh(root, fetch=download):
     previous = output.read_text(encoding="utf-8") if output.exists() else None
     with ThreadPoolExecutor(max_workers=3) as pool:
         data = dict(zip(SOURCES, pool.map(fetch, SOURCES.values())))
+    library = settings("library")
+    if (root / "recent.json").exists():
+        library["recent"] = settings("recent")
     playlist, guide, counts = assemble(
         data,
         settings("config"),
         settings("picks"),
-        settings("library"),
+        library,
         previous,
         datetime.now(timezone.utc),
     )

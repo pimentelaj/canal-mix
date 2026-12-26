@@ -2,12 +2,15 @@
   "minimum": {
     "countries": 75,
     "live": 410,
+    "sports": 22,
+    "on_demand": 367,
     "01 Dominican Republic": 7,
     "02 Colombia": 8,
-    "sports": 22,
     "04 Movies Live": 10,
     "05 Series Live": 12,
-    "06 Movies on Demand": 22,
+    "06 Movies on Demand": 222,
+    "06 Shorts on Demand": 72,
+    "06 Silent Films on Demand": 48,
     "07 Shows on Demand": 24,
     "08 United States": 40
   },
