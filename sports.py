@@ -41,8 +41,3 @@ SPORT = {
 def section(feed_id):
     """Keep new or mixed sports stations visible without assigning them to a league."""
     return SPORT.get(feed_id.partition("@")[0], "Mixed events")
-
-
-def sort_key(group):
-    """Sort after the two priority regions, without displaying a prefix in Lit."""
-    return f"03.{ORDER.index(group):02}" if group in ORDER else group

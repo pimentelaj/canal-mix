@@ -68,8 +68,8 @@ class SportsTests(unittest.TestCase):
         text, guide = mix.render(feeds, {"US": "United States"})
         items = list(mix.parse_m3u(text).values())
         groups = [row["group-title"] for row in items]
-        self.assertEqual(groups, ["NFL", "GOLF", "Soccer", "04 United States"])
-        self.assertEqual(items[0]["tvg-name"], "NFL Channel - News & Replays")
+        self.assertEqual(groups, ["United States", "NFL", "GOLF", "Soccer"])
+        self.assertEqual(items[1]["tvg-name"], "NFL Channel - News & Replays")
         self.assertNotIn("NBA", groups)
         self.assertNotIn("MLB", groups)
         self.assertEqual(mix.quality_gate(text, None, {"sports": 3})["sports"], 3)

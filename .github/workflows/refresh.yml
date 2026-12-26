@@ -11,6 +11,9 @@ on:
       - test_mix.py
       - wepa.py
       - test_wepa.py
+      - world.py
+      - stations.json
+      - test_countries.py
       - test_publication.py
       - test_teams.cjs
       - localtv.py
@@ -79,7 +82,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git add -- tv.m3u GUIDE.md GAMES.md fixtures.json recent.json WATCH.md CINEMA.md
+          git add -- tv.m3u GUIDE.md GAMES.md fixtures.json websites.json recent.json WATCH.md CINEMA.md
           git diff --cached --check
           if git diff --cached --quiet; then
             echo 'No listing changes.' >> "$GITHUB_STEP_SUMMARY"
@@ -87,6 +90,6 @@ jobs:
           fi
           git -c user.name='github-actions[bot]' \
               -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-              commit -m 'Refresh WEPA listings' -- tv.m3u GUIDE.md GAMES.md fixtures.json recent.json WATCH.md CINEMA.md
+              commit -m 'Refresh WEPA listings' -- tv.m3u GUIDE.md GAMES.md fixtures.json websites.json recent.json WATCH.md CINEMA.md
           git push origin HEAD:refs/heads/main
           echo 'Published validated changes.' >> "$GITHUB_STEP_SUMMARY"

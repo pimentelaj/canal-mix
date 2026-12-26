@@ -56,11 +56,13 @@ class WepaTests(unittest.TestCase):
         self.assertEqual(
             labels,
             [
-                "01 Dominican Republic",
-                "02 Colombia",
+                "Dominican Republic",
+                "Colombia",
+                "United States",
+                "France",
+                "Italy",
                 "NFL",
                 "GOLF",
-                "04 United States",
                 "05.01 Live movie channels",
                 "05.02 Live series channels",
                 "06.01 Features - 1960s on Demand",
@@ -71,10 +73,10 @@ class WepaTests(unittest.TestCase):
                 "07.03 Dragnet on Demand",
                 "08.01 News on Demand",
                 "08.02 Technology on Demand",
-                "09.04 World TV - Europe",
             ],
         )
-        self.assertEqual([e["tvg-id"] for e in entries], [r["id"] for r in rows])
+        expected = rows[:2] + [rows[4]] + rows[-2:] + rows[2:4] + rows[5:-2]
+        self.assertEqual([e["tvg-id"] for e in entries], [r["id"] for r in expected])
         self.assertEqual(labels, re.findall(r"^## (.+) \(\d+\)$", guide, re.MULTILINE))
         self.assertEqual((text, guide), mix.render(rows, countries))
         self.assertTrue(guide.startswith("# WEPA"))

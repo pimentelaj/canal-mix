@@ -17,6 +17,7 @@ from urllib.request import urlopen
 import recent
 import sports
 import wepa
+import world
 
 INFO = re.compile(r'^#EXTINF:(-?\d+)((?:[^",]|"[^"]*")*),(.*)$')
 ATTR = re.compile(r'([\w-]+)="([^"]*)"')
@@ -79,10 +80,16 @@ def public_media(url):
     """Only accept plain HTTPS media paths. No credentials, query strings or options."""
     if not isinstance(url, str) or len(url) > 600:
         return False
-    m = re.fullmatch(r"https://([A-Za-z0-9.-]+)(?::443)?/([A-Za-z0-9._~()+%:,/-]+\.(?:mp4|m3u8))", url)
+    m = re.fullmatch(
+        r"https://([A-Za-z0-9.-]+)(?::([0-9]{1,5}))?/([A-Za-z0-9._~()+%:,/-]+\.(?:mp4|m3u8))", url
+    )
     if not m or not PUBLIC_NAME.fullmatch(m[1]):
         return False
-    host, path = m[1].lower(), m[2]
+    host, port, path = m[1].lower(), m[2], m[3]
+    if port not in (None, "443") and (
+        f"{host}:{port}" not in world.HLS_HOSTS or not path.endswith(".m3u8")
+    ):
+        return False
     if any(host == s or host.endswith("." + s) for s in SKIP_DOMAINS):
         return False
     if "%" in path and (
@@ -124,7 +131,7 @@ def official(records):
 
 def live(records, directory, meta, blocked, restricted):
     """Reviewed selections come first. Ignore unreviewed changes to an indexed feed."""
-    seen, ids, names = set(), set(), set()
+    seen, ids, names, stations = set(), set(), set(), set()
     for row in records:
         key, url = row["id"], row["url"]
         base = key.partition("@")[0]
@@ -133,10 +140,12 @@ def live(records, directory, meta, blocked, restricted):
             base in blocked
             or key in blocked
             or url in restricted
+            or row.get("origin") in restricted
+            or (row.get("additional") and base in stations)
             or not public_media(url)
             or not url.endswith(".m3u8")
             or not row.get("evidence")
-            or row["via"] not in {"iptv", "publisher", "nexonic"}
+            or (row["via"] not in {"iptv", "publisher", "nexonic"} and row["via"] not in world.CREDIT)
         ):
             continue
         if row["via"] == "iptv" and (not station or directory.get(url, {}).get("tvg-id") != key):
@@ -150,10 +159,14 @@ def live(records, directory, meta, blocked, restricted):
             continue
         seen.add(url)
         ids.add(key)
+        stations.add(base)
         names.add(name)
         tags = set(station["categories"].split(";")) if station else set()
         tags.add(row["group"])
-        group = next((tag for tag in THEMES if tag in tags), "country")
+        # An added local station is filed in its country, also when it shows films.
+        group = (
+            "country" if row.get("additional") else next((tag for tag in THEMES if tag in tags), "country")
+        )
         yield dict(row, group=group, duration=-1)
 
 
@@ -235,6 +248,7 @@ def season_rows(season, index):
 
 
 ORIGIN = {
+    **world.CREDIT,
     "nexonic": "Nexonic",
     "iptv": "iptv-org",
     "publisher": "Broadcaster",
@@ -263,7 +277,7 @@ def render(rows, countries):
             continue
         used.add(link)
         cc = r.get("country", "")
-        group = wepa.group_for(r)
+        group = wepa.group_for(r, countries)
         if not group or (r["duration"] == -1 and cc not in countries):
             raise ValueError("Missing country or group")
         groups[clean(group)].append(r)
@@ -291,7 +305,9 @@ def render(rows, countries):
         ),
         "",
     ]
-    for group in sorted(groups, key=sports.sort_key):
+    if any(t["via"] == "doubo" for g in groups.values() for t in g):
+        guide += [world.ATTRIBUTION, ""]
+    for group in sorted(groups, key=wepa.group_order):
         items = groups[group]
         guide += [
             f"## {group} ({len(items)})",
@@ -311,6 +327,13 @@ def render(rows, countries):
                 "tvg-language": lang,
                 "group-title": group,
             }
+            if r.get("limited"):
+                attrs["x-schedule"] = "part-time"
+            if r["via"] == "doubo":
+                attrs["x-credit"] = (
+                    "Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists "
+                    "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted"
+                )
             if seconds > 0:
                 attrs["tvg-type"] = "movie" if r["group"] == "film" else "series"
             tags = " ".join(f'{k}="{clean(v)}"' for k, v in attrs.items() if v)
@@ -393,13 +416,21 @@ def assemble(inputs, config, picks, library, previous, now):
         "movies": parse_m3u(inputs["movies"]),
         "series": parse_m3u(inputs["series"]),
     }
+    if config.get("world"):
+        for key in ("verified", "doubo"):
+            data[key] = parse_m3u(inputs[key], restricted)
     for key, rows in data.items():
         if len(rows) < config["input_minimum"][key]:
             raise ValueError(f"Incomplete input: {key}")
     countries = {code: v["name"] for code, v in data["countries"].items()}
     blocked = set(data["blocked"]).union(config["exclude_ids"])
+    more = ()
+    if config.get("world"):
+        more = world.additions(
+            library["stations"], data["iptv"], data["verified"], data["doubo"], data["channels"]
+        )
     live_rows = live(
-        chain(picks, official(data["nexonic"])), data["iptv"], data["channels"], blocked, restricted
+        chain(picks, official(data["nexonic"]), more), data["iptv"], data["channels"], blocked, restricted
     )
     library_rows = on_demand(library["archive"], library["shorts"], data["movies"] | data["series"])
     added_episodes = season_rows(library.get("holmes"), data["series"])
@@ -418,6 +449,8 @@ SOURCES = {
     "nexonic": NX + "reports/channels.json",
     "movies": NX + "playlists/vod/movies.m3u",
     "series": NX + "playlists/vod/series.m3u",
+    "doubo": "https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist/index.m3u",
+    "verified": NX + "playlists/verified.m3u",
 }
 LIMIT = 16 * 1024 * 1024
 
@@ -448,22 +481,36 @@ def refresh(root, fetch=download):
     with ThreadPoolExecutor(max_workers=3) as pool:
         data = dict(zip(SOURCES, pool.map(fetch, SOURCES.values())))
     library = settings("library")
+    config = settings("config")
+    if config.get("world"):
+        library["stations"] = settings("stations")
     if (root / "recent.json").exists():
         library["recent"] = settings("recent")
     playlist, guide, counts = assemble(
         data,
-        settings("config"),
+        config,
         settings("picks"),
         library,
         previous,
         datetime.now(timezone.utc),
     )
+    files = {"GUIDE.md": guide, "tv.m3u": playlist}
+    if config.get("world"):
+        stations = table(
+            data["channels"], "id", ["name", "website", "country", "categories", "closed", "is_nsfw"]
+        )
+        blocked = set(table(data["blocked"], "channel", ["reason"])) | set(config["exclude_ids"])
+        live_ids = {r["tvg-id"] for r in parse_m3u(playlist).values() if r["duration"] == -1}
+        directory = world.websites(stations, table(data["countries"], "code", ["name"]), blocked, live_ids)
+        if len(directory) < config.get("web_minimum", 0):
+            raise ValueError("Incomplete broadcaster directory")
+        files["websites.json"] = json.dumps(directory, ensure_ascii=False, separators=(",", ":")) + "\n"
     with TemporaryDirectory(dir=root) as staging:
         temp = Path(staging)
-        for name, text in [("GUIDE.md", guide), ("tv.m3u", playlist)]:
+        for name, text in files.items():
             (temp / name).write_bytes(text.encode("utf-8"))
-        (temp / "GUIDE.md").replace(root / "GUIDE.md")
-        (temp / "tv.m3u").replace(output)
+        for name in files:
+            (temp / name).replace(root / name)
     return counts
 
 

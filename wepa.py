@@ -1,13 +1,14 @@
-"""The WEPA menu. Number by slot, not feed count, so a missing group doesn't rename the rest."""
+"""WEPA: one group per home country, then the specialty and on-demand shelves."""
 
 import re
+import unicodedata
 
 import sports
 
 FIXED = {
-    "DO": "01 Dominican Republic",
-    "CO": "02 Colombia",
-    "US": "04 United States",
+    "DO": "Dominican Republic",
+    "CO": "Colombia",
+    "US": "United States",
     "movies": "05.01 Live movie channels",
     "series": "05.02 Live series channels",
     "short": "06.07 Short films on Demand",
@@ -28,34 +29,25 @@ SHOWS = (
     "The Adventures of Ellery Queen",
     "The Beverly Hillbillies",
 )
-REGIONS = (
-    ("Latin America", "AR BO BR CL EC GY HN MX PY PE VE"),
-    ("Caribbean", "AG BQ CW LC MQ TT"),
-    ("Canada", "CA"),
-    (
-        "Europe",
-        "AL AT BE BG CH CY CZ DE DK EE ES FI FO FR GR HR HU IE IS IT LT LU MC MD ME MK NL NO PL PT RO RS RU SE UA UK",
-    ),
-    ("Africa", "BI BJ CI GQ KE MZ NG RW SD TN UG ZA"),
-    ("Middle East", "AE IL IQ IR LB QA SA TR"),
-    ("Asia & Pacific", "AU AZ CN GE ID IN JP KG KH KR KZ MN NZ PK TH VN"),
-)
-WORLD = {
-    code: f"09.{slot:02} World TV - {name}"
-    for slot, (name, codes) in enumerate(REGIONS, 1)
-    for code in codes.split()
-}
+FIRST = (FIXED["DO"], FIXED["CO"], FIXED["US"])
 
 
-def group_for(row):
+def group_order(name):
+    if name in FIRST:
+        return 0, FIRST.index(name)
+    if name in sports.ORDER:
+        return 2, sports.ORDER.index(name)
+    if re.match(r"^0[5-8]\.", name):
+        return 3, name
+    return 1, unicodedata.normalize("NFKD", name).casefold()
+
+
+def group_for(row, countries):
     kind = row["group"]
     if kind == "sports":
         return sports.section(row["id"])
     if kind == "country":
-        code = row["country"]
-        if code in ("DO", "CO", "US"):
-            return FIXED[code]
-        return WORLD.get(code, "09.08 World TV - Other regions")
+        return countries.get(row["country"])
     if kind in ("movies", "series"):
         return FIXED[kind]
     if kind == "film":
@@ -77,10 +69,8 @@ def group_for(row):
 
 
 def ordered(group, rows, countries):
-    """Retain the within-country order in regional groups and keep new episodes first."""
+    """Sort each country by station name and keep new episodes first."""
     items = sorted(rows, key=lambda row: (row["name"].casefold(), row["id"]))
-    if group.startswith("09."):
-        items.sort(key=lambda row: countries[row["country"]])
-    elif group.startswith("08."):
+    if group.startswith("08."):
         items.sort(key=lambda row: row["date"], reverse=True)
     return items

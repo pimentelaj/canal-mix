@@ -11,7 +11,14 @@ RAW = "https://raw.githubusercontent.com/pimentelaj/canal-mix/main/tv.m3u"
 class PublicationTests(unittest.TestCase):
     def test_refresh_watches_the_wepa_menu(self):
         job = (ROOT / ".github/workflows/refresh.yml").read_text(encoding="utf-8")
-        for name in ("wepa.py", "test_wepa.py", "test_publication.py"):
+        for name in (
+            "wepa.py",
+            "test_wepa.py",
+            "test_publication.py",
+            "world.py",
+            "test_countries.py",
+            "stations.json",
+        ):
             self.assertIn("      - " + name + "\n", job)
         self.assertIn("cron: '43 9 * * *'", job)
         self.assertIn("python3 -B mix.py", job)

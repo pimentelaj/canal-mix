@@ -197,17 +197,17 @@ class MixTests(unittest.TestCase):
         self.assertEqual(
             [r["group-title"] for r in parsed],
             [
-                "01 Dominican Republic",
-                "02 Colombia",
+                "Dominican Republic",
+                "Colombia",
+                "Chile",
                 "Mixed events",
                 "06.09 Other features on Demand",
                 "07.07 Other shows on Demand",
-                "09.01 World TV - Latin America",
             ],
         )
-        self.assertEqual(parsed[3]["title"], "Cine, hoy")
-        self.assertEqual(parsed[2]["tvg-country"], "US")
-        self.assertEqual(parsed[4]["duration"], 90)
+        self.assertEqual(parsed[4]["title"], "Cine, hoy")
+        self.assertEqual(parsed[3]["tvg-country"], "US")
+        self.assertEqual(parsed[5]["duration"], 90)
         self.assertEqual(playlist.count("#EXTINF:"), 6)
         self.assertIn("https://example.org/golf", guide)
         self.assertIn("CC0 1.0", guide)
@@ -384,6 +384,8 @@ class DownloadTests(unittest.TestCase):
             mix.SOURCES["iptv"]: playlist,
             mix.SOURCES["movies"]: playlist,
             mix.SOURCES["series"]: playlist,
+            mix.SOURCES["doubo"]: playlist,
+            mix.SOURCES["verified"]: playlist,
         }
 
         def offline(url, timeout):

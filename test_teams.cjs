@@ -123,3 +123,52 @@ test('Dated schedule is useful offline but cannot be mislabeled or used for auto
   assert.equal(r.route(games[0],'28',channels,null,now),null);
   assert.throws(()=>r.calendar(data,'football/nfl',teams,Date.parse('2026-12-31T01:00Z')));
 });
+
+// Country navigation lives in the player; Lit receives real flat groups.
+test('Live TV lists home countries, all of their stations, and no movies on demand',()=>{
+  const input=fs.readFileSync(path.join(__dirname,'tv.m3u'),'utf8');
+  const src=page.match(/<script id="model">([\s\S]*?)<\/script>/)[1];
+  const model=vm.runInNewContext(`${src}\nwepaModel(input)`,{input});
+  assert.equal(typeof model.countries,'function','No country browser');
+  const entries=model.list().items,live=entries.filter(x=>x.live);
+  const regions=Array.from(model.countries(entries));
+  assert.deepEqual(regions.slice(0,3).map(c=>c.code),['DO','CO','US']);
+  assert.equal(regions.length,new Set(live.map(r=>r.country)).size);
+  assert.equal(regions.reduce((n,c)=>n+c.items.length,0),live.length);
+  const hand=regions.flatMap(c=>Array.from(c.items,v=>v.id));
+  assert.equal(new Set(hand).size,live.length);
+  for(const country of regions){
+    assert(country.items.every(r=>r.live&&r.country===country.code));
+    assert(country.items.length);assert(country.name);assert(!/World TV|^\d/.test(country.name));
+  }
+  assert(regions[0].items.length>=100);assert(regions[1].items.length>=30);
+  assert(regions[0].items.some(r=>r.id==='Canal4RD.do@SD'));
+  assert(regions[2].items.some(r=>r.id==='30AGolfKingdom.us@SD'));
+  for(const q of ['RD','DR','República Dominicana','republica dominicana','Dominican Republic'])assert.equal(model.findCountries(regions,q)[0].code,'DO');
+  assert.equal(model.findCountries(regions,'Estados Unidos')[0].code,'US');
+  assert.equal(model.findCountries(regions,'no-such-country').length,0);
+  assert(model.search(regions[0].items,'antena').some(r=>r.name==='Antena 7'));
+  const other=regions.find(t=>t.code==='FR');assert(other);assert(other.items.every(r=>r.country==='FR'));
+  assert(model.search(entries,'Dominican Republic').every(r=>r.country==='DO'));
+  assert.throws(()=>model.load(input.replace('tvg-country="DO"','tvg-country="CO"')));
+});
+
+test('Live TV filters exact codes and keeps station websites out of the player',()=>{
+ const input=fs.readFileSync(path.join(__dirname,'tv.m3u'),'utf8');
+ const src=page.match(/<script id="model">([\s\S]*?)<\/script>/)[1];
+ const model=vm.runInNewContext(`${src}\nwepaModel(input)`,{input});
+ const view=model.list(),regions=Array.from(model.countries(view.items,{DO:[['News','https://news.example.org/'],['Not a station','javascript:bad()'],['File','https://news.example.org/app.exe'],['Private','https://server.local/news'],['Stream','https://example.org/watch.m3u8']]}));
+ assert.equal(regions[0].sites.length,1);assert.equal(regions[0].sites[0].name,'News');
+ assert.equal(model.findCountries(regions,'CO').length,1,'Country code resolves directly, not every name containing those letters');
+ assert.equal(model.findCountries(regions,'DR').length,1);
+ assert.equal(model.findCountries(regions,'RD').length,1);
+ assert.equal(model.findCountries(regions,'domin').at(0).code,'DO');
+ assert.equal(model.findCountries(regions,'Colombia').at(0).code,'CO');
+ assert(model.findCountries(regions,'spain').some(r=>r.code==='ES'));
+ const every=model.countries(view.items,JSON.parse(fs.readFileSync(path.join(__dirname,'websites.json'),'utf8')));
+ for(const country of every){
+   const hits=model.findCountries(every,country.code.toLowerCase());
+   assert.deepEqual(Array.from(hits,hit=>hit.code),[country.code],`Exact country code ${country.code} must win over aliases`);
+ }
+ assert.equal(model.findCountries(every,'EE UU').at(0).code,'US');
+});

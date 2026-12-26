@@ -48,6 +48,10 @@ class PcTests(unittest.TestCase):
         html = localtv.project_page(root).decode("utf-8")
         self.assertEqual(html.count('id="localLineup"'), 1)
         self.assertIn('id="calendar"', html)
+        self.assertTrue(
+            'id="stationSites"' in html[: html.find('<script id="player">')],
+            "Missing offline station sites",
+        )
         self.assertEqual(
             html.count("#EXTINF:"),
             (root / "tv.m3u").read_text(encoding="utf-8").count("#EXTINF:")

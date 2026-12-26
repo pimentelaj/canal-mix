@@ -165,5 +165,14 @@ class RecentTests(unittest.TestCase):
             fields = next(x for x in job.splitlines() if line in x).split(" -- ")[1].split()
             self.assertEqual(
                 set(fields),
-                {"tv.m3u", "GUIDE.md", "GAMES.md", "fixtures.json", "recent.json", "WATCH.md", "CINEMA.md"},
+                {
+                    "tv.m3u",
+                    "GUIDE.md",
+                    "GAMES.md",
+                    "fixtures.json",
+                    "recent.json",
+                    "WATCH.md",
+                    "CINEMA.md",
+                    "websites.json",
+                },
             )
