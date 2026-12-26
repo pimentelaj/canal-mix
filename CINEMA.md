@@ -1,4 +1,4 @@
-# Canal Mix · Recent movies
+# WEPA · Recent movies
 
 **117 titles · U.S. charts · 2026-06-30 to 2026-12-26**
 

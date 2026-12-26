@@ -156,7 +156,7 @@ def listing(events, asof):
         )
     end = asof.astimezone(EASTERN).date()
     lines = [
-        "# Canal Mix · Recent series",
+        "# WEPA · Recent series",
         "",
         f"**{len(latest)} shows · {end - timedelta(days=WINDOW - 1)} to {end} · Eastern time**",
         "",
@@ -189,7 +189,7 @@ def listing(events, asof):
     lines += [
         "---",
         "",
-        "Source: [TVmaze](https://www.tvmaze.com/api). Schedule data filtered, grouped, dated and reformatted by Canal Mix. This guide is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).",
+        "Source: [TVmaze](https://www.tvmaze.com/api). Schedule data filtered, grouped, dated and reformatted by WEPA. This guide is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).",
     ]
     return "\n".join(lines) + "\n"
 
@@ -219,7 +219,7 @@ def cinema(entries, asof):
     if not by_id:
         raise ValueError("No recent movies")
     lines = [
-        "# Canal Mix · Recent movies",
+        "# WEPA · Recent movies",
         "",
         f"**{len(by_id)} titles · U.S. charts · {end - timedelta(days=MOVIE_WINDOW - 1)} to {end}**",
         "",

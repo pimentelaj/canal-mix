@@ -1,4 +1,4 @@
-name: Refresh Canal Mix
+name: Refresh WEPA
 
 on:
   schedule:
@@ -9,6 +9,9 @@ on:
     paths:
       - mix.py
       - test_mix.py
+      - wepa.py
+      - test_wepa.py
+      - test_publication.py
       - sports.py
       - test_sports.py
       - games.py
@@ -78,6 +81,6 @@ jobs:
           fi
           git -c user.name='github-actions[bot]' \
               -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-              commit -m 'Refresh Canal Mix listings' -- tv.m3u GUIDE.md GAMES.md recent.json WATCH.md CINEMA.md
+              commit -m 'Refresh WEPA listings' -- tv.m3u GUIDE.md GAMES.md recent.json WATCH.md CINEMA.md
           git push origin HEAD:refs/heads/main
           echo 'Published validated changes.' >> "$GITHUB_STEP_SUMMARY"

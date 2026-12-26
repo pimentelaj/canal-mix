@@ -1,6 +1,18 @@
 """Lit groups for verified sports feeds. Use stream identities, not provider name guesses."""
 
-PREFIX = "03 Sports - "
+PREFIX = "03."
+ORDER = (
+    "NFL coverage",
+    "Soccer",
+    "Golf",
+    "Motorsports",
+    "Combat",
+    "Bowling",
+    "Lacrosse",
+    "Outdoors",
+    "News and analysis",
+    "Multisport",
+)
 SPORT = {
     "NFLChannel.us": "NFL coverage",
     "CBSSportsGolazoNetwork.us": "Soccer",
@@ -24,4 +36,5 @@ SPORT = {
 
 def section(feed_id):
     """Keep new or mixed sports stations visible without assigning them to a league."""
-    return PREFIX + SPORT.get(feed_id.partition("@")[0], "Multisport")
+    name = SPORT.get(feed_id.partition("@")[0], "Multisport")
+    return f"{PREFIX}{ORDER.index(name) + 1:02} Sports - {name}"

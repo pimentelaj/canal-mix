@@ -71,7 +71,7 @@ def board(first, schedule):
     """Generate a dated snapshot. Only link event pages, not unverified game feeds."""
     days = [first + timedelta(days=i) for i in range(3)]
     lines = [
-        "# Canal Mix · Game board",
+        "# WEPA · Game board",
         "",
         f"**{first} to {days[-1]} · Eastern time** · [Find your team](TEAMS.md) · [Lit channels](GUIDE.md)",
         "",

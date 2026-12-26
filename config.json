@@ -6,13 +6,13 @@
     "on_demand": 367,
     "01 Dominican Republic": 7,
     "02 Colombia": 8,
-    "04 Movies Live": 10,
-    "05 Series Live": 12,
-    "06 Movies on Demand": 222,
-    "06 Shorts on Demand": 72,
-    "06 Silent Films on Demand": 48,
-    "07 Shows on Demand": 24,
-    "08 United States": 40
+    "04 United States": 40,
+    "05.01 Live movie channels": 10,
+    "05.02 Live series channels": 12,
+    "features": 222,
+    "06.07 Short films on Demand": 72,
+    "06.08 Silent films on Demand": 48,
+    "classic_shows": 24
   },
   "input_minimum": {
     "countries": 220,

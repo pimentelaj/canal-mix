@@ -21,9 +21,9 @@ def record(title="Sample", seconds=3600, **fields):
 class VideoLibraryTests(unittest.TestCase):
     def test_split_shorts_and_identify_without_audio(self):
         for shelf, label in [
-            ("short", "06 Shorts on Demand"),
-            ("silent", "06 Silent Films on Demand"),
-            ("film", "06 Movies on Demand"),
+            ("short", "06.07 Short films on Demand"),
+            ("silent", "06.08 Silent films on Demand"),
+            ("film", "06.09 Other features on Demand"),
         ]:
             row = record(shelf=shelf)
             text, guide = mix.render([row], {})
@@ -88,7 +88,7 @@ class VideoLibraryTests(unittest.TestCase):
         text, guide = mix.render([second, first], {})
         parsed = list(mix.parse_m3u(text).values())
         self.assertEqual([q["title"] for q in parsed], ["Zed", "Alpha"])
-        self.assertEqual({q["group-title"] for q in parsed}, {"07 Recent Episodes on Demand"})
+        self.assertEqual({q["group-title"] for q in parsed}, {"08.02 Technology on Demand"})
         self.assertIn("TWiT.tv", guide)
         self.assertIn("WATCH.md", guide)
 

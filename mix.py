@@ -1,4 +1,4 @@
-"""Build Canal Mix from public directories. Standard library only, Python 3.11+."""
+"""Build WEPA from public directories. Standard library only, Python 3.11+."""
 
 import csv
 import html
@@ -16,6 +16,7 @@ from urllib.request import urlopen
 
 import recent
 import sports
+import wepa
 
 INFO = re.compile(r'^#EXTINF:(-?\d+)((?:[^",]|"[^"]*")*),(.*)$')
 ATTR = re.compile(r'([\w-]+)="([^"]*)"')
@@ -233,18 +234,6 @@ def season_rows(season, index):
             )
 
 
-GROUPS = {
-    "DO": "01 Dominican Republic",
-    "CO": "02 Colombia",
-    "movies": "04 Movies Live",
-    "series": "05 Series Live",
-    "film": "06 Movies on Demand",
-    "short": "06 Shorts on Demand",
-    "silent": "06 Silent Films on Demand",
-    "episode": "07 Shows on Demand",
-    "recent": "07 Recent Episodes on Demand",
-    "US": "08 United States",
-}
 ORIGIN = {
     "nexonic": "Nexonic",
     "iptv": "iptv-org",
@@ -274,19 +263,7 @@ def render(rows, countries):
             continue
         used.add(link)
         cc = r.get("country", "")
-        if r["group"] == "sports":
-            group = sports.section(r["id"])
-        elif r["group"] == "country":
-            group = GROUPS.get(cc, countries.get(cc))
-        elif r["group"] == "episode" and r["via"] in {"twit", "democracy"}:
-            group = GROUPS["recent"]
-        elif r["group"] == "film":
-            shelf = r.get("shelf", "film")
-            if shelf not in ("film", "short", "silent"):
-                raise ValueError("Unknown movie category")
-            group = GROUPS[shelf]
-        else:
-            group = GROUPS[r["group"]]
+        group = wepa.group_for(r)
         if not group or (r["duration"] == -1 and cc not in countries):
             raise ValueError("Missing country or group")
         groups[clean(group)].append(r)
@@ -295,7 +272,7 @@ def render(rows, countries):
     live_origins = [r["country"] for r in chain.from_iterable(groups.values()) if r["duration"] == -1]
     sports_count = sum(len(items) for name, items in groups.items() if name.startswith(sports.PREFIX))
     guide = [
-        "# Canal Mix · Channel guide",
+        "# WEPA · Channel guide",
         "",
         (
             f"**Live channels:** {len(live_origins)} · **Countries and territories:** {len(set(live_origins))} · "
@@ -321,10 +298,7 @@ def render(rows, countries):
             "| Title | Origin / runtime | Source |",
             "|---|---|---|",
         ]
-        ordered = sorted(items, key=lambda t: (t["name"].casefold(), t["id"]))
-        if group == GROUPS["recent"]:
-            ordered.sort(key=lambda t: t["date"], reverse=True)
-        for r in ordered:
+        for r in wepa.ordered(group, items, countries):
             key, title, seconds = r["id"], clean(r["name"]), r["duration"]
             if r.get("shelf") == "silent":
                 title += " [Silent - no audio]"
@@ -373,6 +347,11 @@ def quality_gate(text, previous, floors):
             counts["live"] += 1
         elif fields["duration"] > 0 and link.endswith(".mp4"):
             counts["on_demand"] += 1
+            group = fields["group-title"]
+            if group in wepa.FEATURES.values() or group == wepa.OTHER_FEATURES:
+                counts["features"] += 1
+            elif group.startswith("07."):
+                counts["classic_shows"] += 1
         else:
             raise ValueError("Inconsistent media type")
     counts.update({"countries": len(countries), "total": len(entries)})
@@ -489,5 +468,14 @@ def refresh(root, fetch=download):
 
 if __name__ == "__main__":
     stats = refresh(Path(__file__).resolve().parent)
-    keys = ("total", "live", "countries", "sports", "on_demand", *GROUPS.values())
+    keys = (
+        "total",
+        "live",
+        "countries",
+        "sports",
+        "on_demand",
+        "features",
+        "classic_shows",
+        *wepa.FIXED.values(),
+    )
     print(json.dumps({k: stats[k] for k in keys}))

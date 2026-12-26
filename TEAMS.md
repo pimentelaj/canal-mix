@@ -1,10 +1,10 @@
-# Canal Mix · Find your team
+# WEPA · Find your team
 
 [Three-day game board](GAMES.md) · [Channel list](GUIDE.md) · [Import in Lit](README.md)
 
 ## Leagues
 
-Select a league and then a team for its current schedule. Check the TV column or the league’s viewing guide. A listing is not a subscription or a promise that the game is in Canal Mix.
+Select a league and then a team for its current schedule. Check the TV column or the league’s viewing guide. A listing is not a subscription or a promise that the game is in WEPA.
 
 [NFL](#nfl) · [NBA](#nba) · [WNBA](#wnba) · [MLB](#mlb) · [NHL](#nhl) · [MLS](#mls) · [Premier League](#premier-league) · [LaLiga](#laliga) · [Liga MX](#liga-mx) · [Colombia](#colombia)
 

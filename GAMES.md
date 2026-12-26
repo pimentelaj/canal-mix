@@ -1,4 +1,4 @@
-# Canal Mix · Game board
+# WEPA · Game board
 
 **2026-12-26 to 2026-12-28 · Eastern time** · [Find your team](TEAMS.md) · [Lit channels](GUIDE.md)
 

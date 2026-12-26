@@ -199,10 +199,10 @@ class MixTests(unittest.TestCase):
             [
                 "01 Dominican Republic",
                 "02 Colombia",
-                "03 Sports - Multisport",
-                "06 Movies on Demand",
-                "07 Shows on Demand",
-                "Chile",
+                "03.10 Sports - Multisport",
+                "06.09 Other features on Demand",
+                "07.07 Other shows on Demand",
+                "09.01 World TV - Latin America",
             ],
         )
         self.assertEqual(parsed[3]["title"], "Cine, hoy")
@@ -271,7 +271,7 @@ class MixTests(unittest.TestCase):
         ]
         library = {"archive": [], "shorts": []}
         out, guide, counts = mix.assemble(info, config, picks, library, None, now)
-        self.assertIn("03 Sports - Multisport", out)
+        self.assertIn("03.10 Sports - Multisport", out)
         self.assertIn("Golf", guide)
         self.assertEqual(counts["total"], 1)
         for problem in [

@@ -1,4 +1,6 @@
-# Canal Mix
+# WEPA
+
+**[Watch in your browser](https://pimentelaj.github.io/canal-mix/)** · Select a channel or title to play. No WEPA account, installation or TV pairing is needed. The browser player and Lit IPTV use the same public playlist but have different controls. Use **Playlist & guides** for the import link, source credits and sports schedules.
 
 [Recent series](WATCH.md) · [Recent movies](CINEMA.md) · [Find a team](TEAMS.md) · [Three-day game board](GAMES.md) · [Browse the channel guide](GUIDE.md) · [Refresh status](https://github.com/pimentelaj/canal-mix/actions/workflows/refresh.yml)
 
@@ -11,26 +13,27 @@ https://raw.githubusercontent.com/pimentelaj/canal-mix/main/tv.m3u
 ### Watch in Lit IPTV
 
 1. **iPhone:** Choose **Import M3U Playlist** on the login screen. **Fire TV:** Choose the **M3U playlist** option. Use the playlist URL field, not the Xtream login fields.[1]
-2. Paste the URL, name it **Canal Mix** and import. The link needs no username or password. Lit lists one free playlist; save your existing URL and note any favorites before switching.[1]
+2. Paste the URL, name it **WEPA** and import. The link needs no username or password. Lit lists one free playlist; save your existing URL and note any favorites before switching.[1]
 3. Try **Canal 4 RD**, **Red+** or **30A Golf Kingdom**. The [guide](GUIDE.md) lists the current groups and links to source pages. Use the same URL for future refreshes. If your app caches an older lineup, refresh its source.
 
 | Groups | What to look for |
 |---|---|
 | 01 Dominican Republic · 02 Colombia | Local television, news and music |
-| 03 Sports - … | Separate groups for NFL coverage, soccer, golf, motorsports, combat, bowling, lacrosse, outdoors, news and multisport |
-| 04 Movies Live · 05 Series Live | Scheduled programming. Tune in to what is playing now. |
-| 06 Movies on Demand | Films with a listed runtime of at least 40 minutes |
-| 06 Shorts on Demand | Short films under 40 minutes, including open animation |
-| 06 Silent Films on Demand | Films of any length with no audio track. The title also says “Silent - no audio.” |
-| 07 Recent Episodes on Demand | Recent news and technology programs, newest first |
-| 07 Shows on Demand | Classic TV episodes, including numbered Sherlock Holmes (1954) files |
-| 08 United States · remaining countries A–Z | Other stations grouped by origin, not viewing location |
+| 03.01–03.10 Sports | NFL coverage, soccer, golf, motorsports, combat, bowling, lacrosse, outdoors, news and multisport |
+| 04 United States | Other U.S. live channels |
+| 05.01–05.02 Live movies and series | Scheduled broadcasts. Tune in to what is playing now. |
+| 06.01–06.06 Features | Films organized by decade, newest decade first |
+| 06.07 Short films | Under 40 minutes, including open animation |
+| 06.08 Silent films | Films of any length with no audio track, labeled “Silent - no audio” |
+| 07 TV shows | Classic episodes grouped by show, including numbered Sherlock Holmes (1954) episodes |
+| 08 News and technology | Recent public episodes, newest first in each group |
+| 09 World TV | Live stations by region, then by country of origin, not viewing location |
 
 Each channel appears once. Sports take priority over other genres, then movies, then series, then country. All eligible sports entries are included, but not every game or subscription network. For example, NFL Channel has replays and coverage, not live NFL games.[3] [PGA TOUR's free viewing options](https://www.pgatour.com/products/fast-channels) and [FIFA+ on DAZN](https://www.dazn.com/en-US/help/articles/36059662270877-fifa-is-now-on-dazn) are separate provider options, not promises of live rights in this playlist.[4][5]
 
 ### Pick a team or game
 
-- **Inside Lit:** open the `03 Sports` groups. `03 Sports - NFL coverage` has the NFL news and replay channel, not NFL Network. Player categories come from the playlist. A TV schedule in Lit also depends on compatible guide data.[3][10][11]
+- **Inside Lit:** open the groups starting with `03.`. `03.01 Sports - NFL coverage` has the NFL news and replay channel, not NFL Network. Player categories come from the playlist. A TV schedule in Lit also depends on compatible guide data.[3][10][11]
 - **On a phone or computer:** [pick a team](TEAMS.md) to open its current schedule, or choose a matchup on the [game board](GAMES.md). NFL names open the league's viewing guide. Other team links open ESPN schedules or fixtures. Check local availability and any subscription requirement at the provider.[12][13]
 - **Times and networks:** the game board covers three Eastern dates for the listed leagues, not live scores. A network listing isn't a stream. A regional newscast or sports recap is not labeled as live game access. Off-season leagues can have no games in the window.
 
@@ -49,9 +52,15 @@ Edit the inputs, **not** `tv.m3u`, `recent.json`, `GUIDE.md`, `GAMES.md`, `WATCH
 - [`picks.json`](picks.json) — selected live feeds. Copy an entry and supply its public broadcaster page, exact HTTPS HLS URL, station ID, country, language and group (`country`, `sports`, `movies` or `series`). `via: iptv` requires the exact ID and URL to remain in the iptv-org index. `via: publisher` is for a reviewed, direct publisher feed. Check that it plays without a login or special headers first.
 - [`library.json`](library.json) — selected Internet Archive files and Blender Foundation shorts. Archive entries must still match the upstream URL, identifier, type, duration rules and public-domain/CC0 label. `reviewed_seconds` and `reviewed_label` pin newly checked movie editions. The `holmes` collection has multiple numbered files for one upstream listing; retain the exact source spelling and collection order when adding episodes. Existing episode 1 and episode 23 use their own files. For open shorts, retain the creator page and attribution.[24]
 - [`recent.py`](recent.py) — public, noncommercial video feeds only. The dated snapshot in `recent.json` is automatically rebuilt. A candidate must have an approved feed, episode page, publication date and MP4 path. Use the original enclosure without changing tracking paths or removing ads. Never add a private podcast or Club TWiT feed.[14][15]
-- [`config.json`](config.json) — set minimum input and output counts and exclude channels by station ID (before `@`) or full feed ID. Removing a pick does not block automatic discovery; use `exclude_ids` to keep it out. To change the order or labels, edit `GROUPS` in [`mix.py`](mix.py) and update the corresponding minimums and tests.
+- [`config.json`](config.json) — set minimum input and output counts and exclude channels by station ID (before `@`) or full feed ID. Removing a pick does not block automatic discovery; use `exclude_ids` to keep it out. Edit [`wepa.py`](wepa.py) for the numbered menu, film decades, shows and regions, and [`sports.py`](sports.py) for sport assignments. The feature-film and classic-show minimums apply across their respective subgroups.
 
 **This repository is public.** Never add account playlists, private or signed links, cookies, passwords or keys. Use a broadcaster's own service if a feed requires sign-in, payment or regional access.
+
+### Browser playback
+
+GitHub Pages serves only [`docs/`](docs/) on `main`. The self-contained [player](docs/index.html) fetches `tv.m3u` from the raw URL above each time it opens. Reload for the latest published lineup. It does not host video or send your playlist to a proxy. Only select **Load order** for a rearrangement of the current WEPA file. It is checked locally and does not change the public list.
+
+Streams play directly from their sources. Some work in a TV app but not a web browser. The player includes the light build of [hls.js 1.7.5](https://github.com/video-dev/hls.js/tree/v1.7.5), with its notices and Apache 2.0 license in **Playlist & guides**. See the [channel guide](GUIDE.md) for individual credits.
 
 ### Refresh and checks
 
@@ -69,7 +78,7 @@ For the playlist, a failed download, invalid input, stale station report, missin
 
 `games.py` separately reads daily public ESPN scoreboards. It checks the league and date, converts to Eastern time, and keeps the old dated board if a schedule source fails. A sports-data outage need not stop a good TV refresh. The team directory links to external schedules and is maintained separately. `sports.py` assigns known station IDs to sports groups; new sports stations appear under Multisport until categorized. To build the board locally you need the America/New_York time-zone database (install the Python `tzdata` package if absent).
 
-The job reads directories and requests a small byte range to check the file type of new episode URLs. It does not download full episodes. New or changed files must pass the MP4 header check. This is not a playback test. Only episodes in the latest 42 Eastern dates can appear in the recent group; a publisher may list fewer. On a failed episode refresh the job keeps the previous snapshot, still applying the date cutoff. The two external release guides keep their last dates on a failed listing refresh. Check the run summary for warnings.
+The job reads directories and requests a small byte range to check the file type of new episode URLs. It does not download full episodes. New or changed files must pass the MP4 header check. This is not a playback test. Only episodes in the latest 42 Eastern dates can appear in the recent groups; a publisher may list fewer. On a failed episode refresh the job keeps the previous snapshot, still applying the date cutoff. The two external release guides keep their last dates on a failed listing refresh. Check the run summary for warnings.
 
 The live selection is independent of the release guides. It uses upstream health reports for the automatic live lineup. It does **not** replay every feed or recheck every manual selection daily. Availability can vary by device, location and time. No video is stored, relayed or re-encoded here.
 

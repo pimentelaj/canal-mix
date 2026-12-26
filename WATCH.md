@@ -1,4 +1,4 @@
-# Canal Mix · Recent series
+# WEPA · Recent series
 
 **183 shows · 2026-12-13 to 2026-12-26 · Eastern time**
 
@@ -210,4 +210,4 @@ English and Spanish selections from U.S. and international web schedules. One ro
 
 ---
 
-Source: [TVmaze](https://www.tvmaze.com/api). Schedule data filtered, grouped, dated and reformatted by Canal Mix. This guide is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Source: [TVmaze](https://www.tvmaze.com/api). Schedule data filtered, grouped, dated and reformatted by WEPA. This guide is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
