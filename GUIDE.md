@@ -1,6 +1,6 @@
 # Canal Mix · Channel guide
 
-**Live channels:** 546 · **Countries and territories:** 95 · **Sports:** 28 · **On demand:** 59
+**Live channels:** 543 · **Countries and territories:** 94 · **Sports:** 28 · **On demand:** 59
 
 [Pick a team](TEAMS.md) · [Game board](GAMES.md) · [Setup and sources](README.md) · [Open the M3U](https://raw.githubusercontent.com/pimentelaj/canal-mix/main/tv.m3u)
 
@@ -333,11 +333,10 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | [Swamiji TV Australian](https://swamiji.tv/) | Austria | Nexonic |
 | [Swamiji TV European](https://swamiji.tv/) | Austria | Nexonic |
 
-## Azerbaijan (2)
+## Azerbaijan (1)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
-| [Baku.TV](https://baku.tv/) | Azerbaijan | Nexonic |
 | [Show Plus TV](https://showplus.az/) | Azerbaijan | Nexonic |
 
 ## Belgium (2)
@@ -367,13 +366,6 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [NosTV Bonaire 2](https://www.nostvbonaire.com/) | Bonaire | Nexonic |
-
-## Bosnia and Herzegovina (2)
-
-| Title | Origin / runtime | Source |
-|---|---|---|
-| [RTRS plus](https://plus.rtrs.tv/) | Bosnia and Herzegovina | Nexonic |
-| [RTRS TV](https://www.rtrs.tv/) | Bosnia and Herzegovina | Nexonic |
 
 ## Brazil (9)
 
@@ -435,7 +427,7 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | [Stingray Today's K-Pop](https://music.stingray.com/en/channels/317/todays-k-pop) | Canada | Nexonic |
 | [ZenLIFE by Stingray](https://stingray.com/consumer/products/zen-life/) | Canada | Nexonic |
 
-## Chile (6)
+## Chile (5)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -444,9 +436,8 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | [Solo TV](https://www.solotv.cl) | Chile | Nexonic |
 | [Suyai TV](https://suyaitv.cl) | Chile | Nexonic |
 | [TV Senado](https://www.senado.cl/) | Chile | Nexonic |
-| [Wapp](https://www.wapptv.cl/) | Chile | Nexonic |
 
-## China (11)
+## China (10)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -460,7 +451,6 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | [Dongguan Comprehensive News Channel](https://dgrtv.sun0769.com/index.php/online2/4) | China | Nexonic |
 | [Guangzhou TV](http://www.gztv.com/) | China | Nexonic |
 | [Guizhou TV](https://www.gzstv.com/) | China | Nexonic |
-| [Jiangsu Public &amp; News Channel](http://live.jstv.com/) | China | Nexonic |
 
 ## Croatia (1)
 
@@ -640,22 +630,24 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | [ZB Music](https://www.zillarbarta.com/) | India | Nexonic |
 | [ZillarBarta News](https://www.zillarbarta.com/) | India | Nexonic |
 
-## Indonesia (4)
+## Indonesia (5)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [Dens Food Channel](https://www.dens.tv/) | Indonesia | Nexonic |
+| [Jogja TV](http://jogjatv.tv/) | Indonesia | Nexonic |
 | [Salira TV](https://salira.tv/) | Indonesia | Nexonic |
 | [TVRI Nasional](https://www.tvri.go.id/) | Indonesia | Nexonic |
 | [TVRI World](https://www.tvri.go.id/) | Indonesia | Nexonic |
 
-## Iran (3)
+## Iran (4)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [247 Box TV](https://247box.live/) | Iran | Nexonic |
 | [AVA Family](https://avafamily.avatv.live/) | Iran | Nexonic |
 | [OXIR TV](https://oxir.live/) | Iran | Nexonic |
+| [YourTime TV](https://www.yourtime.tv/) | Iran | Nexonic |
 
 ## Iraq (5)
 
@@ -830,11 +822,12 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 |---|---|---|
 | [Wairarapa TV](http://www.wairarapatv.co.nz/) | New Zealand | Nexonic |
 
-## Nigeria (1)
+## Nigeria (2)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [Fortis TV](https://fortistv.com/) | Nigeria | Nexonic |
+| [Galaxy TV](https://www.galaxytvonline.com/) | Nigeria | Nexonic |
 
 ## North Macedonia (2)
 
@@ -878,7 +871,7 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | [TVK SMNT](https://tvk.smnt.pl/) | Poland | Nexonic |
 | [TVK Stella](https://tvkstella.pl) | Poland | Nexonic |
 
-## Qatar (5)
+## Qatar (6)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -887,6 +880,7 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | [Al Jazeera Mubasher](https://mubasher.aljazeera.net/live) | Qatar | Nexonic |
 | [Qatar Television](https://www.qmc.qa/) | Qatar | Nexonic |
 | [Qatar Television 2](https://www.qmc.qa/) | Qatar | Nexonic |
+| [Qatar Television The Holy Quran](https://www.qmc.qa/) | Qatar | Nexonic |
 
 ## Romania (20)
 
@@ -959,7 +953,7 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 |---|---|---|
 | [BOKTV](https://www.bokradio.co.za/) | South Africa | Nexonic |
 
-## South Korea (17)
+## South Korea (16)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -971,7 +965,6 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | [EBS Plus 1](https://www.ebs.co.kr/onair?channelCodeString=tv) | South Korea | Nexonic |
 | [EBS Plus 2](https://primary.ebs.co.kr/main/primary) | South Korea | Nexonic |
 | [HLAJ-DTV](https://jejumbc.com/) | South Korea | Nexonic |
-| [HLAN-DTV](http://chmbc.co.kr/) | South Korea | Nexonic |
 | [HLCG-DTV](https://www.g1tv.co.kr/) | South Korea | Nexonic |
 | [HLCQ-DTV](https://tjmbc.co.kr/) | South Korea | Nexonic |
 | [HLDH-DTV](http://www.ikbc.co.kr/) | South Korea | Nexonic |
@@ -981,7 +974,7 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | [OUN](http://oun.knou.ac.kr/) | South Korea | Nexonic |
 | [TBS TV](http://tbs.seoul.kr/) | South Korea | Nexonic |
 
-## Spain (19)
+## Spain (18)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -1001,7 +994,6 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | [OcioNews TV](https://tv.ocionews.com/) | Spain | Nexonic |
 | [Oizmendi Telebista](https://www.oizmendi.eus/) | Spain | Nexonic |
 | [Tele Elx](https://teleelx.es/) | Spain | Nexonic |
-| [Telemotril](https://telemotril.com/) | Spain | Nexonic |
 | [Tito TV](https://tvomix.com/) | Spain | Nexonic |
 | [TVOMIX](https://tvomix.com) | Spain | Nexonic |
 
@@ -1064,7 +1056,6 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | [Edessa TV](http://www.edessatv.com/) | Turkiye | Nexonic |
 | [Ekoturk](https://www.ekoturk.com/) | Turkiye | Nexonic |
 | [Ilke TV](https://www.ilketv.com.tr) | Turkiye | Nexonic |
-| [Kanal 7](https://www.kanal7.com/canli-izle) | Turkiye | Nexonic |
 | [Power Dance](https://www.powerapp.com.tr/radios/powerdance/) | Turkiye | Nexonic |
 | [Power Love](https://www.powerapp.com.tr/radios/powerlove/) | Turkiye | Nexonic |
 | [Power TV](https://www.powerapp.com.tr/powerfm/sayfalar/power-tv.html) | Turkiye | Nexonic |
@@ -1073,6 +1064,7 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | [PowerTurk Taptaze](https://www.powerapp.com.tr/radios/powerturktaptaze/) | Turkiye | Nexonic |
 | [PowerTurk TV](https://www.powerapp.com.tr/powerturk/) | Turkiye | Nexonic |
 | [TGRT Haber](https://www.tgrthaber.com.tr/) | Turkiye | Nexonic |
+| [TRT 1](https://www.tabii.com/tr/live-tv) | Turkiye | Nexonic |
 | [TRT Arabi](https://www.trtarabi.com/live) | Turkiye | Nexonic |
 | [TRT EBA Ortaokul](https://www.tabii.com/tr/live-tv) | Turkiye | Nexonic |
 | [TRT Haber](https://www.trthaber.com/canli-yayin-izle.html) | Turkiye | Nexonic |
