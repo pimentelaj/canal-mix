@@ -1,0 +1,431 @@
+"""Build Canal Mix from public directories. Standard library only, Python 3.11+."""
+
+import csv
+import html
+import io
+import json
+import re
+from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from itertools import chain
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from urllib.request import urlopen
+
+import sports
+
+INFO = re.compile(r'^#EXTINF:(-?\d+)((?:[^",]|"[^"]*")*),(.*)$')
+ATTR = re.compile(r'([\w-]+)="([^"]*)"')
+
+
+def parse_m3u(text, restricted=None):
+    """Pair each EXTINF with its URL; a quoted attribute may contain commas."""
+    lines = text.lstrip("\ufeff").splitlines()
+    if not lines or not re.match(r"^#EXTM3U(?:\s|$)", lines[0]):
+        raise ValueError("Missing M3U header")
+    entries = {}
+    pending = None
+    for line in lines[1:]:
+        if not line:
+            continue
+        if line.startswith("#EXTINF:"):
+            match = INFO.fullmatch(line)
+            if pending is not None or not match:
+                raise ValueError("Invalid or incomplete EXTINF")
+            duration, fields, title = match.groups()
+            pending = dict(ATTR.findall(fields))
+            pending.update(duration=int(duration), title=title)
+            flagged = "[geo-blocked]" in title.casefold()
+        elif line.startswith("#"):
+            flagged = True
+        elif pending is None:
+            raise ValueError("Unexpected URL without EXTINF")
+        else:
+            if flagged:
+                if restricted is not None:
+                    restricted.add(line)
+            else:
+                entries[line] = pending
+            pending = None
+    if pending is not None or not entries:
+        raise ValueError("Truncated or empty playlist")
+    return entries
+
+
+PUBLIC_NAME = re.compile(r"(?:[a-zA-Z0-9][a-zA-Z0-9-]{0,62}\.)+[a-zA-Z]{2,24}")
+SKIP_DOMAINS = (
+    "localhost",
+    "internal",
+    "local",
+    "lan",
+    "home",
+    "arpa",
+    "test",
+    "invalid",
+    "tinyurl.com",
+    "jmp2.uk",
+    "bit.ly",
+    "mjh.nz",
+    "nip.io",
+    "sslip.io",
+)
+
+
+def public_media(url):
+    """Only accept plain HTTPS media paths. No credentials, query strings or options."""
+    if not isinstance(url, str) or len(url) > 600:
+        return False
+    m = re.fullmatch(r"https://([A-Za-z0-9.-]+)(?::443)?/([A-Za-z0-9._~()+%:,/-]+\.(?:mp4|m3u8))", url)
+    if not m or not PUBLIC_NAME.fullmatch(m[1]):
+        return False
+    host, path = m[1].lower(), m[2]
+    if any(host == s or host.endswith("." + s) for s in SKIP_DOMAINS):
+        return False
+    if "%" in path and (
+        host != "archive.org" or re.search(r"%(?!20|21|27|28|29|2C|3A|26|22)", path, re.IGNORECASE)
+    ):
+        return False
+    return not any(part in {"", ".", ".."} for part in path.split("/"))
+
+
+BASES = {"official-cdn-stream", "official-broadcaster-stream", "public-sector-stream"}
+THEMES = ("sports", "movies", "series")
+
+
+def official(records):
+    """Use the evidence-bearing station report, not the mixed community playlist."""
+    for r in records:
+        if (
+            r["admission"] not in {"curated", "automated"}
+            or r["authorization_basis"] not in BASES
+            or not r["evidence_url"]
+            or r["in_verified_playlist"] is not True
+            or r["quarantined"] is not False
+            or r["geo_restricted"] not in (False, "unknown")
+            or r["protocol"] != "hls"
+            or r["health"]["last_status"] != "VERIFIED_WORKING"
+        ):
+            continue
+        yield {
+            "id": r["epg_id"] or "nx." + r["id"],
+            "name": r["name"],
+            "country": r["country"].upper(),
+            "language": ", ".join(r["language_names"]),
+            "url": r["stream_url"],
+            "via": "nexonic",
+            "evidence": r["evidence_url"],
+            "group": next((c for c in THEMES if c in r["categories"]), "country"),
+        }
+
+
+def live(records, directory, meta, blocked, restricted):
+    """Reviewed selections come first. Ignore unreviewed changes to an indexed feed."""
+    seen, ids, names = set(), set(), set()
+    for row in records:
+        key, url = row["id"], row["url"]
+        base = key.partition("@")[0]
+        station = meta.get(base)
+        if (
+            base in blocked
+            or key in blocked
+            or url in restricted
+            or not public_media(url)
+            or not url.endswith(".m3u8")
+            or not row.get("evidence")
+            or row["via"] not in {"iptv", "publisher", "nexonic"}
+        ):
+            continue
+        if row["via"] == "iptv" and (not station or directory.get(url, {}).get("tvg-id") != key):
+            continue
+        if station and (
+            station["is_nsfw"] != "FALSE" or station["closed"] or station["country"] != row["country"]
+        ):
+            continue
+        name = (row["country"], row["name"].casefold().strip())
+        if url in seen or key in ids or name in names:
+            continue
+        seen.add(url)
+        ids.add(key)
+        names.add(name)
+        tags = set(station["categories"].split(";")) if station else set()
+        tags.add(row["group"])
+        group = next((tag for tag in THEMES if tag in tags), "country")
+        yield dict(row, group=group, duration=-1)
+
+
+def on_demand(archive, shorts, catalogue):
+    """Pin selections by file, item and type; archive labels are not legal determinations."""
+    for pick in archive:
+        url, kind, key = pick["url"], pick["type"], pick["id"]
+        evidence = "https://archive.org/details/" + key
+        info = catalogue.get(url, {})
+        if (
+            kind not in ("movie", "series")
+            or not public_media(url)
+            or not url.endswith(".mp4")
+            or not url.startswith(f"https://archive.org/download/{key}/")
+            or info.get("x-type") != kind
+            or info.get("x-tier") != "free-vod"
+            or info.get("x-licence") not in ("Public Domain Mark 1.0", "CC0 1.0")
+            or info.get("x-source") != evidence
+            or not 0 < info.get("duration", 0) < 86400
+        ):
+            continue
+        yield dict(
+            pick,
+            id="ia." + key,
+            evidence=evidence,
+            group="episode" if kind == "series" else "film",
+            duration=info["duration"],
+            via="archive",
+            license=info["x-licence"],
+        )
+    for movie in shorts:
+        url = movie["url"]
+        if (
+            movie["license"] in ("Attribution", "Attribution - Share Alike")
+            and public_media(url)
+            and url.startswith("https://video.blender.org/object-storage/")
+            and url.endswith(".mp4")
+            and 0 < movie["seconds"] < 86400
+            and movie["evidence"] == "https://video.blender.org/videos/watch/" + movie["id"]
+        ):
+            yield dict(
+                movie, id="blender." + movie["id"], group="film", via="blender", duration=movie["seconds"]
+            )
+
+
+GROUPS = {
+    "DO": "01 Dominican Republic",
+    "CO": "02 Colombia",
+    "movies": "04 Movies Live",
+    "series": "05 Series Live",
+    "film": "06 Movies on Demand",
+    "episode": "07 Shows on Demand",
+    "US": "08 United States",
+}
+ORIGIN = {
+    "nexonic": "Nexonic",
+    "iptv": "iptv-org",
+    "publisher": "Broadcaster",
+    "archive": "Internet Archive",
+    "blender": "Blender Foundation",
+}
+
+
+def clean(value):
+    if len(value) > 190 or any(not c.isprintable() or c in "<>|" for c in value):
+        raise ValueError("Invalid field in playlist")
+    return value.strip().replace('"', "'")
+
+
+def render(rows, countries):
+    """Return a single M3U and a matching, navigable source guide."""
+    groups = defaultdict(list)
+    used = set()
+    for r in rows:
+        link = r["url"]
+        if not public_media(link) or not re.fullmatch(r"[\w.@-]+", r["id"], re.ASCII):
+            raise ValueError("Invalid media URL or identifier")
+        if link in used:
+            continue
+        used.add(link)
+        cc = r.get("country", "")
+        if r["group"] == "sports":
+            group = sports.section(r["id"])
+        elif r["group"] == "country":
+            group = GROUPS.get(cc, countries.get(cc))
+        else:
+            group = GROUPS[r["group"]]
+        if not group or (r["duration"] == -1 and cc not in countries):
+            raise ValueError("Missing country or group")
+        groups[clean(group)].append(r)
+
+    m3u = ["#EXTM3U"]
+    live_origins = [r["country"] for r in chain.from_iterable(groups.values()) if r["duration"] == -1]
+    sports_count = sum(len(items) for name, items in groups.items() if name.startswith(sports.PREFIX))
+    guide = [
+        "# Canal Mix · Channel guide",
+        "",
+        (
+            f"**Live channels:** {len(live_origins)} · **Countries and territories:** {len(set(live_origins))} · "
+            f"**Sports:** {sports_count} · **On demand:** {len(used) - len(live_origins)}"
+        ),
+        "",
+        (
+            "[Pick a team](TEAMS.md) · [Game board](GAMES.md) · [Setup and sources](README.md) · "
+            "[Open the M3U](https://raw.githubusercontent.com/pimentelaj/canal-mix/main/tv.m3u)"
+        ),
+        "",
+        (
+            "Select a title to open its source. Live groups follow a broadcast schedule. "
+            "On-demand runtimes are in minutes:seconds. Availability varies by region and time."
+        ),
+        "",
+    ]
+    for group, items in sorted(groups.items()):
+        guide += [
+            f"## {group} ({len(items)})",
+            "",
+            "| Title | Origin / runtime | Source |",
+            "|---|---|---|",
+        ]
+        for r in sorted(items, key=lambda t: (t["name"].casefold(), t["id"])):
+            key, title, seconds = r["id"], clean(r["name"]), r["duration"]
+            cc, lang = r.get("country", ""), clean(r.get("language", ""))
+            attrs = {
+                "tvg-id": key,
+                "tvg-name": title,
+                "tvg-country": cc,
+                "tvg-language": lang,
+                "group-title": group,
+            }
+            if seconds > 0:
+                attrs["tvg-type"] = "movie" if r["group"] == "film" else "series"
+            tags = " ".join(f'{k}="{clean(v)}"' for k, v in attrs.items() if v)
+            m3u += [f"#EXTINF:{seconds} {tags},{title}", r["url"]]
+            site = r["evidence"]
+            if not re.fullmatch(r"https?://[a-zA-Z0-9.-]+(?::\d{2,5})?[/A-Za-z0-9%._~:+&=?#,-]*", site):
+                raise ValueError("Malformed evidence URL")
+            note = f"{seconds // 60}:{seconds % 60:02d}" if seconds > 0 else countries[cc]
+            source = ORIGIN[r["via"]]
+            if r.get("license"):
+                source += " · " + r["license"]
+            escaped = html.escape(title, quote=False).replace("[", "&#91;").replace("]", "&#93;")
+            guide.append(f"| [{escaped}]({site}) | {clean(note)} | {source} |")
+        guide.append("")
+    return "\n".join(m3u) + "\n", "\n".join(guide)
+
+
+def quality_gate(text, previous, floors):
+    """Reject a partial refresh, even if it was an HTTP 200 with a valid heading."""
+    entries = parse_m3u(text)
+    if len(entries) != text.count("#EXTINF:"):
+        raise ValueError("Duplicate or flagged media")
+    counts = Counter()
+    ids, countries = set(), set()
+    for link, fields in entries.items():
+        key = fields.get("tvg-id")
+        if not public_media(link) or not key or key in ids or not fields.get("group-title"):
+            raise ValueError("Missing metadata, duplicate ID or unsafe URL")
+        ids.add(key)
+        counts[fields["group-title"]] += 1
+        if fields["duration"] == -1 and link.endswith(".m3u8"):
+            if fields["group-title"].startswith(sports.PREFIX):
+                counts["sports"] += 1
+            countries.add(fields["tvg-country"])
+            counts["live"] += 1
+        elif fields["duration"] > 0 and link.endswith(".mp4"):
+            counts["on_demand"] += 1
+        else:
+            raise ValueError("Inconsistent media type")
+    counts.update({"countries": len(countries), "total": len(entries)})
+    for field, minimum in floors.items():
+        if counts[field] < minimum:
+            raise ValueError(f"{field}: {counts[field]} below required {minimum}")
+    if previous and len(entries) * 100 < previous.count("#EXTINF:") * 85:
+        raise ValueError("Refusing to remove over 15% of the previous playlist")
+    return counts
+
+
+def table(text, key, required):
+    reader = csv.DictReader(io.StringIO(text.lstrip("\ufeff")))
+    if not {key, *required}.issubset(reader.fieldnames or []):
+        raise ValueError(f"Invalid directory header: expected {key}")
+    rows = {}
+    for row in reader:
+        if not row[key] or None in row or any(row[c] is None for c in required):
+            raise ValueError("Malformed directory row")
+        rows[row[key]] = row
+    return rows
+
+
+def assemble(inputs, config, picks, library, previous, now):
+    report = json.loads(inputs["nexonic"])
+    age = now - datetime.fromisoformat(report["reference_time"])
+    if not -timedelta(hours=1) <= age <= timedelta(hours=72):
+        raise ValueError("Channel report timestamp is stale or in the future")
+    restricted = set()
+    data = {
+        "countries": table(inputs["countries"], "code", ["name"]),
+        "channels": table(inputs["channels"], "id", ["categories", "closed", "country", "is_nsfw"]),
+        "blocked": table(inputs["blocked"], "channel", ["reason"]),
+        "iptv": parse_m3u(inputs["iptv"], restricted),
+        "nexonic": report["channels"],
+        "movies": parse_m3u(inputs["movies"]),
+        "series": parse_m3u(inputs["series"]),
+    }
+    for key, rows in data.items():
+        if len(rows) < config["input_minimum"][key]:
+            raise ValueError(f"Incomplete input: {key}")
+    countries = {code: v["name"] for code, v in data["countries"].items()}
+    blocked = set(data["blocked"]).union(config["exclude_ids"])
+    live_rows = live(
+        chain(picks, official(data["nexonic"])), data["iptv"], data["channels"], blocked, restricted
+    )
+    library_rows = on_demand(library["archive"], library["shorts"], data["movies"] | data["series"])
+    text, guide = render(chain(live_rows, library_rows), countries)
+    return text, guide, quality_gate(text, previous, config["minimum"])
+
+
+NX = "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/"
+DB = "https://raw.githubusercontent.com/iptv-org/database/master/data/"
+SOURCES = {
+    "iptv": "https://iptv-org.github.io/iptv/index.m3u",
+    "channels": DB + "channels.csv",
+    "countries": DB + "countries.csv",
+    "blocked": DB + "blocklist.csv",
+    "nexonic": NX + "reports/channels.json",
+    "movies": NX + "playlists/vod/movies.m3u",
+    "series": NX + "playlists/vod/series.m3u",
+}
+LIMIT = 16 * 1024 * 1024
+
+
+def download(url):
+    if url not in SOURCES.values():
+        raise ValueError("Unexpected directory URL")
+    with urlopen(url, timeout=35) as response:
+        if response.status != 200 or response.url != url:
+            raise ValueError("Unexpected upstream response")
+        data = response.read(LIMIT + 1)
+        if len(data) > LIMIT:
+            raise ValueError("Oversized directory")
+        length = response.headers.get("Content-Length")
+        if length is not None and len(data) != int(length):
+            raise ValueError("Directory Content-Length mismatch")
+        return data.decode("utf-8-sig")
+
+
+def refresh(root, fetch=download):
+    """Fetch and validate everything before replacing either local output."""
+
+    def settings(name):
+        return json.loads((root / (name + ".json")).read_text(encoding="utf-8-sig"))
+
+    output = root / "tv.m3u"
+    previous = output.read_text(encoding="utf-8") if output.exists() else None
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        data = dict(zip(SOURCES, pool.map(fetch, SOURCES.values())))
+    playlist, guide, counts = assemble(
+        data,
+        settings("config"),
+        settings("picks"),
+        settings("library"),
+        previous,
+        datetime.now(timezone.utc),
+    )
+    with TemporaryDirectory(dir=root) as staging:
+        temp = Path(staging)
+        for name, text in [("GUIDE.md", guide), ("tv.m3u", playlist)]:
+            (temp / name).write_bytes(text.encode("utf-8"))
+        (temp / "GUIDE.md").replace(root / "GUIDE.md")
+        (temp / "tv.m3u").replace(output)
+    return counts
+
+
+if __name__ == "__main__":
+    stats = refresh(Path(__file__).resolve().parent)
+    keys = ("total", "live", "countries", "sports", "on_demand", *GROUPS.values())
+    print(json.dumps({k: stats[k] for k in keys}))

@@ -1,0 +1,64 @@
+name: Refresh Canal Mix
+
+on:
+  schedule:
+    - cron: '43 9 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - mix.py
+      - test_mix.py
+      - sports.py
+      - test_sports.py
+      - games.py
+      - test_games.py
+      - config.json
+      - picks.json
+      - library.json
+      - .github/workflows/refresh.yml
+
+concurrency:
+  group: canal-mix-main
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Check out this revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+      - name: Run offline tests
+        run: python3 -B -m unittest -v
+      - name: Rebuild and validate the playlist
+        run: python3 -B mix.py
+      - name: Refresh three days of game listings
+        shell: bash
+        run: |
+          if ! python3 -B games.py; then
+            echo '::warning::Schedule fetch failed. Preserving the previously dated game board.'
+            echo 'The previous game board remains in use. Check its dates.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Publish validated changes together
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- tv.m3u GUIDE.md GAMES.md
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo 'No listing changes.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Refresh Canal Mix listings' -- tv.m3u GUIDE.md GAMES.md
+          git push origin HEAD:refs/heads/main
+          echo 'Published validated changes.' >> "$GITHUB_STEP_SUMMARY"
