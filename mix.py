@@ -270,7 +270,7 @@ def render(rows, countries):
 
     m3u = ["#EXTM3U"]
     live_origins = [r["country"] for r in chain.from_iterable(groups.values()) if r["duration"] == -1]
-    sports_count = sum(len(items) for name, items in groups.items() if name.startswith(sports.PREFIX))
+    sports_count = sum(len(items) for name, items in groups.items() if name in sports.ORDER)
     guide = [
         "# WEPA · Channel guide",
         "",
@@ -291,7 +291,8 @@ def render(rows, countries):
         ),
         "",
     ]
-    for group, items in sorted(groups.items()):
+    for group in sorted(groups, key=sports.sort_key):
+        items = groups[group]
         guide += [
             f"## {group} ({len(items)})",
             "",
@@ -341,7 +342,7 @@ def quality_gate(text, previous, floors):
         ids.add(key)
         counts[fields["group-title"]] += 1
         if fields["duration"] == -1 and link.endswith(".m3u8"):
-            if fields["group-title"].startswith(sports.PREFIX):
+            if fields["group-title"] in sports.ORDER:
                 counts["sports"] += 1
             countries.add(fields["tvg-country"])
             counts["live"] += 1

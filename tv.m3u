@@ -43,61 +43,61 @@ https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWE
 https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SupermusicaTV.co@SD" tvg-name="Supermusica TV" tvg-country="CO" tvg-language="Spanish" group-title="02 Colombia",Supermusica TV
 https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
-#EXTINF:-1 tvg-id="NFLChannel.us@SD" tvg-name="NFL Channel - News & Replays" tvg-country="US" tvg-language="English" group-title="03.01 Sports - NFL coverage",NFL Channel - News & Replays
+#EXTINF:-1 tvg-id="NFLChannel.us@SD" tvg-name="NFL Channel - News & Replays" tvg-country="US" tvg-language="English" group-title="NFL",NFL Channel - News & Replays
 https://dai.google.com/linear/hls/event/v4CTWEdUSzqQgJtYB9rmrw/master.m3u8
-#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us@SD" tvg-name="CBS Sports Golazo Network" tvg-country="US" tvg-language="English" group-title="03.02 Sports - Soccer",CBS Sports Golazo Network
-https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
-#EXTINF:-1 tvg-id="UEFAHighlights.us" tvg-name="UEFA Champions League Channel - Highlights & Replays" tvg-country="US" tvg-language="English" group-title="03.02 Sports - Soccer",UEFA Champions League Channel - Highlights & Replays
-https://dai.google.com/linear/hls/event/ydKcHHYQSt27vbSP38xMVw/master.m3u8
-#EXTINF:-1 tvg-id="WeAreTottenham.uk" tvg-name="We Are Tottenham TV" tvg-country="UK" tvg-language="English" group-title="03.02 Sports - Soccer",We Are Tottenham TV
-https://30a-tv.com/feeds/zeasn/tottenham.m3u8
-#EXTINF:-1 tvg-id="30AGolfKingdom.us@SD" tvg-name="30A Golf Kingdom" tvg-country="US" tvg-language="English" group-title="03.03 Sports - Golf",30A Golf Kingdom
+#EXTINF:-1 tvg-id="30AGolfKingdom.us@SD" tvg-name="30A Golf Kingdom" tvg-country="US" tvg-language="English" group-title="GOLF",30A Golf Kingdom
 https://30a-tv.com/feeds/vidaa/golf.m3u8
-#EXTINF:-1 tvg-id="30AWeLoveCars.us@SD" tvg-name="30A We Love Cars" tvg-country="US" tvg-language="English" group-title="03.04 Sports - Motorsports",30A We Love Cars
+#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us@SD" tvg-name="CBS Sports Golazo Network" tvg-country="US" tvg-language="English" group-title="Soccer",CBS Sports Golazo Network
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+#EXTINF:-1 tvg-id="UEFAHighlights.us" tvg-name="UEFA Champions League Channel - Highlights & Replays" tvg-country="US" tvg-language="English" group-title="Soccer",UEFA Champions League Channel - Highlights & Replays
+https://dai.google.com/linear/hls/event/ydKcHHYQSt27vbSP38xMVw/master.m3u8
+#EXTINF:-1 tvg-id="WeAreTottenham.uk" tvg-name="We Are Tottenham TV" tvg-country="UK" tvg-language="English" group-title="Soccer",We Are Tottenham TV
+https://30a-tv.com/feeds/zeasn/tottenham.m3u8
+#EXTINF:-1 tvg-id="30AWeLoveCars.us@SD" tvg-name="30A We Love Cars" tvg-country="US" tvg-language="English" group-title="Racing",30A We Love Cars
 https://30a-tv.com/feeds/vidaa/cars.m3u8
-#EXTINF:-1 tvg-id="RaceCentral.us" tvg-name="Race Central TV" tvg-country="US" tvg-language="English" group-title="03.04 Sports - Motorsports",Race Central TV
+#EXTINF:-1 tvg-id="RaceCentral.us" tvg-name="Race Central TV" tvg-country="US" tvg-language="English" group-title="Racing",Race Central TV
 https://rpn.bozztv.com/gusa/gusa-racecentral/index.m3u8
-#EXTINF:-1 tvg-id="TVSTurbo.us@SD" tvg-name="TVS Turbo Network" tvg-country="US" tvg-language="English" group-title="03.04 Sports - Motorsports",TVS Turbo Network
+#EXTINF:-1 tvg-id="TVSTurbo.us@SD" tvg-name="TVS Turbo Network" tvg-country="US" tvg-language="English" group-title="Racing",TVS Turbo Network
 https://rpn.bozztv.com/gusa/gusa-tvsturbo/index.m3u8
-#EXTINF:-1 tvg-id="FightTVPlus.us" tvg-name="FightTVplus" tvg-country="US" tvg-language="English" group-title="03.05 Sports - Combat",FightTVplus
+#EXTINF:-1 tvg-id="FightTVPlus.us" tvg-name="FightTVplus" tvg-country="US" tvg-language="English" group-title="Combat",FightTVplus
 https://rpn.bozztv.com/gusa/gusa-fighttvplus/index.m3u8
-#EXTINF:-1 tvg-id="TVSBoxing.us@SD" tvg-name="TVS Boxing Network" tvg-country="US" tvg-language="English" group-title="03.05 Sports - Combat",TVS Boxing Network
+#EXTINF:-1 tvg-id="TVSBoxing.us@SD" tvg-name="TVS Boxing Network" tvg-country="US" tvg-language="English" group-title="Combat",TVS Boxing Network
 https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8
-#EXTINF:-1 tvg-id="TVSBowlingNetwork.us@SD" tvg-name="TVS Bowling Network" tvg-country="US" tvg-language="English" group-title="03.06 Sports - Bowling",TVS Bowling Network
+#EXTINF:-1 tvg-id="TVSBowlingNetwork.us@SD" tvg-name="TVS Bowling Network" tvg-country="US" tvg-language="English" group-title="Bowling",TVS Bowling Network
 https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8
-#EXTINF:-1 tvg-id="LacrosseTV.us@SD" tvg-name="LAX Sports Network" tvg-country="US" tvg-language="English" group-title="03.07 Sports - Lacrosse",LAX Sports Network
+#EXTINF:-1 tvg-id="LacrosseTV.us@SD" tvg-name="LAX Sports Network" tvg-country="US" tvg-language="English" group-title="Lacrosse",LAX Sports Network
 https://1840769862.rsc.cdn77.org/FTF/LSN_SCTE.m3u8
-#EXTINF:-1 tvg-id="30ADarcizzleOffshore.us@SD" tvg-name="30A Darcizzle Offshore" tvg-country="US" tvg-language="English" group-title="03.08 Sports - Outdoors",30A Darcizzle Offshore
+#EXTINF:-1 tvg-id="30ADarcizzleOffshore.us@SD" tvg-name="30A Darcizzle Offshore" tvg-country="US" tvg-language="English" group-title="Outdoors",30A Darcizzle Offshore
 https://30a-tv.com/darcizzle.m3u8
-#EXTINF:-1 tvg-id="HuntingFishingClub.us" tvg-name="Hunting & Fishing Club TV" tvg-country="US" tvg-language="English" group-title="03.08 Sports - Outdoors",Hunting & Fishing Club TV
+#EXTINF:-1 tvg-id="HuntingFishingClub.us" tvg-name="Hunting & Fishing Club TV" tvg-country="US" tvg-language="English" group-title="Outdoors",Hunting & Fishing Club TV
 https://rpn.bozztv.com/dvrfl04/itv04030/index.m3u8
-#EXTINF:-1 tvg-id="CBSSportsHQ.us@SD" tvg-name="CBS Sports HQ" tvg-country="US" tvg-language="English" group-title="03.09 Sports - News and analysis",CBS Sports HQ
+#EXTINF:-1 tvg-id="CBSSportsHQ.us@SD" tvg-name="CBS Sports HQ" tvg-country="US" tvg-language="English" group-title="News & analysis",CBS Sports HQ
 https://dai.google.com/linear/hls/event/9Lq0ERvoSR-z9AwvFS-xYA/master.m3u8
-#EXTINF:-1 tvg-id="RealitateaSportiva.ro@SD" tvg-name="Realitatea Sportiva" tvg-country="RO" tvg-language="Romanian" group-title="03.09 Sports - News and analysis",Realitatea Sportiva
+#EXTINF:-1 tvg-id="RealitateaSportiva.ro@SD" tvg-name="Realitatea Sportiva" tvg-country="RO" tvg-language="Romanian" group-title="News & analysis",Realitatea Sportiva
 https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
-#EXTINF:-1 tvg-id="SportsLineLive.us" tvg-name="SportsLine Live" tvg-country="US" tvg-language="English" group-title="03.09 Sports - News and analysis",SportsLine Live
+#EXTINF:-1 tvg-id="SportsLineLive.us" tvg-name="SportsLine Live" tvg-country="US" tvg-language="English" group-title="News & analysis",SportsLine Live
 https://dai.google.com/linear/hls/event/L9VPCcC-T1-c5m2BbQCh_A/master.m3u8
-#EXTINF:-1 tvg-id="AstrahanRuSport.ru@SD" tvg-name="Astrahan.Ru Sport" tvg-country="RU" tvg-language="Russian" group-title="03.10 Sports - Multisport",Astrahan.Ru Sport
+#EXTINF:-1 tvg-id="AstrahanRuSport.ru@SD" tvg-name="Astrahan.Ru Sport" tvg-country="RU" tvg-language="Russian" group-title="Mixed events",Astrahan.Ru Sport
 https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
-#EXTINF:-1 tvg-id="DTPlay.bo@SD" tvg-name="DT Play" tvg-country="BO" tvg-language="Spanish" group-title="03.10 Sports - Multisport",DT Play
+#EXTINF:-1 tvg-id="DTPlay.bo@SD" tvg-name="DT Play" tvg-country="BO" tvg-language="Spanish" group-title="Mixed events",DT Play
 https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
-#EXTINF:-1 tvg-id="LTV7.lv@SD" tvg-name="LTV7" tvg-country="LV" tvg-language="Latvian" group-title="03.10 Sports - Multisport",LTV7
+#EXTINF:-1 tvg-id="LTV7.lv@SD" tvg-name="LTV7" tvg-country="LV" tvg-language="Latvian" group-title="Mixed events",LTV7
 https://lsm.eu.cdns-redge.media/livehls/o2/lsm-live/live/ltv7_pasaule/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="MNBSport.mn@SD" tvg-name="MNB Sport" tvg-country="MN" tvg-language="Mongolian" group-title="03.10 Sports - Multisport",MNB Sport
+#EXTINF:-1 tvg-id="MNBSport.mn@SD" tvg-name="MNB Sport" tvg-country="MN" tvg-language="Mongolian" group-title="Mixed events",MNB Sport
 https://live.mnb.mn/hls/mnb_sport.stream.m3u8
-#EXTINF:-1 tvg-id="SportsTVPlus.us@SD" tvg-name="SportsTVplus" tvg-country="US" tvg-language="English" group-title="03.10 Sports - Multisport",SportsTVplus
+#EXTINF:-1 tvg-id="SportsTVPlus.us@SD" tvg-name="SportsTVplus" tvg-country="US" tvg-language="English" group-title="Mixed events",SportsTVplus
 https://rpn.bozztv.com/gusa/gusa-sporttvplus/index.m3u8
-#EXTINF:-1 tvg-id="TalentTV.lk@HD" tvg-name="Talent TV" tvg-country="LK" tvg-language="English" group-title="03.10 Sports - Multisport",Talent TV
+#EXTINF:-1 tvg-id="TalentTV.lk@HD" tvg-name="Talent TV" tvg-country="LK" tvg-language="English" group-title="Mixed events",Talent TV
 https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8
-#EXTINF:-1 tvg-id="TVSSports.us@SD" tvg-name="TVS All American" tvg-country="US" tvg-language="English" group-title="03.10 Sports - Multisport",TVS All American
+#EXTINF:-1 tvg-id="TVSSports.us@SD" tvg-name="TVS All American" tvg-country="US" tvg-language="English" group-title="Mixed events",TVS All American
 https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8
-#EXTINF:-1 tvg-id="TVSClassicSports.us@SD" tvg-name="TVS Classic Sports" tvg-country="US" tvg-language="English" group-title="03.10 Sports - Multisport",TVS Classic Sports
+#EXTINF:-1 tvg-id="TVSClassicSports.us@SD" tvg-name="TVS Classic Sports" tvg-country="US" tvg-language="English" group-title="Mixed events",TVS Classic Sports
 https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8
-#EXTINF:-1 tvg-id="TVSTelRaNetwork.us@SD" tvg-name="TVS Tel Ra Network" tvg-country="US" tvg-language="English" group-title="03.10 Sports - Multisport",TVS Tel Ra Network
+#EXTINF:-1 tvg-id="TVSTelRaNetwork.us@SD" tvg-name="TVS Tel Ra Network" tvg-country="US" tvg-language="English" group-title="Mixed events",TVS Tel Ra Network
 https://rpn.bozztv.com/gusa/gusa-tvstn/index.m3u8
-#EXTINF:-1 tvg-id="TVSSportsBureau.us@SD" tvg-name="TVS TeleSports" tvg-country="US" tvg-language="English" group-title="03.10 Sports - Multisport",TVS TeleSports
+#EXTINF:-1 tvg-id="TVSSportsBureau.us@SD" tvg-name="TVS TeleSports" tvg-country="US" tvg-language="English" group-title="Mixed events",TVS TeleSports
 https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8
-#EXTINF:-1 tvg-id="TVSWomenSports.us@SD" tvg-name="TVS Women's Sports Network" tvg-country="US" tvg-language="English" group-title="03.10 Sports - Multisport",TVS Women's Sports Network
+#EXTINF:-1 tvg-id="TVSWomenSports.us@SD" tvg-name="TVS Women's Sports Network" tvg-country="US" tvg-language="English" group-title="Mixed events",TVS Women's Sports Network
 https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
 #EXTINF:-1 tvg-id="30AGeorgiaHollywoodReview.us@SD" tvg-name="30A Georgia Hollywood Review" tvg-country="US" tvg-language="English" group-title="04 United States",30A Georgia Hollywood Review
 https://30a-tv.com/gh.m3u8

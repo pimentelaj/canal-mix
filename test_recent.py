@@ -164,5 +164,6 @@ class RecentTests(unittest.TestCase):
         for line in ["git add -- ", "commit -m "]:
             fields = next(x for x in job.splitlines() if line in x).split(" -- ")[1].split()
             self.assertEqual(
-                set(fields), {"tv.m3u", "GUIDE.md", "GAMES.md", "recent.json", "WATCH.md", "CINEMA.md"}
+                set(fields),
+                {"tv.m3u", "GUIDE.md", "GAMES.md", "fixtures.json", "recent.json", "WATCH.md", "CINEMA.md"},
             )

@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/pimentelaj/canal-mix/main/tv.m3u
 | Groups | What to look for |
 |---|---|
 | 01 Dominican Republic · 02 Colombia | Local television, news and music |
-| 03.01–03.10 Sports | NFL coverage, soccer, golf, motorsports, combat, bowling, lacrosse, outdoors, news and multisport |
+| NFL · GOLF · Soccer · Racing · Combat · Bowling · Lacrosse · Outdoors · News & analysis · Mixed events | Channel categories. No number or “Sports -” prefix; the network’s own name is unchanged. |
 | 04 United States | Other U.S. live channels |
 | 05.01–05.02 Live movies and series | Scheduled broadcasts. Tune in to what is playing now. |
 | 06.01–06.06 Features | Films organized by decade, newest decade first |
@@ -33,7 +33,10 @@ Each channel appears once. Sports take priority over other genres, then movies, 
 
 ### Pick a team or game
 
-- **Inside Lit:** open the groups starting with `03.`. `03.01 Sports - NFL coverage` has the NFL news and replay channel, not NFL Network. Player categories come from the playlist. A TV schedule in Lit also depends on compatible guide data.[3][10][11]
+- **Inside Lit:** choose a category such as `NFL` or `GOLF` to see the channels. Lit uses playlist groups and the available guide data.[10][11] The M3U only includes real feeds; it cannot run a lookup when a team is selected. NFL Channel is for coverage and replays, not live NFL games or NFL Network.[3]
+- **In the WEPA player:** use the NFL, MLB, NBA, NHL or WNBA folders, or select a soccer league. Search across all teams. The GOLF folder separates 30A Golf Kingdom from official tournament listings. A scheduled event is not a live stream. Static pages use the dated schedule and external viewing options.
+- **Live team checks on this computer:** with Python 3.11+ and time-zone data, run `python localtv.py` from the project and open the printed loopback address. `--chrome` opens Chrome on Windows. The companion reads public schedules for listed teams only and stops after 30 minutes without requests. It is not an IPTV server. If current data is unavailable, WEPA shows a dated listing or the official guide, never an assumed live game.
+- **Selecting a team:** only a fresh in-progress game and a corresponding U.S. feed can trigger playback. An explicit CBS Sports Golazo listing can use that soccer channel; CBS Sports HQ and NFL Channel never stand in for game networks. To use your own authorized coverage, select **Use my channel for this game** and choose a trusted local M3U. Only an unambiguous exact network name and a plain HTTPS HLS URL are eligible. Confirm the host for this game. The file is not uploaded or stored, and the choice expires when the page reloads. Playback connects directly to the provider. No private or credential-bearing playlist belongs in this repository.
 - **On a phone or computer:** [pick a team](TEAMS.md) to open its current schedule, or choose a matchup on the [game board](GAMES.md). NFL names open the league's viewing guide. Other team links open ESPN schedules or fixtures. Check local availability and any subscription requirement at the provider.[12][13]
 - **Times and networks:** the game board covers three Eastern dates for the listed leagues, not live scores. A network listing isn't a stream. A regional newscast or sports recap is not labeled as live game access. Off-season leagues can have no games in the window.
 
@@ -47,7 +50,7 @@ Lit supports on-demand media from playlists.[2] Some players show the files unde
 
 ## Change the mix
 
-Edit the inputs, **not** `tv.m3u`, `recent.json`, `GUIDE.md`, `GAMES.md`, `WATCH.md` or `CINEMA.md`. The playlist and channel guide are published together. If a schedule source is unavailable, the game board keeps its previous dates.
+Edit the inputs, **not** `tv.m3u`, `recent.json`, `GUIDE.md`, `GAMES.md`, `fixtures.json`, `WATCH.md` or `CINEMA.md`. The playlist and channel guide are published together. If a schedule source is unavailable, the game board keeps its previous dates.
 
 - [`picks.json`](picks.json) — selected live feeds. Copy an entry and supply its public broadcaster page, exact HTTPS HLS URL, station ID, country, language and group (`country`, `sports`, `movies` or `series`). `via: iptv` requires the exact ID and URL to remain in the iptv-org index. `via: publisher` is for a reviewed, direct publisher feed. Check that it plays without a login or special headers first.
 - [`library.json`](library.json) — selected Internet Archive files and Blender Foundation shorts. Archive entries must still match the upstream URL, identifier, type, duration rules and public-domain/CC0 label. `reviewed_seconds` and `reviewed_label` pin newly checked movie editions. The `holmes` collection has multiple numbered files for one upstream listing; retain the exact source spelling and collection order when adding episodes. Existing episode 1 and episode 23 use their own files. For open shorts, retain the creator page and attribution.[24]
@@ -64,10 +67,11 @@ Streams play directly from their sources. Some work in a TV app but not a web br
 
 ### Refresh and checks
 
-[GitHub Actions](.github/workflows/refresh.yml) runs daily at **09:43 UTC**, on changes to the inputs or builder on `main`, and on **Run workflow**. An unchanged build makes no commit. To build locally, use Python 3.11+:
+[GitHub Actions](.github/workflows/refresh.yml) runs daily at **09:43 UTC**, on changes to the inputs or builder on `main`, and on **Run workflow**. An unchanged build makes no commit. To build locally, use Python 3.11+ and Node.js 22+ for the player tests:
 
 ```sh
 python -m unittest -v
+node --test test_teams.cjs
 python recent.py
 python mix.py
 python games.py
@@ -76,7 +80,7 @@ python watch.py
 
 For the playlist, a failed download, invalid input, stale station report, missing group minimum, duplicate output ID or loss of more than 15% of total entries or live stations stops publication. The previous GitHub files remain available. Inspect the failing run before lowering limits. Scheduled times can vary; the workflow status shows the most recent run.
 
-`games.py` separately reads daily public ESPN scoreboards. It checks the league and date, converts to Eastern time, and keeps the old dated board if a schedule source fails. A sports-data outage need not stop a good TV refresh. The team directory links to external schedules and is maintained separately. `sports.py` assigns known station IDs to sports groups; new sports stations appear under Multisport until categorized. To build the board locally you need the America/New_York time-zone database (install the Python `tzdata` package if absent).
+`games.py` separately reads daily public ESPN scoreboards. It checks the league and date, converts to Eastern time, and keeps the old dated board if a schedule source fails. A sports-data outage need not stop a good TV refresh. The same three-day window is saved as `fixtures.json` without live status or media URLs. Team IDs and links are in the player’s `clubs` block and [team directory](TEAMS.md); review them for roster changes between seasons. `sports.py` assigns known station IDs to sports groups; new sports stations appear under Mixed events until categorized. To build the board locally you need the America/New_York time-zone database (install the Python `tzdata` package if absent).
 
 The job reads directories and requests a small byte range to check the file type of new episode URLs. It does not download full episodes. New or changed files must pass the MP4 header check. This is not a playback test. Only episodes in the latest 42 Eastern dates can appear in the recent groups; a publisher may list fewer. On a failed episode refresh the job keeps the previous snapshot, still applying the date cutoff. The two external release guides keep their last dates on a failed listing refresh. Check the run summary for warnings.
 

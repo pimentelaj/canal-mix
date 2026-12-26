@@ -38,13 +38,19 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | [Señal Colombia](https://www.senalcolombia.tv/senal-en-vivo) | Colombia | Nexonic |
 | [Supermusica TV](https://www.hvmultiplay.co/phone/supermusica.html) | Colombia | Nexonic |
 
-## 03.01 Sports - NFL coverage (1)
+## NFL (1)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [NFL Channel - News &amp; Replays](https://www.cbssports.com/watch/nfl-channel) | United States | Broadcaster |
 
-## 03.02 Sports - Soccer (3)
+## GOLF (1)
+
+| Title | Origin / runtime | Source |
+|---|---|---|
+| [30A Golf Kingdom](https://30atelevision.com/title/golf-kingdom/) | United States | iptv-org |
+
+## Soccer (3)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -52,13 +58,7 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | [UEFA Champions League Channel - Highlights &amp; Replays](https://www.cbssports.com/watch/uefa-champions-league-channel) | United States | Broadcaster |
 | [We Are Tottenham TV](https://30atelevision.com/title/we-are-tottenham-tv/) | United Kingdom | Broadcaster |
 
-## 03.03 Sports - Golf (1)
-
-| Title | Origin / runtime | Source |
-|---|---|---|
-| [30A Golf Kingdom](https://30atelevision.com/title/golf-kingdom/) | United States | iptv-org |
-
-## 03.04 Sports - Motorsports (3)
+## Racing (3)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -66,33 +66,33 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | [Race Central TV](https://30a-tv.com/m3u8-channels) | United States | Broadcaster |
 | [TVS Turbo Network](https://www.watchyour.tv/live.php?id=793) | United States | iptv-org |
 
-## 03.05 Sports - Combat (2)
+## Combat (2)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [FightTVplus](https://30a-tv.com/m3u8-channels) | United States | Broadcaster |
 | [TVS Boxing Network](https://www.watchyour.tv/live.php?id=786) | United States | iptv-org |
 
-## 03.06 Sports - Bowling (1)
+## Bowling (1)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [TVS Bowling Network](https://www.watchyour.tv/live.php?id=833) | United States | iptv-org |
 
-## 03.07 Sports - Lacrosse (1)
+## Lacrosse (1)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [LAX Sports Network](https://30atelevision.com/title/lax-sports-network-tv/) | United States | Broadcaster |
 
-## 03.08 Sports - Outdoors (2)
+## Outdoors (2)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [30A Darcizzle Offshore](https://30a-tv.com/facebook-live/) | United States | iptv-org |
 | [Hunting &amp; Fishing Club TV](https://30a-tv.com/m3u8-channels) | United States | Broadcaster |
 
-## 03.09 Sports - News and analysis (3)
+## News & analysis (3)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -100,7 +100,7 @@ Select a title to open its source. Live groups follow a broadcast schedule. On-d
 | [Realitatea Sportiva](https://www.realitateasportiva.net/) | Romania | iptv-org |
 | [SportsLine Live](https://www.cbssports.com/watch/sportsline) | United States | Broadcaster |
 
-## 03.10 Sports - Multisport (11)
+## Mixed events (11)
 
 | Title | Origin / runtime | Source |
 |---|---|---|

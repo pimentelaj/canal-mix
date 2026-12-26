@@ -13,8 +13,8 @@ def fixture():
         "competitions": [
             {
                 "competitors": [
-                    {"homeAway": "home", "team": {"displayName": "Home Club"}},
-                    {"homeAway": "away", "team": {"displayName": "Visiting Club"}},
+                    {"homeAway": "home", "team": {"displayName": "Home Club", "id": "7"}},
+                    {"homeAway": "away", "team": {"displayName": "Visiting Club", "id": "8"}},
                 ],
                 "geoBroadcasts": [
                     {"region": "us", "type": {"shortName": "TV"}, "media": {"shortName": "NFL Net"}},
@@ -111,3 +111,39 @@ class GamesTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 games.update(name, day, lambda u: b'{"leagues":[{"slug":"wrong"}],"events":[]}')
             self.assertIn("Visiting Club at Home Club", name.read_text(encoding="utf-8"))
+
+    def test_calendar_uses_same_dates_and_only_display_fields(self):
+        import json
+        import tempfile
+
+        import games
+
+        def read(url):
+            league = url.split("/scoreboard?")[0].split("/")[-1]
+            event = fixture()
+            event["competitions"][0]["id"] = event["id"]
+            for i, side in enumerate(event["competitions"][0]["competitors"]):
+                side["team"].update(id=str(i + 1), abbreviation="T" + str(i))
+            event["competitions"][0]["status"] = {
+                "type": {"state": "in", "completed": False, "name": "STATUS_IN_PROGRESS"}
+            }
+            events = [event] if league == "nfl" and "20261226" in url else []
+            return json.dumps({"leagues": [{"slug": league}], "events": events}).encode()
+
+        with tempfile.TemporaryDirectory() as td:
+            board = Path(td) / "GAMES.md"
+            games.update(board, date(2026, 12, 26), read)
+            snapshot = board.with_name("fixtures.json")
+            self.assertTrue(snapshot.exists(), "No fallback calendar for static browsers")
+            prior = snapshot.read_bytes()
+            data = json.loads(prior)
+            self.assertEqual(data["first"], "20261226")
+            self.assertEqual(data["last"], "20261228")
+            self.assertEqual(len(data["games"]["football/nfl"]), 1)
+            self.assertIn(b'"NFL Net"', prior)
+            self.assertNotIn(b'"links"', prior)
+            self.assertNotIn(b"STATUS_IN_PROGRESS", prior)
+            self.assertNotIn(b'"Radio"', prior)
+            with self.assertRaises(KeyError):
+                games.update(board, date(2026, 12, 26), lambda _: b"{}")
+            self.assertEqual(prior, snapshot.read_bytes())

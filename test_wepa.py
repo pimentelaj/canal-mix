@@ -58,8 +58,8 @@ class WepaTests(unittest.TestCase):
             [
                 "01 Dominican Republic",
                 "02 Colombia",
-                "03.01 Sports - NFL coverage",
-                "03.03 Sports - Golf",
+                "NFL",
+                "GOLF",
                 "04 United States",
                 "05.01 Live movie channels",
                 "05.02 Live series channels",

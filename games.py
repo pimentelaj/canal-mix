@@ -64,6 +64,8 @@ LEAGUES = {
     "LaLiga": "soccer/esp.1",
     "Liga MX": "soccer/mex.1",
     "Colombia": "soccer/col.1",
+    "Serie A": "soccer/ita.1",
+    "Championship": "soccer/eng.2",
 }
 
 
@@ -139,6 +141,59 @@ def fetch(url):
         return body
 
 
+def calendar(first, data):
+    """Three days of static listings only. Never export a stale live state or stream URL."""
+    listings = {value: [] for value in LEAGUES.values()}
+    seen = set()
+    for (league, day), events in data.items():
+        for event in events:
+            instant = datetime.fromisoformat(event["date"])
+            if instant.tzinfo is None or instant.astimezone(EASTERN).date() != day:
+                continue
+            match = event["competitions"][0]
+            key = (league, event["id"])
+            if key in seen:
+                continue
+            teams = {side["homeAway"]: str(side["team"].get("id", "")) for side in match["competitors"]}
+            if not all(teams.get(side, "").isdigit() for side in ("home", "away")):
+                continue
+            if not str(event["id"]).isdigit() or teams["home"] == teams["away"]:
+                continue
+            state = match.get("status", {}).get("type", {}).get("name", "")
+            if state in {"STATUS_CANCELED", "STATUS_CANCELLED", "STATUS_POSTPONED", "STATUS_SUSPENDED"}:
+                continue
+            seen.add(key)
+            media = [
+                label(b.get("media", {}).get("shortName", ""))
+                for b in match.get("geoBroadcasts", [])
+                if b.get("region") == "us"
+                and b.get("type", {}).get("shortName", "").lower() in {"streaming", "tv"}
+            ]
+            listings[LEAGUES[league]].append(
+                {
+                    "id": str(event["id"]),
+                    "start": event["date"],
+                    "timed": bool(match.get("timeValid", True)),
+                    **teams,
+                    "nets": list(dict.fromkeys(net for net in media if net)),
+                }
+            )
+    if not any(listings.values()):
+        raise ValueError("No team identities, keeping the previous calendar")
+    return (
+        json.dumps(
+            {
+                "first": first.strftime("%Y%m%d"),
+                "last": (first + timedelta(days=2)).strftime("%Y%m%d"),
+                "games": listings,
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n"
+    )
+
+
 def update(path, first, read=fetch):
     def load(pair):
         name, date = pair
@@ -158,9 +213,13 @@ def update(path, first, read=fetch):
     with ThreadPoolExecutor(max_workers=3) as pool:
         data = dict(pool.map(load, pairs))
     rendered = board(first, lambda league, day: data[(league, day)])
+    dated = calendar(first, data)
     with TemporaryDirectory(dir=path.parent) as root:
         temp = Path(root) / "GAMES.md"
+        snapshot = Path(root) / "fixtures.json"
         temp.write_bytes(rendered.encode("utf-8"))
+        snapshot.write_bytes(dated.encode("utf-8"))
+        snapshot.replace(path.with_name("fixtures.json"))
         temp.replace(path)
 
 

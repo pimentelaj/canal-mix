@@ -15,6 +15,9 @@ class PublicationTests(unittest.TestCase):
             self.assertIn("      - " + name + "\n", job)
         self.assertIn("cron: '43 9 * * *'", job)
         self.assertIn("python3 -B mix.py", job)
+        self.assertIn("node --test test_teams.cjs", job)
+        self.assertIn("      - test_teams.cjs\n", job)
+        self.assertIn("      - docs/index.html\n", job)
 
     def test_player_uses_the_live_playlist_not_a_frozen_copy(self):
         page = ROOT / "docs/index.html"

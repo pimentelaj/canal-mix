@@ -4,7 +4,7 @@
 
 Select a matchup for game details or a league for team schedules. These are U.S. TV and streaming listings, not direct streams. A subscription or local access may be required. NFL Network is not the free NFL Channel. Times and TV assignments can change.
 
-[NFL](TEAMS.md#nfl) · [NBA](TEAMS.md#nba) · [WNBA](TEAMS.md#wnba) · [MLB](TEAMS.md#mlb) · [NHL](TEAMS.md#nhl) · [MLS](TEAMS.md#mls) · [Premier League](TEAMS.md#premier-league) · [LaLiga](TEAMS.md#laliga) · [Liga MX](TEAMS.md#liga-mx) · [Colombia](TEAMS.md#colombia)
+[NFL](TEAMS.md#nfl) · [NBA](TEAMS.md#nba) · [WNBA](TEAMS.md#wnba) · [MLB](TEAMS.md#mlb) · [NHL](TEAMS.md#nhl) · [MLS](TEAMS.md#mls) · [Premier League](TEAMS.md#premier-league) · [LaLiga](TEAMS.md#laliga) · [Liga MX](TEAMS.md#liga-mx) · [Colombia](TEAMS.md#colombia) · [Serie A](TEAMS.md#serie-a) · [Championship](TEAMS.md#championship)
 
 [All sports on TV](https://www.espn.com/where-to-watch) · [NFL viewing options](https://www.nfl.com/ways-to-watch/team-schedule) · [PGA Tour](https://www.espn.com/where-to-watch/leagues/pga)
 
@@ -55,8 +55,25 @@ Select a matchup for game details or a league for team schedules. These are U.S.
 | 10:00 AM | [Brighton &amp; Hove Albion at Fulham](https://www.espn.com/soccer/match/_/gameId/401878734/brighton-hove-albion-fulham) | Peacock |
 | 10:00 AM | [Brentford at Ipswich Town](https://www.espn.com/soccer/match/_/gameId/401879196/brentford-ipswich-town) | Peacock |
 | 10:00 AM | [AFC Bournemouth at Tottenham Hotspur](https://www.espn.com/soccer/match/_/gameId/401878731/afc-bournemouth-tottenham-hotspur) | Peacock |
-| 12:30 PM | [Liverpool at Hull City](https://www.espn.com/soccer/match/_/gameId/401878733/liverpool-hull-city) | NBC, Universo, Tele |
+| 12:30 PM | Liverpool at Hull City | NBC, Universo, Tele |
 | 3:00 PM | [Manchester City at Newcastle United](https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united) | NBC, Tele, Universo |
+
+### [Championship](TEAMS.md#championship)
+
+| ET | Game details | Listed networks |
+|---|---|---|
+| 7:30 AM | [Burnley at Bolton Wanderers](https://www.espn.com/soccer/match/_/gameId/401880075/burnley-bolton-wanderers) | Paramount+ |
+| 7:30 AM | [Middlesbrough at Sheffield United](https://www.espn.com/soccer/match/_/gameId/401879681/middlesbrough-sheffield-united) | Check listings |
+| 10:00 AM | [Birmingham City at Blackburn Rovers](https://www.espn.com/soccer/match/_/gameId/401880076/birmingham-city-blackburn-rovers) | Paramount+ |
+| 10:00 AM | [Millwall at Cardiff City](https://www.espn.com/soccer/match/_/gameId/401880074/millwall-cardiff-city) | Check listings |
+| 10:00 AM | [Southampton at Charlton Athletic](https://www.espn.com/soccer/match/_/gameId/401880073/southampton-charlton-athletic) | Paramount+ |
+| 10:00 AM | [West Bromwich Albion at Lincoln City](https://www.espn.com/soccer/match/_/gameId/401880072/west-bromwich-albion-lincoln-city) | Check listings |
+| 10:00 AM | [Watford at Portsmouth](https://www.espn.com/soccer/match/_/gameId/401880071/watford-portsmouth) | Check listings |
+| 10:00 AM | [Derby County at Preston North End](https://www.espn.com/soccer/match/_/gameId/401880070/derby-county-preston-north-end) | Check listings |
+| 10:00 AM | [Bristol City at Queens Park Rangers](https://www.espn.com/soccer/match/_/gameId/401880069/bristol-city-queens-park-rangers) | Check listings |
+| 10:00 AM | [Wrexham at Stoke City](https://www.espn.com/soccer/match/_/gameId/401879680/wrexham-stoke-city) | Paramount+ |
+| 10:00 AM | [Norwich City at West Ham United](https://www.espn.com/soccer/match/_/gameId/401879679/norwich-city-west-ham-united) | Paramount+ |
+| 10:00 AM | [Swansea City at Wolverhampton Wanderers](https://www.espn.com/soccer/match/_/gameId/401879678/swansea-city-wolverhampton-wanderers) | Paramount+ |
 
 ## Sunday, December 27
 

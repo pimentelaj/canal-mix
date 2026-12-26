@@ -6,7 +6,7 @@
 
 Select a league and then a team for its current schedule. Check the TV column or the league’s viewing guide. A listing is not a subscription or a promise that the game is in WEPA.
 
-[NFL](#nfl) · [NBA](#nba) · [WNBA](#wnba) · [MLB](#mlb) · [NHL](#nhl) · [MLS](#mls) · [Premier League](#premier-league) · [LaLiga](#laliga) · [Liga MX](#liga-mx) · [Colombia](#colombia)
+[NFL](#nfl) · [NBA](#nba) · [WNBA](#wnba) · [MLB](#mlb) · [NHL](#nhl) · [MLS](#mls) · [Premier League](#premier-league) · [LaLiga](#laliga) · [Liga MX](#liga-mx) · [Colombia](#colombia) · [Serie A](#serie-a) · [Championship](#championship)
 
 **More viewing guides:** [NCAA Football](https://www.espn.com/where-to-watch/leagues/college-football) · [NCAA men's basketball](https://www.espn.com/where-to-watch/leagues/mens-college-basketball) · [NCAA women's basketball](https://www.espn.com/where-to-watch/leagues/womens-college-basketball) · [Champions League](https://www.espn.com/where-to-watch/leagues/uefa.champions) · [PGA Tour](https://www.espn.com/where-to-watch/leagues/pga) · [UFC](https://www.espn.com/where-to-watch/leagues/ufc) · [F1](https://www.espn.com/where-to-watch/leagues/f1)
 
@@ -221,6 +221,42 @@ Team names open the NFL’s viewing guide. **Schedule** opens ESPN. NFL Network 
 | [Cúcuta Deportivo](https://www.espn.com/soccer/team/fixtures/_/id/6101/cucuta-deportivo) | [Llaneros FC](https://www.espn.com/soccer/team/fixtures/_/id/7915/llaneros-fc) |
 | [Deportes Tolima](https://www.espn.com/soccer/team/fixtures/_/id/5489/deportes-tolima) | [Millonarios](https://www.espn.com/soccer/team/fixtures/_/id/5484/millonarios) |
 | [Deportivo Cali](https://www.espn.com/soccer/team/fixtures/_/id/2672/deportivo-cali) | [Once Caldas](https://www.espn.com/soccer/team/fixtures/_/id/2919/once-caldas) |
+
+## Serie A
+
+[Back to leagues](#leagues) · [All viewing options](https://www.espn.com/where-to-watch)
+
+| Team schedules | Team schedules |
+|---|---|
+| [AC Milan](https://www.espn.com/soccer/team/fixtures/_/id/103/ac-milan) | [Juventus](https://www.espn.com/soccer/team/fixtures/_/id/111/juventus) |
+| [AS Roma](https://www.espn.com/soccer/team/fixtures/_/id/104/as-roma) | [Lazio](https://www.espn.com/soccer/team/fixtures/_/id/112/lazio) |
+| [Atalanta](https://www.espn.com/soccer/team/fixtures/_/id/105/atalanta) | [Lecce](https://www.espn.com/soccer/team/fixtures/_/id/113/lecce) |
+| [Bologna](https://www.espn.com/soccer/team/fixtures/_/id/107/bologna) | [Monza](https://www.espn.com/soccer/team/fixtures/_/id/4007/monza) |
+| [Cagliari](https://www.espn.com/soccer/team/fixtures/_/id/2925/cagliari) | [Napoli](https://www.espn.com/soccer/team/fixtures/_/id/114/napoli) |
+| [Como](https://www.espn.com/soccer/team/fixtures/_/id/2572/como) | [Parma](https://www.espn.com/soccer/team/fixtures/_/id/115/parma) |
+| [Fiorentina](https://www.espn.com/soccer/team/fixtures/_/id/109/fiorentina) | [Sassuolo](https://www.espn.com/soccer/team/fixtures/_/id/3997/sassuolo) |
+| [Frosinone](https://www.espn.com/soccer/team/fixtures/_/id/4057/frosinone) | [Torino](https://www.espn.com/soccer/team/fixtures/_/id/239/torino) |
+| [Genoa](https://www.espn.com/soccer/team/fixtures/_/id/3263/genoa) | [Udinese](https://www.espn.com/soccer/team/fixtures/_/id/118/udinese) |
+| [Internazionale](https://www.espn.com/soccer/team/fixtures/_/id/110/internazionale) | [Venezia](https://www.espn.com/soccer/team/fixtures/_/id/17530/venezia) |
+
+## Championship
+
+[Back to leagues](#leagues) · [All viewing options](https://www.espn.com/where-to-watch)
+
+| Team schedules | Team schedules |
+|---|---|
+| [Birmingham City](https://www.espn.com/soccer/team/fixtures/_/id/392/birmingham-city) | [Portsmouth](https://www.espn.com/soccer/team/fixtures/_/id/385/portsmouth) |
+| [Blackburn Rovers](https://www.espn.com/soccer/team/fixtures/_/id/365/blackburn-rovers) | [Preston North End](https://www.espn.com/soccer/team/fixtures/_/id/394/preston-north-end) |
+| [Bolton Wanderers](https://www.espn.com/soccer/team/fixtures/_/id/358/bolton-wanderers) | [Queens Park Rangers](https://www.espn.com/soccer/team/fixtures/_/id/334/queens-park-rangers) |
+| [Bristol City](https://www.espn.com/soccer/team/fixtures/_/id/333/bristol-city) | [Sheffield United](https://www.espn.com/soccer/team/fixtures/_/id/398/sheffield-united) |
+| [Burnley](https://www.espn.com/soccer/team/fixtures/_/id/379/burnley) | [Southampton](https://www.espn.com/soccer/team/fixtures/_/id/376/southampton) |
+| [Cardiff City](https://www.espn.com/soccer/team/fixtures/_/id/347/cardiff-city) | [Stoke City](https://www.espn.com/soccer/team/fixtures/_/id/336/stoke-city) |
+| [Charlton Athletic](https://www.espn.com/soccer/team/fixtures/_/id/372/charlton-athletic) | [Swansea City](https://www.espn.com/soccer/team/fixtures/_/id/318/swansea-city) |
+| [Derby County](https://www.espn.com/soccer/team/fixtures/_/id/374/derby-county) | [Watford](https://www.espn.com/soccer/team/fixtures/_/id/395/watford) |
+| [Lincoln City](https://www.espn.com/soccer/team/fixtures/_/id/314/lincoln-city) | [West Bromwich Albion](https://www.espn.com/soccer/team/fixtures/_/id/383/west-bromwich-albion) |
+| [Middlesbrough](https://www.espn.com/soccer/team/fixtures/_/id/369/middlesbrough) | [West Ham United](https://www.espn.com/soccer/team/fixtures/_/id/371/west-ham-united) |
+| [Millwall](https://www.espn.com/soccer/team/fixtures/_/id/391/millwall) | [Wolverhampton Wanderers](https://www.espn.com/soccer/team/fixtures/_/id/380/wolverhampton-wanderers) |
+| [Norwich City](https://www.espn.com/soccer/team/fixtures/_/id/381/norwich-city) | [Wrexham](https://www.espn.com/soccer/team/fixtures/_/id/352/wrexham) |
 
 ## About the links
 

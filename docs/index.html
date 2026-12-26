@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>WEPA · Live TV, movies &amp; shows</title>
+<title>WEPA · Teams, live TV &amp; movies</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='10' fill='%230B2321'/%3E%3Ccircle cx='22' cy='22' r='17' fill='none' stroke='%23ffce78' stroke-width='2.4'/%3E%3Cpath d='M18 12 33 22 18 32Z M12 17h2v10h-2Z' fill='%23ffce78'/%3E%3C/svg%3E"><meta name="color-scheme" content="dark"><meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src https: blob:; connect-src https:; base-uri 'none'; object-src 'none'; form-action 'none'; frame-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src https: blob:; connect-src 'self' https:; base-uri 'none'; object-src 'none'; form-action 'none'; frame-src 'none'">
 <style>
 :root{--bg:#0b1b1b;--panel:#112827;--bright:#fbfaf0;--ink:#d9e4db;--line:#2c4340;--dim:#a0b7b2;--gold:#ffce78;--sea:#8de0c5;--mono:'Cascadia Mono',Consolas,monospace}
 *{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 'Segoe UI',Arial,sans-serif}body{min-height:100dvh}
@@ -57,11 +57,83 @@ dialog{background:#132b28;color:var(--ink);width:min(545px,calc(100% - 28px));ma
 #copyStatus{font-size:14px;color:var(--sea)}#copyStatus:empty{display:none}#help h3{margin:20px 0 4px;color:var(--gold);font-size:16px}#help summary{cursor:pointer}#help .guideLabel{font-size:14px;color:var(--dim)}
 #help .dialog-top{display:flex;justify-content:space-between;align-items:center;gap:8px}#help h2{margin:0}#help details{margin:12px 0}#help pre{white-space:pre-wrap;overflow-wrap:anywhere}#file{display:none}
 @media(max-width:405px){#tips{font-size:12px;padding:0 8px}.foot{row-gap:12px}#help{padding:15px}}
+
+/* League folders use the same sea green, ivory and gold as the TV library. */
+#folderBar,.leagueHead,.fresh,.leagueFoot,.club,.eventSides,.eventHeader,.broadcasters,.teamLinks,.aux,.fixtureRow,.golfLinks,#teamActions,#localActions{display:flex;align-items:center}
+#folderBar{gap:8px;padding:18px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.folder{display:inline-flex;gap:9px;align-items:center;justify-content:center;border:1px solid #385450;border-radius:8px;padding:0 21px;color:var(--ink);font-size:16px;font-weight:650;line-height:1.2;min-height:46px}
+.folder svg{width:19px;height:19px;color:var(--sea)}.folder:first-child{margin-right:12px}.folder:hover,.club:hover,.aux:hover{background:#1c3935;color:var(--bright)}
+.folder[aria-current=true],.watchBtn{background:var(--gold);color:#162920;border-color:var(--gold)}.folder[aria-current=true] svg{color:inherit;fill:currentColor}
+.folder[aria-current=true]:focus-visible,.watchBtn:focus-visible{outline:3px solid white;outline-offset:2px}
+.leagueHead{gap:12px;min-height:78px}.leagueHead h1{font-size:clamp(22px,2.1vw,32px);line-height:1.1;color:var(--bright);letter-spacing:-.04em}
+.smCount,.fresh,.leagueFoot{color:#adbfba;font-size:14px}.smCount{padding-top:5px}.fresh{margin-left:auto;gap:14px}.fresh button{font-size:14px;gap:8px;padding:0 12px}.fresh svg{height:17px;width:17px}
+#teamDesk[data-ready=error] #asOf{color:var(--gold)}#leagueHead select{background:#152d2b;border:1px solid #56746d;border-radius:7px;min-height:44px;padding:0 12px;color:var(--bright);font-weight:600;max-width:100%}
+#leagueContent,#golfArea{display:grid;grid-template-columns:minmax(318px,.96fr) minmax(395px,1.65fr);gap:clamp(22px,3vw,58px);align-items:start;padding-bottom:24px}
+#teamDesk .roster,#detailPane,#match,#sportExtras{min-width:0}
+#teamFind{width:100%;max-width:none;margin:0 0 11px;height:49px}#teamFind input{min-width:0}
+#teamList{display:block;max-height:clamp(320px,calc(100dvh - 410px),695px);padding:2px 7px 2px 0;scrollbar-gutter:stable}
+.club{width:100%;gap:13px;padding:11px 13px;text-align:left;border:1px solid transparent;border-radius:8px;line-height:1.3;min-height:64px;margin-bottom:4px;scroll-margin-block:6px;transition:background .1s}
+.club[aria-current=true]{border-color:#689083;background:#1d3c36}.club[aria-current=true] .clubName{color:var(--gold)}.badge{font:700 13px/1 var(--mono);letter-spacing:-.04em;color:var(--bright);display:inline-flex;align-items:center;justify-content:center;min-width:47px;height:35px;border-radius:5px;background:color-mix(in srgb,var(--team,#42665b) 56%,#0a191a);border:1px solid color-mix(in srgb,var(--team,#42665b) 60%,#aec2bb)}
+.club .info{flex:1;min-width:0;display:grid;gap:4px}.clubName{font-size:clamp(15px,1.18vw,18px);font-weight:630;overflow-wrap:anywhere}.club .sub{color:#adc6bc;font-size:13px}.club .hot{color:var(--sea);font-weight:600}.club svg{width:15px;color:#9ab6ad}.club[aria-current=true] svg{color:var(--gold)}
+#noTeams{padding:16px 0;color:var(--dim)}#clearClubs,.textButton{color:var(--sea);text-decoration:underline;text-underline-offset:3px}
+#match{border:1px solid #365650;border-radius:14px;overflow:hidden;background:#112a27}
+.matchTop{position:relative;isolation:isolate;padding:clamp(21px,2.2vw,34px);background:#13332f;overflow:hidden}
+.matchTop:after{position:absolute;content:'';width:390px;height:390px;border:1px solid #70938947;border-radius:50%;right:-85px;top:-96px;box-shadow:0 0 0 30px #13332f,0 0 0 31px #38574f,0 0 0 65px #13332f,0 0 0 66px #38574f;z-index:-1;opacity:.7}
+.eventHeader{gap:10px;justify-content:space-between;flex-wrap:wrap}.eventHeader b,.eyebrow,.networkTag{font:650 12px/1.4 var(--mono);color:var(--sea);letter-spacing:.09em;text-transform:uppercase}.eventHeader .clockStamp{font-size:15px;font-weight:650;color:var(--bright)}
+.eventSides{justify-content:space-between;gap:12px;margin:28px 0 2px}.side{display:flex;flex-direction:column;flex:1;min-width:0;align-items:flex-start;gap:10px}.side.home{align-items:flex-end;text-align:right}.side h2{font-size:clamp(21px,2.45vw,39px);font-weight:700;color:var(--bright);line-height:1.12;letter-spacing:-.035em;overflow-wrap:anywhere;text-wrap:balance}.side.selected h2{color:var(--gold)}
+.side .badge{min-width:54px;height:39px;font-size:16px;padding:6px}.atSign{font:15px var(--mono);color:#a9c7bd;padding-top:43px}.fixtureFoot{padding:18px clamp(21px,2.2vw,34px) 21px}
+.networkTag{color:#adc5be;font-weight:500;white-space:nowrap}.broadcasters{gap:10px;align-items:baseline;flex-wrap:wrap}.tvNames{font-size:17px;font-weight:600;color:var(--bright);overflow-wrap:anywhere}.noStream{font-size:14px;line-height:1.48;color:#b9cdc6;margin:8px 0 12px;max-width:72ch}
+.teamLinks,#teamActions,#localActions,.golfLinks{flex-wrap:wrap;gap:9px 17px}.teamLinks a,.golfLinks a,.leagueFoot a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;text-decoration-thickness:1px;text-underline-offset:4px}.teamLinks .primaryLink{border:1px solid #5d8e80;background:#1a3f37;padding:0 15px;border-radius:7px;color:#e1f6ea;text-decoration:none}.teamLinks .primaryLink:hover,.teamLinks .primaryLink:focus-visible{background:#24564c}
+.watchBtn{min-height:46px;padding:9px 18px;border-radius:8px;font-weight:700;font-size:16px;display:inline-flex;gap:10px;align-items:center;justify-content:center;line-height:1.25}.watchBtn svg{stroke:none;fill:currentColor;width:15px}.watchBtn:hover{background:#ffe2ac}
+#pair{font-size:14px;line-height:1.48;padding-top:12px}#pair summary{cursor:pointer;color:var(--sea);font-weight:550;min-height:35px;align-content:center}#pair p{max-width:65ch;margin:8px 0;color:#bad0c6}#pair select{max-width:100%;min-height:42px;padding:10px;background:#183832;border:1px solid var(--line);border-radius:5px}
+#sportExtras{margin-top:20px}#sportExtras h3{font-size:16px;font-weight:600;margin:0 0 8px;color:var(--bright)}.fixtureRow,.aux{width:100%;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.4}.fixtureRow time{font-size:14px;color:#adbfba;text-align:right}.aux{border:1px solid #35554c;border-radius:8px;background:#112927;text-align:left;justify-content:flex-start;padding:12px 16px;margin-top:12px}.aux svg{color:var(--sea);fill:currentColor;stroke:none;width:18px}.aux span{display:grid;gap:1px}.aux small{color:#a7c0b6;font-size:13px}
+.leagueFoot{border-top:1px solid var(--line);padding:6px 0 16px;gap:10px;flex-wrap:wrap;justify-content:space-between;line-height:1.5}.srOnly{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#golfArea{grid-template-columns:1.1fr 1fr;align-items:center}.golfArt{border-radius:14px;overflow:hidden}.golfArt svg{width:100%;height:auto;border:0;stroke:none}.golfText h2{font-size:clamp(30px,3.4vw,52px);line-height:1.08;color:var(--bright);margin:10px 0;letter-spacing:-.04em}.golfText p{margin:12px 0 19px;line-height:1.6;color:#bdd1c8}.golfLinks{margin-top:13px}
+#returnStrip{font-size:14px;color:var(--dim);flex-wrap:wrap;gap:12px;padding:10px 0}#body.theater{display:block;padding-top:0}#body.theater .panel,#body.theater #start{display:none}#body.theater .viewer{width:min(100%,930px);max-width:100%;margin:auto;display:block}#body.theater .now{padding:12px 0}
+@media(min-width:1000px){#teamDesk .roster{position:sticky;top:10px}#body:not(.theater) .scroller{max-height:clamp(295px,calc(100dvh - 338px),756px)}}
+@media(max-width:1150px){.folder{padding-inline:13px;font-size:15px;gap:6px}#leagueContent{grid-template-columns:minmax(300px,1fr) minmax(350px,1.45fr);gap:19px}.eventSides{gap:7px}.club{gap:10px;padding:9px}.fresh{gap:8px}.smCount{font-size:13px}}
+@media(max-width:925px){#folderBar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:13px 0}.folder:first-child{margin-right:0}.folder{padding:0 4px}.leagueHead{min-height:65px;flex-wrap:wrap;padding:11px 0;gap:9px}.leagueHead .fresh{gap:7px;font-size:13px}.leagueHead .fresh button{padding:0 9px}#teamList{max-height:500px}#leagueContent{grid-template-columns:minmax(232px,1fr) minmax(325px,1.45fr);gap:15px}.badge{font-size:11px;min-width:38px}.club{gap:7px;padding:7px 6px}.club svg{width:12px}.clubName{font-size:14px}.side h2{font-size:22px}.matchTop,.fixtureFoot{padding:16px}.matchTop:after{opacity:.44}.broadcasters{gap:4px 9px}.eventHeader b{font-size:11px}.tvNames{font-size:16px}.eventHeader .clockStamp{font-size:14px}.atSign{font-size:12px}.side .badge{font-size:13px;min-width:40px;height:32px}}
+@media(max-width:675px){#leagueContent,#golfArea{display:flex;flex-direction:column;align-items:stretch;gap:16px}.folder{font-size:14px;min-width:0;min-height:44px}.folder svg{height:17px;width:17px}.club{padding:10px 12px;gap:12px;margin-bottom:2px;min-height:52px}.clubName{font-size:16px}#teamList{max-height:226px}#teamFind{margin-bottom:5px;height:44px}#sportExtras{margin-top:12px}.leagueHead .fresh{font-size:12px}#asOf{text-align:right;line-height:1.3}.smCount{display:none}.roster .badge{width:42px;height:32px;font-size:12px}.leagueFoot{gap:3px}#leagueHead select{font-size:14px;max-width:45%;padding:0 5px}.eventSides{margin:16px 0 2px}.teamLinks{gap:5px 13px}.matchTop:after{opacity:.35}#match{scroll-margin-top:6px}}
+@media(max-width:540px){#folderBar{gap:5px}.folder{font-size:13px;gap:4px;padding-inline:2px}.folder svg{display:none}#checkAgain svg{display:none}.leagueHead h1{font-size:20px}.leagueHead .fresh button{font-size:12px}.fresh{max-width:54%}#teamDesk[data-soccer=true] .fresh{max-width:none;width:100%;justify-content:space-between}.side h2{font-size:20px}#asOf{max-width:119px}.club .sub{font-size:12px}#teamList{max-height:198px}.leagueHead{padding:7px 0;min-height:57px}.eventHeader .clockStamp{font-size:13px}.side .badge{height:28px;font-size:12px}.matchTop,.fixtureFoot{padding:14px}.noStream{font-size:13px}.teamLinks a,.golfLinks a{font-size:13px}.badge{min-width:38px}.broadcasters{gap:7px}.atSign{padding-top:39px}.golfText{padding:0 3px}.leagueFoot{font-size:13px}}
+@media(max-width:360px){.folder{font-size:12px}.side h2{font-size:18px}.fresh{max-width:57%}.leagueHead h1{font-size:18px}.clubName{font-size:15px}.leagueHead .fresh button{padding:0 6px}}
 </style></head>
 <body><div class="page">
 <header><div class="brand"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19.5" stroke-width="2.8"/><path d="M17 12 33 22 17 32Z" fill="currentColor" stroke="none"/><path d="M10 17v10" stroke-width="3"/></svg><b>WEPA</b><span class="tag">Web player</span></div>
-<label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5"/></svg><input id="search" disabled type="search" aria-label="Search all channels and titles" placeholder="Search all channels and titles" autocomplete="off" spellcheck="false"><kbd class="optional">/</kbd></label>
+<label class="find" id="videoFind"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5"/></svg><input id="search" disabled type="search" aria-label="Search all channels and titles" placeholder="Search all channels and titles" autocomplete="off" spellcheck="false"><kbd class="optional">/</kbd></label>
 <div class="tools"><button class="tool ghost" id="tips" aria-label="Playlist and guides"><svg class="optional" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h12M3 19h10M18 13l5 3-5 3Z"/></svg>Playlist &amp; guides</button></div></header>
+<nav id="folderBar" hidden aria-label="Choose a folder"></nav>
+<div class="leagueHead" id="returnStrip" hidden><button class="tool ghost" id="returnTeam">← Back to teams</button><span id="routeLabel"></span></div>
+<main id="teamDesk" hidden aria-label="League folders">
+  <div id="leagueHead" class="leagueHead">
+    <h1 id="leagueTitle">Teams</h1><span class="smCount" id="leagueCount"></span>
+    <label class="srOnly" for="soccerSelect">Soccer league</label><select hidden id="soccerSelect"></select>
+    <div class="fresh"><span id="asOf" role="status"></span><button id="checkAgain" class="tool ghost" title="Refresh game listings" aria-label="Refresh game listings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 7M20 4v7h-7"/></svg>Refresh</button></div>
+  </div>
+  <div id="leagueContent">
+   <section class="roster" aria-label="Choose a team">
+    <label class="find" id="teamFind"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5"/></svg><input id="clubSearch" type="search" aria-label="Find a team across all leagues" placeholder="Find any team" spellcheck="false" autocomplete="off"><kbd class="optional">/</kbd></label>
+    <div id="teamList" class="scroller"></div>
+    <div id="noTeams" hidden>No teams found. <button id="clearClubs">Clear search</button></div>
+   </section>
+   <section id="detailPane" aria-label="Game and viewing options"><div id="match" aria-live="polite"></div><div id="sportExtras"></div></section>
+  </div>
+  <div id="golfArea" hidden>
+   <div class="golfArt"><svg viewBox="0 0 620 330" role="img" aria-label="Illustrated golf green at sunset" preserveAspectRatio="xMidYMid slice">
+     <path d="M0 0h620v330H0z" fill="#9ec5ae"/><circle cx="435" cy="87" r="66" fill="#ffe09f"/>
+     <path d="M0 109L118 48l92 49 49-7 91 43 94-29 56 23 120-62v201H0Z" fill="#407b6e"/>
+     <path d="M0 102q174 71 316 48T620 106v224H0" fill="#236456"/>
+     <path d="M0 158q218-37 435 28t185 32v112H0" fill="#427e56"/>
+     <path d="M0 216q164 23 344-36t276-38v188H0" fill="#215949"/>
+     <ellipse cx="400" cy="232" rx="295" ry="45" fill="#72a773"/><ellipse cx="420" cy="239" rx="211" ry="31" fill="#8bb67a"/>
+     <path d="M389 238V61" stroke="#fff9dd" stroke-width="5"/><path d="m392 63 82 20-82 24Z" fill="#f76d50"/>
+     <path d="M0 224q211 33 319 60t301-2v48H0Z" fill="#103d33"/><path d="M0 248q168 67 362 82H0" fill="#0a2c28"/>
+    </svg></div>
+   <div class="golfText"><span class="eyebrow">GOLF · CHANNEL</span><h2>30A Golf Kingdom</h2><p>Watch the channel here. For a specific tournament, check the PGA TOUR coverage below.</p>
+   <button class="watchBtn" id="golfPlay">▶ Play channel</button>
+   <div class="golfLinks"><a href="https://www.pgatour.com/schedule" target="_blank" rel="noopener noreferrer">Tournament schedule ↗</a><a href="https://www.pgatour.com/watch/coverage" target="_blank" rel="noopener noreferrer">PGA TOUR coverage ↗</a></div></div>
+  </div>
+  <div class="leagueFoot"><span id="navHint">Select a team to check its game.</span><span>Eastern time · U.S. listings via <a href="https://www.espn.com/where-to-watch" target="_blank" rel="noopener noreferrer">ESPN ↗</a></span></div>
+</main>
 <div id="notice" role="status">Loading WEPA…</div>
 <noscript>Turn on JavaScript to open the player, or import the public M3U in your TV app.</noscript>
 <button id="reload" class="tool" hidden>Try again</button><button id="restore" class="tool" hidden>Restore WEPA order</button>
@@ -90,7 +162,7 @@ dialog{background:#132b28;color:var(--ink);width:min(545px,calc(100% - 28px));ma
 <div class="controls"><button class="action primary" id="playNow">Play</button><button class="action" id="stop" hidden>Stop</button><button class="action ghost" id="full"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 7V2h5m6 0h5v5m0 6v5h-5m-6 0H2v-5"/></svg>Full screen</button></div>
 </div><div id="start"><p>Quick picks</p><div id="try"></div></div>
 </section></main>
-<div class="foot"><div class="hints"><span><kbd>↑</kbd> <kbd>↓</kbd> Browse</span><span><kbd>←</kbd> <kbd>→</kbd> Switch list</span><span><kbd>Enter</kbd> Play</span><span><kbd>Space</kbd> Pause</span><span><kbd>F</kbd> Full screen</span><span><kbd>Esc</kbd> Back</span></div><span><a href="https://github.com/pimentelaj/canal-mix/blob/main/GAMES.md" target="_blank" rel="noopener noreferrer">Games</a> · <a href="https://github.com/pimentelaj/canal-mix/blob/main/TEAMS.md" target="_blank" rel="noopener noreferrer">Teams</a> · <a href="https://github.com/pimentelaj/canal-mix/blob/main/WATCH.md" target="_blank" rel="noopener noreferrer">New shows</a> · <a href="https://github.com/pimentelaj/canal-mix/blob/main/CINEMA.md" target="_blank" rel="noopener noreferrer">New movies</a></span></div>
+<div id="libraryFoot" class="foot"><div class="hints"><span><kbd>↑</kbd> <kbd>↓</kbd> Browse</span><span><kbd>←</kbd> <kbd>→</kbd> Switch list</span><span><kbd>Enter</kbd> Play</span><span><kbd>Space</kbd> Pause</span><span><kbd>F</kbd> Full screen</span><span><kbd>Esc</kbd> Back</span></div><span><a href="https://github.com/pimentelaj/canal-mix/blob/main/GAMES.md" target="_blank" rel="noopener noreferrer">Games</a> · <a href="https://github.com/pimentelaj/canal-mix/blob/main/TEAMS.md" target="_blank" rel="noopener noreferrer">Teams</a> · <a href="https://github.com/pimentelaj/canal-mix/blob/main/WATCH.md" target="_blank" rel="noopener noreferrer">New shows</a> · <a href="https://github.com/pimentelaj/canal-mix/blob/main/CINEMA.md" target="_blank" rel="noopener noreferrer">New movies</a></span></div>
 </div>
 <dialog id="help" aria-labelledby="helpTitle">
 <div class="dialog-top"><h2 id="helpTitle">Playlist &amp; guides</h2><button class="tool" id="close">Close</button></div>
@@ -102,6 +174,10 @@ dialog{background:#132b28;color:var(--ink);width:min(545px,calc(100% - 28px));ma
 <h3>Viewing guides</h3>
 <div id="guides"><a href="https://github.com/pimentelaj/canal-mix/blob/main/GUIDE.md" target="_blank" rel="noopener noreferrer">Channels &amp; credits</a><a href="https://github.com/pimentelaj/canal-mix/blob/main/GAMES.md" target="_blank" rel="noopener noreferrer">Game board</a><a href="https://github.com/pimentelaj/canal-mix/blob/main/TEAMS.md" target="_blank" rel="noopener noreferrer">Find a team</a><a href="https://github.com/pimentelaj/canal-mix/blob/main/WATCH.md" target="_blank" rel="noopener noreferrer">Recent shows</a><a href="https://github.com/pimentelaj/canal-mix/blob/main/CINEMA.md" target="_blank" rel="noopener noreferrer">Recent films</a></div>
 <p class="guideLabel">These links open schedules and release listings, not extra streams. Some providers require a subscription or purchase.</p>
+<h3>Teams and golf</h3>
+<p>Choose a league and select a team to check the game. A current game starts only if there is a matching live channel. Otherwise the team panel shows the schedule and U.S. viewing options. Some broadcasters require a subscription or local access. NFL Channel carries news and replays, not NFL Network games.</p>
+<p>The WEPA Teams desktop launcher checks game status as you select a team. A standalone HTML file or static web page shows schedules only. A Lit M3U contains channel categories instead, so only groups with real feeds appear there. GOLF offers a channel and links to tournament coverage.</p>
+<p>To pair a broadcast you can watch, open <b>Use my channel</b> for the listed game. Select a local M3U with an exact network name and a plain HTTPS .m3u8 link. No credentials, private URLs or protected streams. You must confirm the channel. The file is not uploaded; the choice lasts only for this game in this tab. Playback connects directly to that host.</p>
 <h3>Watch here</h3>
 <p>Choose a section and a title. Press / to search, Enter to play, Space to pause, F for full screen and Esc to go back. Reload for the latest lineup.</p>
 <p>This browser player is separate from Lit IPTV. Channels can vary by region and browser. Media comes directly from each source only when you press play.</p>
@@ -441,19 +517,441 @@ THE SOFTWARE.
   "ia.The_Show1922": "Comedy",
   "ia.tillies-punctured-romance-1914_202304": "Romance"
 }</script>
+<script type="application/json" id="clubs">{"NFL":{"sport":"football/nfl","teams":[{"id":"22","abbr":"ARI","name":"Arizona Cardinals","schedule":"https://www.espn.com/nfl/team/schedule/_/name/ari","color":"a40227","watch":"https://www.nfl.com/ways-to-watch/team-schedule/arizona-cardinals"},{"id":"1","abbr":"ATL","name":"Atlanta Falcons","schedule":"https://www.espn.com/nfl/team/schedule/_/name/atl","color":"a71930","watch":"https://www.nfl.com/ways-to-watch/team-schedule/atlanta-falcons"},{"id":"33","abbr":"BAL","name":"Baltimore Ravens","schedule":"https://www.espn.com/nfl/team/schedule/_/name/bal","color":"29126f","watch":"https://www.nfl.com/ways-to-watch/team-schedule/baltimore-ravens"},{"id":"2","abbr":"BUF","name":"Buffalo Bills","schedule":"https://www.espn.com/nfl/team/schedule/_/name/buf","color":"00338d","watch":"https://www.nfl.com/ways-to-watch/team-schedule/buffalo-bills"},{"id":"29","abbr":"CAR","name":"Carolina Panthers","schedule":"https://www.espn.com/nfl/team/schedule/_/name/car","color":"0085ca","watch":"https://www.nfl.com/ways-to-watch/team-schedule/carolina-panthers"},{"id":"3","abbr":"CHI","name":"Chicago Bears","schedule":"https://www.espn.com/nfl/team/schedule/_/name/chi","color":"0b1c3a","watch":"https://www.nfl.com/ways-to-watch/team-schedule/chicago-bears"},{"id":"4","abbr":"CIN","name":"Cincinnati Bengals","schedule":"https://www.espn.com/nfl/team/schedule/_/name/cin","color":"fb4f14","watch":"https://www.nfl.com/ways-to-watch/team-schedule/cincinnati-bengals"},{"id":"5","abbr":"CLE","name":"Cleveland Browns","schedule":"https://www.espn.com/nfl/team/schedule/_/name/cle","color":"472a08","watch":"https://www.nfl.com/ways-to-watch/team-schedule/cleveland-browns"},{"id":"6","abbr":"DAL","name":"Dallas Cowboys","schedule":"https://www.espn.com/nfl/team/schedule/_/name/dal","color":"002a5c","watch":"https://www.nfl.com/ways-to-watch/team-schedule/dallas-cowboys"},{"id":"7","abbr":"DEN","name":"Denver Broncos","schedule":"https://www.espn.com/nfl/team/schedule/_/name/den","color":"0a2343","watch":"https://www.nfl.com/ways-to-watch/team-schedule/denver-broncos"},{"id":"8","abbr":"DET","name":"Detroit Lions","schedule":"https://www.espn.com/nfl/team/schedule/_/name/det","color":"0076b6","watch":"https://www.nfl.com/ways-to-watch/team-schedule/detroit-lions"},{"id":"9","abbr":"GB","name":"Green Bay Packers","schedule":"https://www.espn.com/nfl/team/schedule/_/name/gb","color":"204e32","watch":"https://www.nfl.com/ways-to-watch/team-schedule/green-bay-packers"},{"id":"34","abbr":"HOU","name":"Houston Texans","schedule":"https://www.espn.com/nfl/team/schedule/_/name/hou","color":"021018","watch":"https://www.nfl.com/ways-to-watch/team-schedule/houston-texans"},{"id":"11","abbr":"IND","name":"Indianapolis Colts","schedule":"https://www.espn.com/nfl/team/schedule/_/name/ind","color":"003b75","watch":"https://www.nfl.com/ways-to-watch/team-schedule/indianapolis-colts"},{"id":"30","abbr":"JAX","name":"Jacksonville Jaguars","schedule":"https://www.espn.com/nfl/team/schedule/_/name/jax","color":"007487","watch":"https://www.nfl.com/ways-to-watch/team-schedule/jacksonville-jaguars"},{"id":"12","abbr":"KC","name":"Kansas City Chiefs","schedule":"https://www.espn.com/nfl/team/schedule/_/name/kc","color":"e31837","watch":"https://www.nfl.com/ways-to-watch/team-schedule/kansas-city-chiefs"},{"id":"13","abbr":"LV","name":"Las Vegas Raiders","schedule":"https://www.espn.com/nfl/team/schedule/_/name/lv","color":"000000","watch":"https://www.nfl.com/ways-to-watch/team-schedule/las-vegas-raiders"},{"id":"24","abbr":"LAC","name":"Los Angeles Chargers","schedule":"https://www.espn.com/nfl/team/schedule/_/name/lac","color":"0080c6","watch":"https://www.nfl.com/ways-to-watch/team-schedule/los-angeles-chargers"},{"id":"14","abbr":"LAR","name":"Los Angeles Rams","schedule":"https://www.espn.com/nfl/team/schedule/_/name/lar","color":"003594","watch":"https://www.nfl.com/ways-to-watch/team-schedule/los-angeles-rams"},{"id":"15","abbr":"MIA","name":"Miami Dolphins","schedule":"https://www.espn.com/nfl/team/schedule/_/name/mia","color":"008e97","watch":"https://www.nfl.com/ways-to-watch/team-schedule/miami-dolphins"},{"id":"16","abbr":"MIN","name":"Minnesota Vikings","schedule":"https://www.espn.com/nfl/team/schedule/_/name/min","color":"4f2683","watch":"https://www.nfl.com/ways-to-watch/team-schedule/minnesota-vikings"},{"id":"17","abbr":"NE","name":"New England Patriots","schedule":"https://www.espn.com/nfl/team/schedule/_/name/ne","color":"002a5c","watch":"https://www.nfl.com/ways-to-watch/team-schedule/new-england-patriots"},{"id":"18","abbr":"NO","name":"New Orleans Saints","schedule":"https://www.espn.com/nfl/team/schedule/_/name/no","color":"d3bc8d","watch":"https://www.nfl.com/ways-to-watch/team-schedule/new-orleans-saints"},{"id":"19","abbr":"NYG","name":"New York Giants","schedule":"https://www.espn.com/nfl/team/schedule/_/name/nyg","color":"003c7f","watch":"https://www.nfl.com/ways-to-watch/team-schedule/new-york-giants"},{"id":"20","abbr":"NYJ","name":"New York Jets","schedule":"https://www.espn.com/nfl/team/schedule/_/name/nyj","color":"115740","watch":"https://www.nfl.com/ways-to-watch/team-schedule/new-york-jets"},{"id":"21","abbr":"PHI","name":"Philadelphia Eagles","schedule":"https://www.espn.com/nfl/team/schedule/_/name/phi","color":"06424d","watch":"https://www.nfl.com/ways-to-watch/team-schedule/philadelphia-eagles"},{"id":"23","abbr":"PIT","name":"Pittsburgh Steelers","schedule":"https://www.espn.com/nfl/team/schedule/_/name/pit","color":"000000","watch":"https://www.nfl.com/ways-to-watch/team-schedule/pittsburgh-steelers"},{"id":"25","abbr":"SF","name":"San Francisco 49ers","schedule":"https://www.espn.com/nfl/team/schedule/_/name/sf","color":"aa0000","watch":"https://www.nfl.com/ways-to-watch/team-schedule/san-francisco-49ers"},{"id":"26","abbr":"SEA","name":"Seattle Seahawks","schedule":"https://www.espn.com/nfl/team/schedule/_/name/sea","color":"002a5c","watch":"https://www.nfl.com/ways-to-watch/team-schedule/seattle-seahawks"},{"id":"27","abbr":"TB","name":"Tampa Bay Buccaneers","schedule":"https://www.espn.com/nfl/team/schedule/_/name/tb","color":"bd1c36","watch":"https://www.nfl.com/ways-to-watch/team-schedule/tampa-bay-buccaneers"},{"id":"10","abbr":"TEN","name":"Tennessee Titans","schedule":"https://www.espn.com/nfl/team/schedule/_/name/ten","color":"4495d2","watch":"https://www.nfl.com/ways-to-watch/team-schedule/tennessee-titans"},{"id":"28","abbr":"WSH","name":"Washington Commanders","schedule":"https://www.espn.com/nfl/team/schedule/_/name/wsh","color":"5a1414","watch":"https://www.nfl.com/ways-to-watch/team-schedule/washington-commanders"}]},"MLB":{"sport":"baseball/mlb","teams":[{"id":"29","abbr":"ARI","name":"Arizona Diamondbacks","schedule":"https://www.espn.com/mlb/team/schedule/_/name/ari","color":"aa182c"},{"id":"11","abbr":"ATH","name":"Athletics","schedule":"https://www.espn.com/mlb/team/schedule/_/name/ath","color":"003831"},{"id":"15","abbr":"ATL","name":"Atlanta Braves","schedule":"https://www.espn.com/mlb/team/schedule/_/name/atl","color":"0c2340"},{"id":"1","abbr":"BAL","name":"Baltimore Orioles","schedule":"https://www.espn.com/mlb/team/schedule/_/name/bal","color":"df4601"},{"id":"2","abbr":"BOS","name":"Boston Red Sox","schedule":"https://www.espn.com/mlb/team/schedule/_/name/bos","color":"0d2b56"},{"id":"16","abbr":"CHC","name":"Chicago Cubs","schedule":"https://www.espn.com/mlb/team/schedule/_/name/chc","color":"0e3386"},{"id":"4","abbr":"CHW","name":"Chicago White Sox","schedule":"https://www.espn.com/mlb/team/schedule/_/name/chw","color":"000000"},{"id":"17","abbr":"CIN","name":"Cincinnati Reds","schedule":"https://www.espn.com/mlb/team/schedule/_/name/cin","color":"c6011f"},{"id":"5","abbr":"CLE","name":"Cleveland Guardians","schedule":"https://www.espn.com/mlb/team/schedule/_/name/cle","color":"002b5c"},{"id":"27","abbr":"COL","name":"Colorado Rockies","schedule":"https://www.espn.com/mlb/team/schedule/_/name/col","color":"33006f"},{"id":"6","abbr":"DET","name":"Detroit Tigers","schedule":"https://www.espn.com/mlb/team/schedule/_/name/det","color":"0a2240"},{"id":"18","abbr":"HOU","name":"Houston Astros","schedule":"https://www.espn.com/mlb/team/schedule/_/name/hou","color":"002d62"},{"id":"7","abbr":"KC","name":"Kansas City Royals","schedule":"https://www.espn.com/mlb/team/schedule/_/name/kc","color":"004687"},{"id":"3","abbr":"LAA","name":"Los Angeles Angels","schedule":"https://www.espn.com/mlb/team/schedule/_/name/laa","color":"ba0021"},{"id":"19","abbr":"LAD","name":"Los Angeles Dodgers","schedule":"https://www.espn.com/mlb/team/schedule/_/name/lad","color":"005a9c"},{"id":"28","abbr":"MIA","name":"Miami Marlins","schedule":"https://www.espn.com/mlb/team/schedule/_/name/mia","color":"00a3e0"},{"id":"8","abbr":"MIL","name":"Milwaukee Brewers","schedule":"https://www.espn.com/mlb/team/schedule/_/name/mil","color":"13294b"},{"id":"9","abbr":"MIN","name":"Minnesota Twins","schedule":"https://www.espn.com/mlb/team/schedule/_/name/min","color":"031f40"},{"id":"21","abbr":"NYM","name":"New York Mets","schedule":"https://www.espn.com/mlb/team/schedule/_/name/nym","color":"002d72"},{"id":"10","abbr":"NYY","name":"New York Yankees","schedule":"https://www.espn.com/mlb/team/schedule/_/name/nyy","color":"132448"},{"id":"22","abbr":"PHI","name":"Philadelphia Phillies","schedule":"https://www.espn.com/mlb/team/schedule/_/name/phi","color":"e81828"},{"id":"23","abbr":"PIT","name":"Pittsburgh Pirates","schedule":"https://www.espn.com/mlb/team/schedule/_/name/pit","color":"000000"},{"id":"25","abbr":"SD","name":"San Diego Padres","schedule":"https://www.espn.com/mlb/team/schedule/_/name/sd","color":"2f241d"},{"id":"26","abbr":"SF","name":"San Francisco Giants","schedule":"https://www.espn.com/mlb/team/schedule/_/name/sf","color":"000000"},{"id":"12","abbr":"SEA","name":"Seattle Mariners","schedule":"https://www.espn.com/mlb/team/schedule/_/name/sea","color":"005c5c"},{"id":"24","abbr":"STL","name":"St. Louis Cardinals","schedule":"https://www.espn.com/mlb/team/schedule/_/name/stl","color":"be0a14"},{"id":"30","abbr":"TB","name":"Tampa Bay Rays","schedule":"https://www.espn.com/mlb/team/schedule/_/name/tb","color":"092c5c"},{"id":"13","abbr":"TEX","name":"Texas Rangers","schedule":"https://www.espn.com/mlb/team/schedule/_/name/tex","color":"003278"},{"id":"14","abbr":"TOR","name":"Toronto Blue Jays","schedule":"https://www.espn.com/mlb/team/schedule/_/name/tor","color":"134a8e"},{"id":"20","abbr":"WSH","name":"Washington Nationals","schedule":"https://www.espn.com/mlb/team/schedule/_/name/wsh","color":"ab0003"}]},"NBA":{"sport":"basketball/nba","teams":[{"id":"1","abbr":"ATL","name":"Atlanta Hawks","schedule":"https://www.espn.com/nba/team/schedule/_/name/atl","color":"c8102e","watch":"https://www.nba.com/hawks/schedule"},{"id":"2","abbr":"BOS","name":"Boston Celtics","schedule":"https://www.espn.com/nba/team/schedule/_/name/bos","color":"008348","watch":"https://www.nba.com/celtics/schedule"},{"id":"17","abbr":"BKN","name":"Brooklyn Nets","schedule":"https://www.espn.com/nba/team/schedule/_/name/bkn","color":"000000","watch":"https://www.nba.com/nets/schedule"},{"id":"30","abbr":"CHA","name":"Charlotte Hornets","schedule":"https://www.espn.com/nba/team/schedule/_/name/cha","color":"008ca8","watch":"https://www.nba.com/hornets/schedule"},{"id":"4","abbr":"CHI","name":"Chicago Bulls","schedule":"https://www.espn.com/nba/team/schedule/_/name/chi","color":"ce1141","watch":"https://www.nba.com/bulls/schedule"},{"id":"5","abbr":"CLE","name":"Cleveland Cavaliers","schedule":"https://www.espn.com/nba/team/schedule/_/name/cle","color":"860038","watch":"https://www.nba.com/cavaliers/schedule"},{"id":"6","abbr":"DAL","name":"Dallas Mavericks","schedule":"https://www.espn.com/nba/team/schedule/_/name/dal","color":"0064b1","watch":"https://www.nba.com/mavs/schedule"},{"id":"7","abbr":"DEN","name":"Denver Nuggets","schedule":"https://www.espn.com/nba/team/schedule/_/name/den","color":"0e2240","watch":"https://www.nba.com/nuggets/schedule"},{"id":"8","abbr":"DET","name":"Detroit Pistons","schedule":"https://www.espn.com/nba/team/schedule/_/name/det","color":"1d428a","watch":"https://www.nba.com/pistons/schedule"},{"id":"9","abbr":"GS","name":"Golden State Warriors","schedule":"https://www.espn.com/nba/team/schedule/_/name/gs","color":"fdb927","watch":"https://www.nba.com/warriors/schedule"},{"id":"10","abbr":"HOU","name":"Houston Rockets","schedule":"https://www.espn.com/nba/team/schedule/_/name/hou","color":"ce0e2d","watch":"https://www.nba.com/rockets/schedule"},{"id":"11","abbr":"IND","name":"Indiana Pacers","schedule":"https://www.espn.com/nba/team/schedule/_/name/ind","color":"0c2340","watch":"https://www.nba.com/pacers/schedule"},{"id":"12","abbr":"LAC","name":"LA Clippers","schedule":"https://www.espn.com/nba/team/schedule/_/name/lac","color":"12173f","watch":"https://www.nba.com/clippers/schedule"},{"id":"13","abbr":"LAL","name":"Los Angeles Lakers","schedule":"https://www.espn.com/nba/team/schedule/_/name/lal","color":"552583","watch":"https://www.nba.com/lakers/schedule"},{"id":"29","abbr":"MEM","name":"Memphis Grizzlies","schedule":"https://www.espn.com/nba/team/schedule/_/name/mem","color":"5d76a9","watch":"https://www.nba.com/grizzlies/schedule"},{"id":"14","abbr":"MIA","name":"Miami Heat","schedule":"https://www.espn.com/nba/team/schedule/_/name/mia","color":"98002e","watch":"https://www.nba.com/heat/schedule"},{"id":"15","abbr":"MIL","name":"Milwaukee Bucks","schedule":"https://www.espn.com/nba/team/schedule/_/name/mil","color":"00471b","watch":"https://www.nba.com/bucks/schedule"},{"id":"16","abbr":"MIN","name":"Minnesota Timberwolves","schedule":"https://www.espn.com/nba/team/schedule/_/name/min","color":"266092","watch":"https://www.nba.com/timberwolves/schedule"},{"id":"3","abbr":"NO","name":"New Orleans Pelicans","schedule":"https://www.espn.com/nba/team/schedule/_/name/no","color":"0a2240","watch":"https://www.nba.com/pelicans/schedule"},{"id":"18","abbr":"NY","name":"New York Knicks","schedule":"https://www.espn.com/nba/team/schedule/_/name/ny","color":"1d428a","watch":"https://www.nba.com/knicks/schedule"},{"id":"25","abbr":"OKC","name":"Oklahoma City Thunder","schedule":"https://www.espn.com/nba/team/schedule/_/name/okc","color":"007ac1","watch":"https://www.nba.com/thunder/schedule"},{"id":"19","abbr":"ORL","name":"Orlando Magic","schedule":"https://www.espn.com/nba/team/schedule/_/name/orl","color":"0150b5","watch":"https://www.nba.com/magic/schedule"},{"id":"20","abbr":"PHI","name":"Philadelphia 76ers","schedule":"https://www.espn.com/nba/team/schedule/_/name/phi","color":"1d428a","watch":"https://www.nba.com/sixers/schedule"},{"id":"21","abbr":"PHX","name":"Phoenix Suns","schedule":"https://www.espn.com/nba/team/schedule/_/name/phx","color":"29127a","watch":"https://www.nba.com/suns/schedule"},{"id":"22","abbr":"POR","name":"Portland Trail Blazers","schedule":"https://www.espn.com/nba/team/schedule/_/name/por","color":"e03a3e","watch":"https://www.nba.com/blazers/schedule"},{"id":"23","abbr":"SAC","name":"Sacramento Kings","schedule":"https://www.espn.com/nba/team/schedule/_/name/sac","color":"5a2d81","watch":"https://www.nba.com/kings/schedule"},{"id":"24","abbr":"SA","name":"San Antonio Spurs","schedule":"https://www.espn.com/nba/team/schedule/_/name/sa","color":"000000","watch":"https://www.nba.com/spurs/schedule"},{"id":"28","abbr":"TOR","name":"Toronto Raptors","schedule":"https://www.espn.com/nba/team/schedule/_/name/tor","color":"d91244","watch":"https://www.nba.com/raptors/schedule"},{"id":"26","abbr":"UTAH","name":"Utah Jazz","schedule":"https://www.espn.com/nba/team/schedule/_/name/utah","color":"4e008e","watch":"https://www.nba.com/jazz/schedule"},{"id":"27","abbr":"WSH","name":"Washington Wizards","schedule":"https://www.espn.com/nba/team/schedule/_/name/wsh","color":"e31837","watch":"https://www.nba.com/wizards/schedule"}]},"NHL":{"sport":"hockey/nhl","teams":[{"id":"25","abbr":"ANA","name":"Anaheim Ducks","schedule":"https://www.espn.com/nhl/team/schedule/_/name/ana","color":"fc4c02"},{"id":"1","abbr":"BOS","name":"Boston Bruins","schedule":"https://www.espn.com/nhl/team/schedule/_/name/bos","color":"231f20"},{"id":"2","abbr":"BUF","name":"Buffalo Sabres","schedule":"https://www.espn.com/nhl/team/schedule/_/name/buf","color":"00468b"},{"id":"3","abbr":"CGY","name":"Calgary Flames","schedule":"https://www.espn.com/nhl/team/schedule/_/name/cgy","color":"dd1a32"},{"id":"7","abbr":"CAR","name":"Carolina Hurricanes","schedule":"https://www.espn.com/nhl/team/schedule/_/name/car","color":"e30426"},{"id":"4","abbr":"CHI","name":"Chicago Blackhawks","schedule":"https://www.espn.com/nhl/team/schedule/_/name/chi","color":"e31937"},{"id":"17","abbr":"COL","name":"Colorado Avalanche","schedule":"https://www.espn.com/nhl/team/schedule/_/name/col","color":"860038"},{"id":"29","abbr":"CBJ","name":"Columbus Blue Jackets","schedule":"https://www.espn.com/nhl/team/schedule/_/name/cbj","color":"002d62"},{"id":"9","abbr":"DAL","name":"Dallas Stars","schedule":"https://www.espn.com/nhl/team/schedule/_/name/dal","color":"20864c"},{"id":"5","abbr":"DET","name":"Detroit Red Wings","schedule":"https://www.espn.com/nhl/team/schedule/_/name/det","color":"e30526"},{"id":"6","abbr":"EDM","name":"Edmonton Oilers","schedule":"https://www.espn.com/nhl/team/schedule/_/name/edm","color":"00205b"},{"id":"26","abbr":"FLA","name":"Florida Panthers","schedule":"https://www.espn.com/nhl/team/schedule/_/name/fla","color":"e51937"},{"id":"8","abbr":"LA","name":"Los Angeles Kings","schedule":"https://www.espn.com/nhl/team/schedule/_/name/la","color":"121212"},{"id":"30","abbr":"MIN","name":"Minnesota Wild","schedule":"https://www.espn.com/nhl/team/schedule/_/name/min","color":"124734"},{"id":"10","abbr":"MTL","name":"Montreal Canadiens","schedule":"https://www.espn.com/nhl/team/schedule/_/name/mtl","color":"c41230"},{"id":"27","abbr":"NSH","name":"Nashville Predators","schedule":"https://www.espn.com/nhl/team/schedule/_/name/nsh","color":"fdba31"},{"id":"11","abbr":"NJ","name":"New Jersey Devils","schedule":"https://www.espn.com/nhl/team/schedule/_/name/nj","color":"e30b2b"},{"id":"12","abbr":"NYI","name":"New York Islanders","schedule":"https://www.espn.com/nhl/team/schedule/_/name/nyi","color":"00529b"},{"id":"13","abbr":"NYR","name":"New York Rangers","schedule":"https://www.espn.com/nhl/team/schedule/_/name/nyr","color":"0056ae"},{"id":"14","abbr":"OTT","name":"Ottawa Senators","schedule":"https://www.espn.com/nhl/team/schedule/_/name/ott","color":"dd1a32"},{"id":"15","abbr":"PHI","name":"Philadelphia Flyers","schedule":"https://www.espn.com/nhl/team/schedule/_/name/phi","color":"fe5823"},{"id":"16","abbr":"PIT","name":"Pittsburgh Penguins","schedule":"https://www.espn.com/nhl/team/schedule/_/name/pit","color":"000000"},{"id":"18","abbr":"SJ","name":"San Jose Sharks","schedule":"https://www.espn.com/nhl/team/schedule/_/name/sj","color":"00788a"},{"id":"124292","abbr":"SEA","name":"Seattle Kraken","schedule":"https://www.espn.com/nhl/team/schedule/_/name/sea","color":"000d33"},{"id":"19","abbr":"STL","name":"St. Louis Blues","schedule":"https://www.espn.com/nhl/team/schedule/_/name/stl","color":"0070b9"},{"id":"20","abbr":"TB","name":"Tampa Bay Lightning","schedule":"https://www.espn.com/nhl/team/schedule/_/name/tb","color":"003e7e"},{"id":"21","abbr":"TOR","name":"Toronto Maple Leafs","schedule":"https://www.espn.com/nhl/team/schedule/_/name/tor","color":"003e7e"},{"id":"129764","abbr":"UTAH","name":"Utah Mammoth","schedule":"https://www.espn.com/nhl/team/schedule/_/name/utah","color":"000000"},{"id":"22","abbr":"VAN","name":"Vancouver Canucks","schedule":"https://www.espn.com/nhl/team/schedule/_/name/van","color":"003e7e"},{"id":"37","abbr":"VGK","name":"Vegas Golden Knights","schedule":"https://www.espn.com/nhl/team/schedule/_/name/vgk","color":"344043"},{"id":"23","abbr":"WSH","name":"Washington Capitals","schedule":"https://www.espn.com/nhl/team/schedule/_/name/wsh","color":"d71830"},{"id":"28","abbr":"WPG","name":"Winnipeg Jets","schedule":"https://www.espn.com/nhl/team/schedule/_/name/wpg","color":"002d62"}]},"WNBA":{"sport":"basketball/wnba","teams":[{"id":"20","abbr":"ATL","name":"Atlanta Dream","schedule":"https://www.espn.com/wnba/team/schedule/_/name/atl","color":"e31837"},{"id":"19","abbr":"CHI","name":"Chicago Sky","schedule":"https://www.espn.com/wnba/team/schedule/_/name/chi","color":"5091cd"},{"id":"3","abbr":"DAL","name":"Dallas Wings","schedule":"https://www.espn.com/wnba/team/schedule/_/name/dal","color":"002b5c"},{"id":"129689","abbr":"GS","name":"Golden State Valkyries","schedule":"https://www.espn.com/wnba/team/schedule/_/name/gs","color":"b38fcf"},{"id":"4","abbr":"HOU","name":"Houston Comets","schedule":"https://www.espn.com/wnba/team/schedule/_/name/hou","color":"ce0e2d"},{"id":"5","abbr":"IND","name":"Indiana Fever","schedule":"https://www.espn.com/wnba/team/schedule/_/name/ind","color":"002d62"},{"id":"17","abbr":"LV","name":"Las Vegas Aces","schedule":"https://www.espn.com/wnba/team/schedule/_/name/lv","color":"a7a8aa"},{"id":"6","abbr":"LA","name":"Los Angeles Sparks","schedule":"https://www.espn.com/wnba/team/schedule/_/name/la","color":"552583"},{"id":"8","abbr":"MIN","name":"Minnesota Lynx","schedule":"https://www.espn.com/wnba/team/schedule/_/name/min","color":"266092"},{"id":"9","abbr":"NY","name":"New York Liberty","schedule":"https://www.espn.com/wnba/team/schedule/_/name/ny","color":"86cebc"},{"id":"11","abbr":"PHX","name":"Phoenix Mercury","schedule":"https://www.espn.com/wnba/team/schedule/_/name/phx","color":"3c286e"},{"id":"132052","abbr":"POR","name":"Portland Fire","schedule":"https://www.espn.com/wnba/team/schedule/_/name/por","color":"cee5eb"},{"id":"14","abbr":"SEA","name":"Seattle Storm","schedule":"https://www.espn.com/wnba/team/schedule/_/name/sea","color":"2c5235"},{"id":"131935","abbr":"TOR","name":"Toronto Tempo","schedule":"https://www.espn.com/wnba/team/schedule/_/name/tor","color":"33476D"},{"id":"16","abbr":"WSH","name":"Washington Mystics","schedule":"https://www.espn.com/wnba/team/schedule/_/name/wsh","color":"e03a3e"}]},"MLS":{"sport":"soccer/usa.1","teams":[{"id":"18418","abbr":"ATL","name":"Atlanta United FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/18418/atlanta-united-fc","color":"9d2235"},{"id":"20906","abbr":"ATX","name":"Austin FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/20906/austin-fc","color":"00b140"},{"id":"9720","abbr":"MTL","name":"CF Montréal","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/9720/cf-montreal","color":"003da6"},{"id":"21300","abbr":"CLT","name":"Charlotte FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/21300/charlotte-fc","color":"0085ca"},{"id":"182","abbr":"CHI","name":"Chicago Fire FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/182/chicago-fire-fc","color":"7ccdef"},{"id":"184","abbr":"COL","name":"Colorado Rapids","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/184/colorado-rapids","color":"8a2432"},{"id":"183","abbr":"CLB","name":"Columbus Crew","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/183/columbus-crew","color":"000000"},{"id":"193","abbr":"DC","name":"D.C. United","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/193/dc-united","color":"000000"},{"id":"18267","abbr":"CIN","name":"FC Cincinnati","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/18267/fc-cincinnati","color":"003087"},{"id":"185","abbr":"DAL","name":"FC Dallas","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/185/fc-dallas","color":"c6093b"},{"id":"6077","abbr":"HOU","name":"Houston Dynamo FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/6077/houston-dynamo-fc","color":"ff6b00"},{"id":"20232","abbr":"MIA","name":"Inter Miami CF","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/20232/inter-miami-cf","color":"231f20"},{"id":"187","abbr":"LA","name":"LA Galaxy","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/187/la-galaxy","color":"00235d"},{"id":"18966","abbr":"LAFC","name":"LAFC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/18966/lafc","color":"000000"},{"id":"17362","abbr":"MIN","name":"Minnesota United FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/17362/minnesota-united-fc","color":"000000"},{"id":"18986","abbr":"NSH","name":"Nashville SC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/18986/nashville-sc","color":"ece83a"},{"id":"189","abbr":"NE","name":"New England Revolution","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/189/new-england-revolution","color":"022166"},{"id":"17606","abbr":"NYC","name":"New York City FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/17606/new-york-city-fc","color":"9fd2ff"},{"id":"12011","abbr":"ORL","name":"Orlando City SC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/12011/orlando-city-sc","color":"60269e"},{"id":"10739","abbr":"PHI","name":"Philadelphia Union","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/10739/philadelphia-union","color":"051f31"},{"id":"9723","abbr":"POR","name":"Portland Timbers","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/9723/portland-timbers","color":"2c5234"},{"id":"4771","abbr":"RSL","name":"Real Salt Lake","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/4771/real-salt-lake","color":"a32035"},{"id":"190","abbr":"RBNY","name":"Red Bull New York","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/190/red-bull-new-york","color":"ba0c2f"},{"id":"22529","abbr":"SD","name":"San Diego FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/22529/san-diego-fc","color":"697a7C"},{"id":"191","abbr":"SJ","name":"San Jose Earthquakes","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/191/san-jose-earthquakes","color":"003da6"},{"id":"9726","abbr":"SEA","name":"Seattle Sounders FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/9726/seattle-sounders-fc","color":"2dc84d"},{"id":"186","abbr":"SKC","name":"Sporting Kansas City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/186/sporting-kansas-city","color":"a7c6ed"},{"id":"21812","abbr":"STL","name":"St. Louis CITY SC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/21812/st-louis-city-sc","color":"ec1458"},{"id":"7318","abbr":"TOR","name":"Toronto FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/7318/toronto-fc","color":"aa182c"},{"id":"9727","abbr":"VAN","name":"Vancouver Whitecaps","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/9727/vancouver-whitecaps","color":"ffffff"}]},"Premier League":{"sport":"soccer/eng.1","teams":[{"id":"349","abbr":"BOU","name":"AFC Bournemouth","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/349/afc-bournemouth","color":"f42727"},{"id":"359","abbr":"ARS","name":"Arsenal","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/359/arsenal","color":"e20520"},{"id":"362","abbr":"AVL","name":"Aston Villa","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/362/aston-villa","color":"660e36"},{"id":"337","abbr":"BRE","name":"Brentford","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/337/brentford","color":"f42727"},{"id":"331","abbr":"BHA","name":"Brighton \u0026 Hove Albion","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/331/brighton-hove-albion","color":"0606fa"},{"id":"363","abbr":"CHE","name":"Chelsea","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/363/chelsea","color":"144992"},{"id":"388","abbr":"COV","name":"Coventry City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/388/coventry-city","color":"87cced"},{"id":"384","abbr":"CRY","name":"Crystal Palace","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/384/crystal-palace","color":"0202fb"},{"id":"368","abbr":"EVE","name":"Everton","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/368/everton","color":"0606fa"},{"id":"370","abbr":"FUL","name":"Fulham","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/370/fulham","color":"ffffff"},{"id":"306","abbr":"HUL","name":"Hull City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/306/hull-city","color":"f28800"},{"id":"373","abbr":"IPS","name":"Ipswich Town","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/373/ipswich-town","color":"0000fa"},{"id":"357","abbr":"LEE","name":"Leeds United","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/357/leeds-united","color":"ffffff"},{"id":"364","abbr":"LIV","name":"Liverpool","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/364/liverpool","color":"d11317"},{"id":"382","abbr":"MNC","name":"Manchester City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/382/manchester-city","color":"99c5ea"},{"id":"360","abbr":"MAN","name":"Manchester United","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/360/manchester-united","color":"da020e"},{"id":"361","abbr":"NEW","name":"Newcastle United","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/361/newcastle-united","color":"000000"},{"id":"393","abbr":"NFO","name":"Nottingham Forest","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/393/nottingham-forest","color":"c8102e"},{"id":"366","abbr":"SUN","name":"Sunderland","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/366/sunderland","color":"EB172B"},{"id":"367","abbr":"TOT","name":"Tottenham Hotspur","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/367/tottenham-hotspur","color":"ffffff"}]},"LaLiga":{"sport":"soccer/esp.1","teams":[{"id":"96","abbr":"ALA","name":"Alavés","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/96/alaves","color":"0000ff"},{"id":"93","abbr":"ATH","name":"Athletic Club","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/93/athletic-club","color":"C8142F"},{"id":"1068","abbr":"ATM","name":"Atlético Madrid","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/1068/atletico-madrid","color":"ca3624"},{"id":"83","abbr":"BAR","name":"Barcelona","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/83/barcelona","color":"990000"},{"id":"85","abbr":"CEL","name":"Celta Vigo","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/85/celta-vigo","color":"6cace4"},{"id":"90","abbr":"DEP","name":"Deportivo","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/90/deportivo","color":"3366CC"},{"id":"3751","abbr":"ELC","name":"Elche","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/3751/elche","color":"288A00"},{"id":"88","abbr":"ESP","name":"Espanyol","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/88/espanyol","color":"3366CC"},{"id":"2922","abbr":"GET","name":"Getafe","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/2922/getafe","color":"0000ff"},{"id":"1538","abbr":"LEV","name":"Levante","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/1538/levante","color":"C8142F"},{"id":"99","abbr":"MCF","name":"Málaga","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/99/malaga","color":"b9e8f0"},{"id":"97","abbr":"OSA","name":"Osasuna","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/97/osasuna","color":"cd0000"},{"id":"87","abbr":"RAC","name":"Racing Santander","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/87/racing-santander","color":"ffffff"},{"id":"101","abbr":"RAY","name":"Rayo Vallecano","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/101/rayo-vallecano","color":"ffffff"},{"id":"244","abbr":"BET","name":"Real Betis","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/244/real-betis","color":"288A00"},{"id":"86","abbr":"RMA","name":"Real Madrid","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/86/real-madrid","color":"ffffff"},{"id":"89","abbr":"RSO","name":"Real Sociedad","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/89/real-sociedad","color":"3366CC"},{"id":"243","abbr":"SEV","name":"Sevilla","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/243/sevilla","color":"ffffff"},{"id":"94","abbr":"VAL","name":"Valencia","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/94/valencia","color":"ffffff"},{"id":"102","abbr":"VIL","name":"Villarreal","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/102/villarreal","color":"ffff00"}]},"Liga MX":{"sport":"soccer/mex.1","teams":[{"id":"227","abbr":"AME","name":"América","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/227/america","color":"ffff91"},{"id":"226","abbr":"ATL","name":"Atlante","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/226/atlante","color":"022789"},{"id":"216","abbr":"ATS","name":"Atlas","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/216/atlas","color":"EF0107"},{"id":"15720","abbr":"ASL","name":"Atlético de San Luis","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/15720/atletico-de-san-luis","color":"EF0107"},{"id":"218","abbr":"CAZ","name":"Cruz Azul","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/218/cruz-azul","color":"0000ff"},{"id":"17851","abbr":"JUA","name":"FC Juárez","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/17851/fc-juarez","color":"89f442"},{"id":"219","abbr":"GDL","name":"Guadalajara","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/219/guadalajara","color":"EF0107"},{"id":"228","abbr":"LEO","name":"León","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/228/leon","color":"008000"},{"id":"220","abbr":"MTY","name":"Monterrey","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/220/monterrey","color":"001C58"},{"id":"229","abbr":"NCX","name":"Necaxa","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/229/necaxa","color":"EF0107"},{"id":"234","abbr":"PAC","name":"Pachuca","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/234/pachuca","color":"001C58"},{"id":"231","abbr":"PUE","name":"Puebla","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/231/puebla","color":"ffffff"},{"id":"233","abbr":"UNAM","name":"Pumas UNAM","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/233/pumas-unam","color":"ffffff"},{"id":"222","abbr":"QRO","name":"Querétaro","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/222/queretaro","color":"212121"},{"id":"225","abbr":"SAN","name":"Santos","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/225/santos","color":"15926d"},{"id":"232","abbr":"UANL","name":"Tigres UANL","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/232/tigres-uanl","color":"ffd011"},{"id":"10125","abbr":"TIJ","name":"Tijuana","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/10125/tijuana","color":"EF0107"},{"id":"223","abbr":"TOL","name":"Toluca","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/223/toluca","color":"EF0107"}]},"Colombia":{"sport":"soccer/col.1","teams":[{"id":"9761","abbr":"AFC","name":"Alianza FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/9761/alianza-fc","color":"000000"},{"id":"8109","abbr":"AME","name":"América de Cali","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/8109/america-de-cali","color":"ff0000"},{"id":"6137","abbr":"BUC","name":"Atlético Bucaramanga","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/6137/atletico-bucaramanga","color":"212121"},{"id":"4815","abbr":"JUN","name":"Atlético Junior","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/4815/atletico-junior","color":"C60000"},{"id":"5264","abbr":"NAL","name":"Atlético Nacional","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/5264/atletico-nacional","color":"06933c"},{"id":"5480","abbr":"CHI","name":"Boyacá Chicó FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/5480/boyaca-chico-fc","color":"0202db"},{"id":"6101","abbr":"CUC","name":"Cúcuta Deportivo","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/6101/cucuta-deportivo","color":"320101"},{"id":"5489","abbr":"TOL","name":"Deportes Tolima","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/5489/deportes-tolima","color":"5b0528"},{"id":"2672","abbr":"DCI","name":"Deportivo Cali","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/2672/deportivo-cali","color":"046d04"},{"id":"5485","abbr":"PAS","name":"Deportivo Pasto","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/5485/deportivo-pasto","color":"fc0100"},{"id":"5486","abbr":"PER","name":"Deportivo Pereira","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/5486/deportivo-pereira","color":"ffff00"},{"id":"4928","abbr":"FOR","name":"Fortaleza CEIF","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/4928/fortaleza-ceif","color":"DC0000"},{"id":"2690","abbr":"DIM","name":"Independiente Medellín","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/2690/independiente-medellin","color":"d70000"},{"id":"5488","abbr":"SFE","name":"Independiente Santa Fe","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/5488/independiente-santa-fe","color":"E33439"},{"id":"7445","abbr":"BOG","name":"Internacional de Bogotá","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/7445/internacional-de-bogota","color":"C5A065"},{"id":"10309","abbr":"COR","name":"Jaguares de Córdoba","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/10309/jaguares-de-cordoba","color":"329BD4"},{"id":"7915","abbr":"LLA","name":"Llaneros FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/7915/llaneros-fc","color":"000000"},{"id":"5484","abbr":"MIL","name":"Millonarios","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/5484/millonarios","color":"0202db"},{"id":"2919","abbr":"CAL","name":"Once Caldas","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/2919/once-caldas","color":"000000"},{"id":"9762","abbr":"AGD","name":"Águilas Doradas","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/9762/aguilas-doradas","color":"ffff00"}]},"Serie A":{"sport":"soccer/ita.1","teams":[{"id":"103","abbr":"MIL","name":"AC Milan","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/103/ac-milan","color":"e4002b"},{"id":"104","abbr":"ROMA","name":"AS Roma","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/104/as-roma","color":"990a2c"},{"id":"105","abbr":"ATA","name":"Atalanta","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/105/atalanta","color":"1157bf"},{"id":"107","abbr":"BOL","name":"Bologna","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/107/bologna","color":"04043d"},{"id":"2925","abbr":"CAG","name":"Cagliari","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/2925/cagliari","color":"282846"},{"id":"2572","abbr":"COMO","name":"Como","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/2572/como","color":"4169E1"},{"id":"109","abbr":"FIO","name":"Fiorentina","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/109/fiorentina","color":"4c1d84"},{"id":"4057","abbr":"FRO","name":"Frosinone","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/4057/frosinone","color":"FACF08"},{"id":"3263","abbr":"GEN","name":"Genoa","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/3263/genoa","color":"08305d"},{"id":"110","abbr":"INT","name":"Internazionale","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/110/internazionale","color":"00239c"},{"id":"111","abbr":"JUV","name":"Juventus","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/111/juventus","color":"000000"},{"id":"112","abbr":"LAZ","name":"Lazio","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/112/lazio","color":"74bde7"},{"id":"113","abbr":"LEC","name":"Lecce","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/113/lecce","color":"FCED0B"},{"id":"4007","abbr":"MON","name":"Monza","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/4007/monza","color":"C8142F"},{"id":"114","abbr":"NAP","name":"Napoli","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/114/napoli","color":"0677d2"},{"id":"115","abbr":"PAR","name":"Parma","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/115/parma","color":"19161D"},{"id":"3997","abbr":"SAS","name":"Sassuolo","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/3997/sassuolo","color":"0fa653"},{"id":"239","abbr":"TOR","name":"Torino","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/239/torino","color":"9f0000"},{"id":"118","abbr":"UDI","name":"Udinese","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/118/udinese","color":"19161D"},{"id":"17530","abbr":"VEN","name":"Venezia","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/17530/venezia","color":"000000"}]},"Championship":{"sport":"soccer/eng.2","teams":[{"id":"392","abbr":"BIR","name":"Birmingham City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/392/birmingham-city","color":"0000fa"},{"id":"365","abbr":"BLK","name":"Blackburn Rovers","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/365/blackburn-rovers","color":"0000fa"},{"id":"358","abbr":"BOL","name":"Bolton Wanderers","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/358/bolton-wanderers","color":"ffffff"},{"id":"333","abbr":"BRC","name":"Bristol City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/333/bristol-city","color":"f42727"},{"id":"379","abbr":"BUR","name":"Burnley","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/379/burnley","color":"6C1D45"},{"id":"347","abbr":"CAR","name":"Cardiff City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/347/cardiff-city","color":"0000fa"},{"id":"372","abbr":"CHA","name":"Charlton Athletic","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/372/charlton-athletic","color":"C8142F"},{"id":"374","abbr":"DER","name":"Derby County","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/374/derby-county","color":"ffffff"},{"id":"314","abbr":"LCN","name":"Lincoln City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/314/lincoln-city","color":"C8142F"},{"id":"369","abbr":"MID","name":"Middlesbrough","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/369/middlesbrough","color":"f42727"},{"id":"391","abbr":"MIL","name":"Millwall","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/391/millwall","color":"091453"},{"id":"381","abbr":"NOR","name":"Norwich City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/381/norwich-city","color":"ffff00"},{"id":"385","abbr":"POR","name":"Portsmouth","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/385/portsmouth","color":"0000fa"},{"id":"394","abbr":"PNE","name":"Preston North End","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/394/preston-north-end","color":"ffffff"},{"id":"334","abbr":"QPR","name":"Queens Park Rangers","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/334/queens-park-rangers","color":"0000d4"},{"id":"398","abbr":"SHU","name":"Sheffield United","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/398/sheffield-united","color":"f42727"},{"id":"376","abbr":"SOU","name":"Southampton","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/376/southampton","color":"ED1A3B"},{"id":"336","abbr":"STK","name":"Stoke City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/336/stoke-city","color":"f42727"},{"id":"318","abbr":"SWA","name":"Swansea City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/318/swansea-city","color":"ffffff"},{"id":"395","abbr":"WAT","name":"Watford","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/395/watford","color":"ffff00"},{"id":"383","abbr":"WBA","name":"West Bromwich Albion","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/383/west-bromwich-albion","color":"091453"},{"id":"371","abbr":"WHU","name":"West Ham United","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/371/west-ham-united","color":"7c2c3b"},{"id":"380","abbr":"WOL","name":"Wolverhampton Wanderers","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/380/wolverhampton-wanderers","color":"fdb913"},{"id":"352","abbr":"WXM","name":"Wrexham","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/352/wrexham","color":"C8142F"}]}}</script>
+<script id="league-rules">
+// A TV listing is not a stream. Only the fresh scoreboard, not a schedule, can authorize tuning.
+function leagueRules(){
+  'use strict';
+  const eastern=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'});
+  function day(value){
+    const field=Object.fromEntries(eastern.formatToParts(value).map(p=>[p.type,p.value]));
+    return field.year+field.month+field.day;
+  }
+  const plain=v=>typeof v==='string'?v.trim().replace(/\s+/g,' ').slice(0,95):'';
+  const carrier=v=>plain(v)==='NFL Net'?'NFL Network':plain(v);
+  const activeNames=new Set(['STATUS_IN_PROGRESS','STATUS_HALFTIME','STATUS_END_PERIOD','STATUS_FIRST_HALF','STATUS_SECOND_HALF','STATUS_OVERTIME','STATUS_FIRST_HALF_EXTRA_TIME','STATUS_SECOND_HALF_EXTRA_TIME','STATUS_SHOOTOUT','STATUS_PENALTY_SHOOTOUT']);
+  function parse(raw,sport,stamp,fromBoard){
+    const c=raw?.competitions?.[0], id=String(raw?.id??'');
+    const start=Date.parse(raw?.date), type=c?.status?.type;
+    if(!/^\d+$/.test(id)||String(c?.id)!==id||!Number.isFinite(start)||!/(?:Z|[+-]\d\d:\d\d)$/.test(raw.date)||!type||c.competitors?.length!==2)return null;
+    function side(which){
+      const t=c.competitors.find(x=>x.homeAway===which)?.team;
+      if(!t||!/^\d+$/.test(String(t.id))||!plain(t.displayName))return null;
+      return {id:String(t.id),name:plain(t.displayName),abbr:plain(t.abbreviation)};
+    }
+    const away=side('away'),home=side('home');
+    if(!away||!home||away.id===home.id)return null;
+    const feeds=fromBoard?c.geoBroadcasts:c.broadcasts;
+    const nets=[...new Set((Array.isArray(feeds)?feeds:[]).filter(b=>b?.region==='us'&&['tv','streaming'].includes(plain(b?.type?.shortName).toLowerCase())).map(b=>carrier(b.media?.shortName)).filter(Boolean))];
+    let state='hold';
+    if(type.state==='post'||type.completed===true)state='post';
+    if(type.completed!==true&&type.state==='pre'&&type.name==='STATUS_SCHEDULED')state='pre';
+    if(/POSTPON|SUSPEND|CANCEL|DELAY|ABANDON|FORFEIT/.test(type.name))state='hold';
+    if(fromBoard&&type.state==='in'&&type.completed===false&&activeNames.has(type.name)&&c.timeValid!==false&&start<=stamp&&stamp-start<8*3600000)state='in';
+    const detail=plain(type.description)||'Check listings';
+    return {sport,id,away,home,start,state,detail,nets,timed:c.timeValid!==false,checked:fromBoard?stamp:null};
+  }
+  function board(data,sport,date,stamp){
+    if(!Array.isArray(data?.events)||data.events.length>=100||data.leagues?.[0]?.slug!==sport.split('/')[1])throw Error('Wrong or incomplete scoreboard');
+    const events=data.events.map(e=>parse(e,sport,stamp,true));
+    if(events.some(e=>!e)||new Set(events.map(e=>e.id)).size!==events.length)throw Error('Missing or duplicate games');
+    return events.filter(e=>day(e.start)===date);
+  }
+  const onTeam=(event,id)=>event.home.id===String(id)||event.away.id===String(id);
+  function forTeam(events,id,now){
+    const rank=e=>e.state==='in'?0:e.state==='pre'&&e.start>=now?1:e.state==='hold'?2:3;
+    return events.filter(e=>onTeam(e,id)).sort((a,b)=>rank(a)-rank(b)||(rank(a)<2?a.start-b.start:b.start-a.start));
+  }
+  const pairKey=e=>[e.sport,e.id,e.start,e.home.id,e.away.id].join('|');
+  // Optional private, in-memory overlay. Only unambiguous links whose labels match
+  // an actual listed TV network are offered. Never export, store or publish them.
+  function options(text,event,channels){
+    if(!event||!['pre','in'].includes(event.state)||!event.timed||!event.nets.length||typeof text!=='string'||text.length>2000000)return [];
+    const lines=text.replace(/^\uFEFF/,'').split(/\r?\n/);
+    if(!/^#EXTM3U(?:\s|$)/.test(lines[0]))return [];
+    const found=new Map(),used=new Set(channels.filter(r=>r.url).map(r=>new URL(r.url).href));
+    for(let i=1;i<lines.length-1;i++){
+      const h=lines[i];if(h.length>1600||!h.startsWith('#EXTINF:'))continue;
+      const match=/^#EXTINF:(?:-1|0)((?:[^",]|"[^"]*")*),(.*)$/.exec(h);
+      if(!match)continue;
+      const title=carrier(match[2]);
+      const meta=/\btvg-name="([^"]*)"/i.exec(match[1]);
+      const net=event.nets.find(s=>s.toLowerCase()===title.toLowerCase());
+      if(!net||!title||title.length>=95||(meta&&carrier(meta[1]).toLowerCase()!==title.toLowerCase()))continue;
+      const u=lines[i+1].trim();
+      if(u.length>600||!/^https:\/\/(?:[\w-]+\.)+[a-zA-Z]{2,24}\/[\w.~-]+(?:\/[\w.~-]+)*\.m3u8$/.test(u))continue;
+      let target;try{target=new URL(u)}catch{continue}
+      if(target.href!==u||used.has(target.href)||/(?:^|\.)(?:local|lan|internal|home|localhost|arpa|nip\.io|sslip\.io)$/i.test(target.hostname))continue;
+      const choice={key:pairKey(event),net,host:target.hostname,stream:{id:'local.'+event.id,live:true,url:target.href,seconds:-1,name:net,label:'Your game channel',lang:'',country:''}};
+      found.set(net,found.has(net)?null:choice);
+    }
+    return [...found.values()].filter(Boolean);
+  }
+  function route(event,id,channels,personal,now){
+    if(!event||!onTeam(event,id)||event.state!=='in'||!event.checked||now<event.checked||now-event.checked>=60000)return null;
+    if(now<event.start||now-event.start>=8*3600000||!event.timed)return null;
+    if(personal&&personal.key===pairKey(event)&&event.nets.includes(personal.net))return personal.stream;
+    if(event.sport.startsWith('soccer/')&&event.nets.some(n=>['CBS Sports Golazo Network','CBS Sports Golazo','Golazo Network'].includes(n))){
+      const matches=channels.filter(r=>r.live&&r.id==='CBSSportsGolazoNetwork.us@SD'&&r.name==='CBS Sports Golazo Network');
+      if(matches.length===1)return matches[0];
+    }
+    return null;
+  }
+  function upcoming(data,sport,team,now){
+    if(!Array.isArray(data?.events)||data.events.length>400||String(data.team?.id)!==team.id||data.team.abbreviation!==team.abbr)throw Error('Wrong team schedule');
+    // Never assume that a past scheduled tip means the game is in progress.
+    return data.events.map(e=>parse(e,sport,now,false)).filter(e=>e&&onTeam(e,team.id)&&e.state==='pre'&&e.start>=now).sort((a,b)=>a.start-b.start);
+  }
+  function calendar(data,sport,teams,now){
+    const list=data?.games?.[sport];
+    if(!Array.isArray(list)||!/^\d{8}$/.test(data?.first)||!/^\d{8}$/.test(data?.last)||day(now)<data.first||day(now)>data.last)throw Error('Schedule expired');
+    const lookup=id=>teams.find(t=>t.id===id);
+    return list.flatMap(raw=>{
+      const away=lookup(raw.away),home=lookup(raw.home),start=Date.parse(raw.start);
+      if(!away||!home||away===home||!Number.isFinite(start)||day(start)<day(now)||day(start)>data.last||!/^\d+$/.test(raw.id))return [];
+      return [{sport,id:raw.id,away,home,start,state:'listing',checked:null,nets:(raw.nets||[]).map(carrier).filter(Boolean),timed:raw.timed===true,detail:'Listed game'}];
+    });
+  }
+  return {day,board,forTeam,route,upcoming,options,pairKey,calendar};
+}
+</script>
+<script id="league-ui">
+function leagueDesk(options){
+  'use strict';
+  const {$,el,icon,channels,play,stop,library,large}=options;
+  const data=JSON.parse($('clubs').textContent), rules=leagueRules();
+  const local=location.protocol==='http:'&&location.hostname==='127.0.0.1'&&!!$('localLineup');
+  const api='/listings/';
+  const listingOptions={headers:{'X-WEPA-Listings':'1'},credentials:'omit',cache:'no-store',redirect:'error'};
+  let listings=null,dated=!local;
+  async function calendar(lg,signal){
+    if(!listings){
+      const embedded=$('calendar');
+      if(embedded)listings=JSON.parse(embedded.textContent);
+      else{
+        const url=new URL('fixtures.json',$('playlist').href);
+        const res=await fetch(url,{signal,cache:'no-store',credentials:'omit',redirect:'error'});
+        if(res.status!==200)throw Error('No calendar');
+        const text=await res.text();if(text.length>1500000)throw Error('Calendar too large');
+        listings=JSON.parse(text);
+      }
+    }
+    return rules.calendar(listings,data[lg].sport,data[lg].teams,Date.now());
+  }
+  const zones={timeZone:'America/New_York'};
+  const clock=new Intl.DateTimeFormat('en-US',{...zones,hour:'numeric',minute:'2-digit'});
+  const dayLabel=new Intl.DateTimeFormat('en-US',{...zones,month:'short',day:'numeric',weekday:'short'});
+  const stampDate=t=>dayLabel.format(t)+(rules.day(t).slice(0,4)===today().slice(0,4)?'':', '+rules.day(t).slice(0,4));
+  const fold=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const soccer=k=>data[k]?.sport.startsWith('soccer/');
+  const shortDate=e=>`${rules.day(e.start)===rules.day(Date.now())?'Today':stampDate(e.start)} · ${e.timed?clock.format(e.start)+' ET':'Time TBD'}`;
+  const all=Object.entries(data).flatMap(([lg,d])=>d.teams.map(t=>({...t,lg})));
+  const paired=new Map(), byId=id=>channels().find(r=>r.id===id&&r.live);
+  const other=(event,t)=>event.home.id===t.id?event.away:event.home;
+  const safeOpen=(text,href,style='')=>{const a=el('a',text+' ↗',style);a.target='_blank';a.rel='noopener noreferrer';a.href=href;return a};
+  let current='NFL',selected=null,mode='folder',events=[],upcoming=[],version=0,remote=null;
+  let loading=false,checked=0,failed=false,fixturesFailed=false,rendered=[],playContext=null;
+  const today=()=>rules.day(Date.now());
+  function cancel(){version++;remote?.abort();remote=null}
+  // Keep the PC helper alive during playback without refreshing a game or tuning a channel.
+  let activeTimer=0;
+  function setPlaying(playing){
+    if(!local)return;
+    if(!playing){clearInterval(activeTimer);activeTimer=0;return}
+    if(activeTimer)return;
+    const ping=()=>fetch(api+'active',{...listingOptions,mode:'same-origin'}).catch(()=>{});
+    ping();activeTimer=setInterval(ping,5*60*1000);
+  }
+  async function get(suffix,signal){
+    const response=await fetch(api+suffix,{...listingOptions,signal});
+    if(response.status!==200||Number(response.headers.get('Content-Length'))>5300000)throw Error('No listings');
+    const body=await response.text();if(body.length>5300000)throw Error('Oversize listings');
+    return JSON.parse(body);
+  }
+  async function scoreboard(sport,signal){
+    const now=Date.now(),key=rules.day(now),prev=rules.day(now-8*3600000);
+    const load=async date=>rules.board(await get(`${sport}/scoreboard?dates=${date}&limit=100`,signal),sport,date,now);
+    const dates=key===prev?[key]:[key,prev];
+    const result=await Promise.all(dates.map(load));
+    if(today()!==key)throw Error('New day');
+    const combined=result.flat().filter(e=>rules.day(e.start)===key||e.state==='in');
+    if(new Set(combined.map(e=>e.id)).size!==combined.length)throw Error('Duplicate fixture');
+    return combined;
+  }
+  async function fixtures(lg,t,signal){
+    const sport=data[lg].sport;
+    const suffix=soccer(lg)?'?fixture=true':'';
+    const json=await get(`${sport}/teams/${t.id}/schedule${suffix}`,signal);
+    return rules.upcoming(json,sport,t,Date.now());
+  }
+  function button(text,style,action){const b=el('button',text,style);b.type='button';b.onclick=action;return b}
+  function badge(t){
+    const b=el('span',t.abbr||'—','badge');b.setAttribute('aria-hidden','true');
+    if(/^[a-f0-9]{6}$/i.test(t.color))b.style.setProperty('--team','#'+t.color);
+    return b;
+  }
+  function eventOf(team){return team?.lg===current?rules.forTeam(events,team.id,Date.now())[0]:null}
+  function teamGame(team){return eventOf(team)||upcoming[0]||null}
+  function playable(e,t){
+    if(!e||!t||failed||loading||dated||e.sport!==data[t.lg]?.sport||!events.includes(e))return null;
+    if(events.filter(g=>g.state==='in'&&(g.home.id===t.id||g.away.id===t.id)).length!==1)return null;
+    const isPersonal=paired.get(rules.pairKey(e));
+    const out=rules.route(e,t.id,channels(),isPersonal,Date.now());
+    if(out&&out!==isPersonal?.stream&&events.some(o=>o!==e&&rules.route(o,o.home.id,channels(),null,Date.now())?.id===out.id))return null;
+    return out;
+  }
+  function folderName(k){return soccer(k)?'Soccer':k}
+  function markTab(k){
+    for(const b of $('folderBar').children)b.setAttribute('aria-current',String(b.dataset.folder===k));
+  }
+  function setPage(next){
+    mode=next;
+    $('teamDesk').hidden=next!=='folder';$('body').hidden=next==='folder';
+    $('body').classList.toggle('theater',next==='watch');$('returnStrip').hidden=next!=='watch';
+    $('videoFind').hidden=next!=='library';$('libraryFoot').hidden=next!=='library';
+    $('restore').hidden=next!=='library'||!$('restore').dataset.alternate;
+    $('loadOrder').hidden=next!=='library';
+    markTab(next==='library'?'Library':folderName(current));
+  }
+  function watch(row,event=null){
+    if(!row)return;cancel();playContext=event;
+    setPage('watch');$('returnTeam').textContent='← Back to '+current;
+    $('routeLabel').textContent=event?`${event.away.name} at ${event.home.name} · ${row.name}`:row.name;
+    play(row);$('returnTeam').focus({preventScroll:true});$('returnStrip').scrollIntoView({block:'nearest'});
+  }
+  function tv(){
+    cancel();stop();playContext=null;setPage('library');library();
+  }
+  function returnToTeams(){
+    const t=selected;openFolder(current,t,false);
+    $('folderBar').querySelector('[aria-current=true]')?.focus({preventScroll:true});
+    $('folderBar').scrollIntoView({block:'nearest'});
+  }
+  function retry(){
+    if(mode!=='watch'||!playContext)return false;
+    openFolder(current,selected,true);return true;
+  }
+  function sortedTeams(){
+    const query=fold($('clubSearch').value.trim());
+    if(query)return all.filter(t=>{const hay=fold([t.name,t.abbr,t.lg].join(' '));return query.split(/\s+/).every(word=>hay.includes(word))});
+    const weight=t=>{const e=eventOf(t);return e?(e.state==='in'?0:['pre','listing'].includes(e.state)?1:2):3};
+    return all.filter(t=>t.lg===current).sort((l,r)=>weight(l)-weight(r)||((eventOf(l)?.start||0)-(eventOf(r)?.start||0))||l.name.localeCompare(r.name));
+  }
+  function list(){
+    const wrap=$('teamList'),old=wrap.scrollTop,focus=document.activeElement?.dataset?.teamkey;
+    rendered=sortedTeams();$('noTeams').hidden=!!rendered.length;
+    $('leagueCount').textContent=$('clubSearch').value.trim()?`${rendered.length} results`:`· ${rendered.length}`;
+    const buttons=rendered.map(t=>{
+      const e=eventOf(t),b=button('','club',()=>choose(t));b.dataset.teamkey=t.lg+'|'+t.id;
+      b.setAttribute('aria-current',String(t===selected));
+      const text=el('span','','info');text.append(el('span',t.name,'clubName'));
+      const live=e?.state==='in',can=live&&playable(e,t);
+      let hint=$('clubSearch').value.trim()?t.lg:'';
+      if(e){
+        const opp=other(e,t),vs=e.home.id===t.id?'vs':'at';
+        hint=[hint,live?(can?'Play game':'In progress'):['pre','listing'].includes(e.state)?(e.timed?clock.format(e.start)+' ET':'TBD'):e.state==='post'?'Final':e.detail,`${vs} ${opp.abbr||opp.name}`].filter(Boolean).join(' · ');
+      }
+      if(hint)text.append(el('span',hint,live?'sub hot':'sub'));
+      b.append(badge(t),text,icon(can?'play':'go'));return b;
+    });
+    wrap.replaceChildren(...buttons);wrap.scrollTop=old;
+    if(focus)buttons.find(b=>b.dataset.teamkey===focus)?.focus({preventScroll:true});
+  }
+  function lineup(team){
+    const others={MLB:['MLB.TV listings','https://www.mlb.com/live-stream-games'],NHL:['NHL viewing guide','https://www.nhl.com/schedule/'],WNBA:['WNBA League Pass','https://www.wnba.com/leaguepass']};
+    if(team.watch)return [team.lg==='NFL'?'NFL viewing options':'NBA · Tap to Watch',team.watch];
+    return others[team.lg]||['TV listings','https://www.espn.com/where-to-watch'];
+  }
+  function pairMenu(e){
+    const key=rules.pairKey(e);const holder=el('details');holder.id='pair';
+    const saved=paired.get(key);holder.append(el('summary',saved?'My channel · '+saved.net:'Use my channel for this game'));
+    if(saved){
+      holder.append(el('p',`Paired with ${saved.host} for this matchup in this tab.`),button('Remove channel','textButton',()=>{paired.delete(key);list();detail()}));return holder;
+    }
+    const file=el('input');file.type='file';file.hidden=true;file.accept='.m3u,.m3u8';file.id='localGameFile';
+    const actions=el('div');actions.id='localActions';const msg=el('p');msg.setAttribute('role','status');
+    holder.append(el('p','Optional: choose a trusted M3U you are authorized to use. The name must match a listed network, with one plain HTTPS .m3u8 URL. No logins. The file stays here and the choice clears on reload.'),file,button('Choose local M3U','tool ghost',()=>file.click()),msg,actions);
+    file.onchange=async()=>{
+      const source=file.files[0];file.value='';if(!source)return;actions.replaceChildren();
+      try{
+        if(source.size>2000000)throw Error();const opts=rules.options(await source.text(),e,channels());
+        if(!holder.isConnected)return;
+        if(!opts.length){msg.textContent='No unambiguous matching public-format channel. Check the station name and URL.';return}
+        msg.textContent='Confirm the station carrying this specific game. Playback will connect to its host.';
+        for(const binding of opts)actions.append(button(`Use ${binding.net} · ${binding.host}`,'tool ghost',()=>{
+          if(!holder.isConnected)return;paired.set(key,binding);list();detail();
+        }));
+      }catch{msg.textContent='Choose a readable M3U smaller than 2 MB.'}
+    };
+    return holder;
+  }
+  function drawSide(team,home,chosen){
+    const match=all.find(t=>t.lg===current&&t.id===team.id)||team;
+    const item=el('div','','side'+(home?' home':'')+(chosen?' selected':''));
+    item.append(badge(match),el('h2',match.name));return item;
+  }
+  function detail(){
+    const t=selected,box=$('match'),parts=$('sportExtras');parts.replaceChildren();box.replaceChildren();
+    box.dataset.checked=loading?'no':'yes';if(!t)return;
+    const e=teamGame(t),enabled=playable(e,t);const top=el('div','','matchTop'),h=el('div','','eventHeader');
+    let state=loading?'Checking listings':failed?'Live check unavailable':dated?'Schedule only':e?.state==='in'?'In progress':e?.state==='post'?'Final':e?.state==='hold'?e.detail:e?'Next game':'Team schedule';
+    h.append(el('b',current+' / '+state));
+    if(e)h.append(el('span',shortDate(e),'clockStamp'));
+    top.append(h);const pair=el('div','','eventSides');
+    if(e)pair.append(drawSide(e.away,false,e.away.id===t.id),el('span','AT','atSign'),drawSide(e.home,true,e.home.id===t.id));
+    else pair.append(drawSide(t,false,true));
+    top.append(pair);box.append(top);
+    const foot=el('div','','fixtureFoot');
+    if(e&&e.state!=='hold'&&e.nets.length){
+      const media=el('div','','broadcasters');media.append(el('span','U.S. TV','networkTag'),el('span',e.nets.join(' · '),'tvNames'));foot.append(media);
+    }
+    const copy=loading?'Looking up game status and viewing options…':failed?'Live status could not be confirmed. No channel was started.':
+      dated?(e?'Schedule only. Use the league link to check live viewing options.':'No game on the dated board. Open the team schedule for more dates.'):
+      enabled?'A matching channel is available. Select either team or press Play game.':
+      !e?(fixturesFailed?'No game listed today. The next schedule is unavailable.':'No upcoming game listed. Check the full schedule for updates.'):
+      e.state==='post'?'This game has ended.':e.state==='hold'?`No confirmed live broadcast. ${e.detail}.`:
+      e.state==='in'?'The game is underway. No matching live feed is available in WEPA.':
+      !e.nets.length?'Broadcaster not listed yet. Check the team schedule.':
+      paired.has(rules.pairKey(e))?'Channel paired. Select the team when the game is live.':'This is a TV listing, not a game feed. Viewing may require a subscription.';
+    foot.append(el('p',copy,'noStream'));
+    const links=el('div','','teamLinks');if(enabled){const go=button('Play game','watchBtn',()=>choose(t));go.id='playGame';go.prepend(icon('play'));links.append(go)}
+    const watchPage=lineup(t);links.append(safeOpen(watchPage[0],watchPage[1],enabled?'':'primaryLink'),safeOpen('Team schedule',t.schedule));foot.append(links);
+    if(e&&!loading&&!failed&&!dated&&e.nets.length&&['pre','in'].includes(e.state)&&e.timed)foot.append(pairMenu(e));
+    box.append(foot);
+    const next=upcoming.filter(q=>q.id!==e?.id).slice(0,3);
+    if(next.length){
+      parts.append(el('h3','Coming up for '+t.name));
+      for(const game of next){
+        const item=el('div','','fixtureRow');item.append(el('span',(game.home.id===t.id?'vs ':'at ')+other(game,t).name),el('time',shortDate(game)));parts.append(item);
+      }
+    }else if(fixturesFailed&&e)parts.append(el('p','Additional dates are unavailable. Use Team schedule above.','noStream'));
+    if(current==='NFL'||soccer(current)){
+      const nfl=current==='NFL',row=byId(nfl?'NFLChannel.us@SD':'CBSSportsGolazoNetwork.us@SD');
+      if(row){const aux=button('','aux',()=>watch(row));const txt=el('span');txt.append(el('strong',nfl?'NFL Channel':'CBS Sports Golazo Network'),el('small',nfl?'News and replays only · Not live NFL games':'Soccer channel · Not necessarily this match'));aux.append(icon('play'),txt);parts.append(aux)}
+    }
+  }
+  function refreshStatus(){
+    $('teamDesk').dataset.ready=loading?'loading':failed?'error':'yes';
+    $('asOf').textContent=loading?'Checking games…':failed?'Listings unavailable':dated?'Schedule only':`Checked ${clock.format(checked)} ET`;
+    $('checkAgain').disabled=loading;
+  }
+  async function load(team,tune){
+    cancel();const run=version,lg=current,ctrl=new AbortController();remote=ctrl;
+    const timeout=setTimeout(()=>ctrl.abort(),10500);
+    loading=true;failed=false;dated=!local;fixturesFailed=false;upcoming=[];selected=team;refreshStatus();list();detail();
+    try{
+      let slate=[];
+      if(local){
+        try{const fresh=await scoreboard(data[lg].sport,ctrl.signal);if(version!==run)return;events=fresh}
+        catch{if(version!==run)return;events=[];dated=true}
+      }
+      if(dated){
+        try{slate=await calendar(lg,ctrl.signal);if(version!==run)return;events=slate.filter(e=>rules.day(e.start)===today())}
+        catch{if(version!==run)return;events=[];failed=true}
+      }
+      if(version!==run)return;
+      checked=Date.now();selected=team||sortedTeams().find(t=>t.lg===lg)||all.find(t=>t.lg===lg);
+      if(!selected)return;
+      if(dated){
+        upcoming=rules.forTeam(slate.filter(e=>rules.day(e.start)>today()),selected.id,Date.now()).sort((a,b)=>a.start-b.start);
+        loading=false;refreshStatus();list();detail();return;
+      }
+      // A single click may play. Never start a stream on opening, a timer or a status refresh.
+      loading=false;const game=eventOf(selected),row=tune&&playable(game,selected);
+      if(row){watch(row,game);return}
+      list();detail();$('match').dataset.checked='no';
+      const opened=$('pair');
+      try{
+        const more=await fixtures(lg,selected,ctrl.signal);if(version!==run)return;
+        upcoming=more.filter(x=>!events.some(g=>g.id===x.id));
+      }catch{if(version===run)fixturesFailed=true}
+      if(version!==run)return;
+      refreshStatus();if(opened?.open&&opened.isConnected){$('match').dataset.checked='yes'}else detail();
+    }finally{clearTimeout(timeout);if(version===run){remote=null;loading=false;refreshStatus()}}
+  }
+  function choose(t){
+    const switched=t.lg!==current;const searching=Boolean($('clubSearch').value);
+    if(switched||searching)openFolder(t.lg,t,true);else load(t,true);
+    if(matchMedia('(max-width:675px)').matches)$('match').scrollIntoView({block:'nearest'});
+  }
+  function openFolder(key,team=null,tune=false){
+    if(key==='Library'){tv();return}
+    cancel();stop();playContext=null;
+    current=key==='Soccer'?$('soccerSelect').value:key;selected=team;events=[];upcoming=[];checked=0;loading=false;
+    $('clubSearch').value='';$('teamList').scrollTop=0;setPage('folder');
+    const golf=current==='GOLF';$('soccerSelect').hidden=!soccer(current);$('teamDesk').dataset.soccer=String(!!soccer(current));
+    if(soccer(current))$('soccerSelect').value=current;
+    $('golfArea').hidden=!golf;$('leagueContent').hidden=golf;$('leagueCount').hidden=golf;$('checkAgain').parentElement.hidden=golf;
+    $('leagueTitle').textContent=golf?'Golf':soccer(current)?'Soccer':current+' teams';
+    $('navHint').textContent=golf?'30A Golf Kingdom is not a PGA TOUR event feed.':local?'Select a team to play a matching live feed or see where to watch.':'Schedule view · Use the WEPA Teams PC launcher for live checks.';
+    if(golf){
+      $('teamDesk').dataset.ready='yes';const golfRow=byId('30AGolfKingdom.us@SD');$('golfPlay').disabled=!golfRow;
+      $('golfPlay').onclick=()=>watch(golfRow);return;
+    }
+    load(team,tune);
+  }
+  function keydown(e){
+    const key=e.key,t=document.activeElement;
+    if(t?.classList.contains('folder')&&['ArrowRight','ArrowLeft'].includes(key)){
+      const a=[...$('folderBar').children];a[(a.indexOf(t)+(key==='ArrowLeft'?-1:1)+a.length)%a.length].focus();e.preventDefault();return true;
+    }
+    if(mode==='watch'){
+      if(key==='Escape'&&!large()){e.preventDefault();returnToTeams();return true}
+      if(key==='/'||key.startsWith('Arrow')||key==='Home'||key==='End')return true;
+      return false;
+    }
+    if(mode!=='folder')return false;
+    if(current==='GOLF'||t?.tagName==='SELECT'||t?.type==='file')return true;
+    const q=$('clubSearch'),ls=$('teamList');
+    if(key==='Escape'&&q.value){e.preventDefault();q.value='';list();q.focus();return true}
+    if(key==='/'&&t!==q){e.preventDefault();q.focus();q.select();return true}
+    if(t===q&&key==='Enter'&&rendered.length){e.preventDefault();choose(rendered[0]);return true}
+    if((t===q||t?.classList.contains('club')||t?.classList.contains('folder'))&&['ArrowDown','ArrowUp'].includes(key)){
+      e.preventDefault();const i=[...ls.children].indexOf(t),j=Math.max(0,Math.min(ls.children.length-1,i+(key==='ArrowUp'?-1:1)));
+      if(i===0&&key==='ArrowUp')q.focus();else ls.children[j]?.focus();
+    }
+    return true;
+  }
+  const menu=$('soccerSelect');for(const lg of Object.keys(data).filter(soccer))menu.append(new Option(lg,lg));
+  menu.onchange=()=>openFolder(menu.value);
+  for(const k of ['Library','NFL','MLB','NBA','GOLF','NHL','WNBA','Soccer']){
+    const b=button(k==='Library'?'TV & films':k,'folder',()=>openFolder(k));b.dataset.folder=k;
+    const mark=icon('go');mark.firstChild.setAttribute('d',k==='Library'?'M3 4H21V18H3ZM9 21H15':'M3 7V4H10L13 7H21V20H3ZM3 9H21');b.prepend(mark);$('folderBar').append(b);
+  }
+  $('clubSearch').oninput=()=>{$('teamList').scrollTop=0;list()};$('clearClubs').onclick=()=>{$('clubSearch').value='';list();$('clubSearch').focus()};
+  $('checkAgain').onclick=()=>{listings=null;load(selected,false)};$('returnTeam').onclick=returnToTeams;
+  $('folderBar').hidden=false;
+  // Expire old status instead of assuming a clock or an old tab proves live play.
+  function tick(){
+    if(mode!=='folder'||current==='GOLF'||!checked||remote||document.hidden)return;
+    const stale=Date.now()-checked>=60000||today()!==rules.day(checked);
+    if(!local&&today()===rules.day(checked))return;
+    if(stale&&!$('pair')?.open&&!$('clubSearch').value){listings=null;load(selected,false)}
+    else if(stale&&!failed){
+      $('asOf').textContent='Refresh for status';events=[];failed=true;list();
+      $('playGame')?.remove();if($('match').querySelector('.noStream'))$('match').querySelector('.noStream').textContent='Refresh to check this game again.';
+    }
+  }
+  setInterval(tick,15000);document.addEventListener('visibilitychange',tick);
+  window.addEventListener('pagehide',()=>{cancel();paired.clear()});
+  openFolder('NFL');
+  return {keydown,retry,returnToTeams,setPlaying,inWatch:()=>mode==='watch',inLibrary:()=>mode==='library'};
+}
+</script>
 <script id="model">
 function wepaModel(draft){
   'use strict';
-  const labels={ '01':'Dominican Republic','02':'Colombia','03':'Sports','04':'United States','05':'Live movies & series','06':'Movies','07':'TV shows','08':'News & tech','09':'World TV' };
+  const labels={ '01':'Dominican Republic','02':'Colombia','03':'Game channels','04':'United States','05':'Live movies & series','06':'Movies','07':'TV shows','08':'News & tech','09':'World TV' };
   const fail=()=>{throw Error('Choose a complete WEPA playlist with the same sources.')};
+  const gameGroups=new Set(["NFL", "MLB", "NBA", "GOLF", "NHL", "WNBA", "Soccer", "Racing", "Combat", "Bowling", "Lacrosse", "Outdoors", "News & analysis", "Mixed events"]);
   function parse(source){
     const lines=source.replace(/^\uFEFF/,'').trimEnd().split(/\r?\n/);if(lines.shift()!=='#EXTM3U'||!lines.length||lines.length%2)fail();
     const sections=[],items=[],seen=new Set(),urls=new Set(),groupNames=new Set();let active,group;
     for(let i=0;i<lines.length;i+=2){
       const header=lines[i], url=lines[i+1], attrs=Object.fromEntries(Array.from(header.matchAll(/([\w-]+)="([^"]*)"/g),m=>[m[1],m[2]]));
-      const id=attrs['tvg-id'],name=attrs['tvg-name'],tag=attrs['group-title']||'',part=tag.slice(0,2);
+      const id=attrs['tvg-id'],name=attrs['tvg-name'],tag=attrs['group-title']||'',named=gameGroups.has(tag),part=named?'03':tag.slice(0,2);
       const seconds=Number(header.match(/^#EXTINF:(-?\d+) /)?.[1]),live=seconds===-1;
-      if(!name||!id||seen.has(id)||!labels[part]||!/^\d{2}(?:\.\d{2})? [^"\r\n]{1,115}$/.test(tag)||!url.startsWith('https://')||!(live?url.endsWith('.m3u8'):seconds>0&&url.endsWith('.mp4')))fail();
+      if(!name||!id||seen.has(id)||!labels[part]||(!named&&!/^\d{2}(?:\.\d{2})? [^"\r\n]{1,115}$/.test(tag))||!url.startsWith('https://')||!(live?url.endsWith('.m3u8'):seconds>0&&url.endsWith('.mp4')))fail();
       if(!/^[\w.@-]+$/.test(id)||urls.has(url)||!/^https:\/\/(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,24}(?::443)?\/[a-zA-Z0-9._~()+%:,\/-]+$/.test(url))fail();
       if(url.length>600||!header.endsWith(','+name))fail();
       seen.add(id);urls.add(url);
@@ -527,6 +1025,9 @@ async function loadPlaylist(){
   const timer=setTimeout(()=>controller.abort(),18000);
   let model;
   try{
+    const embedded=$('localLineup');
+    if(embedded)model=wepaModel(JSON.parse(embedded.textContent));
+    else {
     const response=await fetch($('playlist').href,{
       credentials:'omit',redirect:'error',cache:'no-store',signal:controller.signal
     });
@@ -534,6 +1035,7 @@ async function loadPlaylist(){
     const text=await response.text();
     if(text.length>1500000||!text.endsWith('\n'))throw Error();
     model=wepaModel(text);
+    }
   }catch{
     $('notice').textContent='The full WEPA playlist could not load. Check your connection and try again.';
     $('reload').hidden=false;
@@ -552,9 +1054,10 @@ const duration=s=>{const m=Math.max(1,Math.round(s/60));return m<60?m+' min':Mat
 const icon=kind=>{const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg'),p=document.createElementNS(ns,'path');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');p.setAttribute('d',kind==='pause'?'M5 3h5v18H5zM14 3h5v18h-5z':kind==='go'?'M9 5l7 7-7 7':'M5 3v18l16-9z');svg.append(p);return svg};
 const compact=matchMedia('(max-width:925px)');let view=model.list(),section,group=null,active=null,rows=[],position=0,watching=null,media=null,session=null,timer=0,revision=0;
 const sectionAt=()=>view.sections.indexOf(section), inSearch=()=>$('search').value.trim()!=='';
-const currentState=()=>$('screen').dataset.state;
+let teams=null;
 function setState(state,info){
  $('screen').dataset.state=state;$('status').textContent=info;
+ teams?.setPlaying(state==='playing');
  $('loading').hidden=state!=='loading';$('problem').hidden=state!=='failed';$('play').hidden=state!=='ready';
  $('stop').hidden=state==='ready';$('playNow').disabled=state==='loading'||!active;
  $('playNow').replaceChildren(icon(state==='playing'?'pause':'play'),document.createTextNode(({loading:'Loading…',playing:'Pause',paused:'Resume',failed:'Retry'})[state]||'Play'));
@@ -610,7 +1113,7 @@ function start(r,native=false){
 }
 function toggle(){
  const id=revision,v=media,r=watching;
- if(!v)return start(r||active);
+ if(!v)return retryOrPlay();
  if(!v.paused)return v.pause();
  v.play().catch(e=>{
   if(id!==revision||media!==v||e.name==='AbortError')return;
@@ -636,7 +1139,7 @@ function render(){
  rows=search?model.search(view.items,$('search').value):groups?section.groups:(group||section).items;
  $('heading').textContent=search?'Search results':group?group.label:section.name;$('count').textContent=number(rows.length);
  $('back').hidden=!(search||group);$('back').textContent=search?'← Clear search':'← '+section.name;
- $('groupHelp').textContent=groups?'Choose a group to see its titles.':group?.label==='NFL coverage'?'Coverage and replays, not live NFL games.':'';
+ $('groupHelp').textContent=groups?'Choose a group to see its titles.':group?.label==='NFL'?'Coverage and replays, not live NFL games.':'';
  $('nothing').hidden=!!rows.length;position=0;
  const buttons=rows.map((r,i)=>{
   const b=el('button','',groups?'group':'pick');b.dataset.index=i;
@@ -674,18 +1177,20 @@ function setup(){
  const samples=[['Canal4RD.do@SD','Canal 4 RD'],['RedPlus.co@SD','Red+'],['30AGolfKingdom.us@SD','Golf'],['ia.HisGirlFriday1940_201505','His Girl Friday'],['ia.SherlockHolmes1954.s01e02','Sherlock Holmes']];
  $('try').replaceChildren(...samples.filter(([id])=>view.items.some(x=>x.id===id)).map(([id,title])=>{const b=el('button',title);b.onclick=()=>quick(id);return b}));
 }
-$('play').onclick=()=>start(active);$('playNow').onclick=toggle;$('stop').onclick=stop;$('retry').onclick=()=>start(watching||active);
-$('full').onclick=()=>{if(!watching&&active)start(active);enlarge()};$('return').onclick=small;
+function retryOrPlay(){if(!teams?.retry())start(watching||active)}
+$('play').onclick=retryOrPlay;$('playNow').onclick=toggle;
+$('stop').onclick=()=>{if(teams?.inWatch())teams.returnToTeams();else stop()};$('retry').onclick=retryOrPlay;
+$('full').onclick=()=>{if(!watching&&active){if(teams?.retry())return;start(active)}enlarge()};$('return').onclick=small;
 $('search').oninput=render;$('back').onclick=()=>{if(watching)stop();back()};$('clear').onclick=()=>{$('search').value='';render();$('search').focus()};
 $('open').onclick=()=>{$('help').close();$('file').click()};$('file').onchange=async()=>{
  const file=$('file').files[0];if(!file)return;
- try{if(file.size>750000)throw Error();const alternate=model.load(await file.text());view=alternate;setup();$('notice').textContent='Using the selected order for this session only.';$('restore').hidden=false}
+ try{if(file.size>750000)throw Error();const alternate=model.load(await file.text());view=alternate;setup();$('notice').textContent='Using the selected order for this session only.';$('restore').dataset.alternate='1';$('restore').hidden=false}
  catch{$('notice').textContent='Choose a full WEPA M3U with the current entries. Your list is unchanged.'}
  finally{$('file').value=''}
 };
-$('restore').onclick=()=>{view=model.list();setup();$('notice').textContent='';$('restore').hidden=true};
+$('restore').onclick=()=>{view=model.list();setup();$('notice').textContent='';delete $('restore').dataset.alternate;$('restore').hidden=true};
 window.addEventListener('keydown',e=>{
- if(e.ctrlKey||e.altKey||e.metaKey||$('help').open||e.isComposing)return;
+ if(e.ctrlKey||e.altKey||e.metaKey||$('help').open||e.isComposing||teams?.keydown(e))return;
  const k=e.key,t=document.activeElement,search=t===$('search'),sectionPane=t?.classList.contains('section');
  const rowPane=t?.classList.contains('pick')||t?.classList.contains('group');
  if(k==='Escape'){e.preventDefault();back();return}
@@ -697,7 +1202,7 @@ window.addEventListener('keydown',e=>{
  if(k.toLowerCase()==='f'){e.preventDefault();if(!e.repeat&&active)$('full').click();return}
  if(k===' '&&watching){e.preventDefault();if(!e.repeat)toggle();return}
  if(t?.tagName==='VIDEO'||large())return;
- if(k==='Enter'&&!rowPane&&!sectionPane&&(t===document.body||t===document.documentElement)){e.preventDefault();if(rows.length)controls()[position].click();return}
+ if(k==='Enter'&&teams?.inLibrary()&&!rowPane&&!sectionPane&&(t===document.body||t===document.documentElement)){e.preventDefault();if(rows.length)controls()[position].click();return}
  if(!['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Home','End'].includes(k))return;
  e.preventDefault();
  if(k==='ArrowLeft'){if(group&&!inSearch()&&rowPane){if(watching)stop();back()}else navigateTo($('sections').children[sectionAt()]);return}
@@ -712,6 +1217,7 @@ window.addEventListener('keydown',e=>{
  if(sectionPane){viewSection(view.sections[next]);navigateTo($('sections').children[next])}else{selectRow(next);navigateTo(controls()[next])}
 });
 window.addEventListener('pagehide',()=>{if(watching)stop()});setup();
+teams=leagueDesk({$,el,icon,channels:()=>view.items,play:r=>start(r),stop:()=>{if(watching||media)stop()},library:()=>render(),large});
 }
 loadPlaylist();
 })();
