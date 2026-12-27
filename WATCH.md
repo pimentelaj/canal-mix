@@ -1,6 +1,6 @@
 # WEPA · Recent series
 
-**184 shows · 2026-12-13 to 2026-12-26 · Eastern time**
+**185 shows · 2026-12-13 to 2026-12-26 · Eastern time**
 
 [Recent films](CINEMA.md) · [Playable in Lit](GUIDE.md) · [Setup](README.md)
 
@@ -52,6 +52,8 @@ English and Spanish selections from U.S. and international web schedules. One ro
 
 | Air date | Show | Latest | Network or service | Type |
 |---|---|---|---|---|
+| 2026-12-26 | [Ainsley MacGregor Mysteries](https://www.tvmaze.com/episodes/3681759/ainsley-macgregor-mysteries-2026-12-26-a-case-for-the-model-maker) | S2026E02 | Great American Pure Flix | Scripted · English |
+| 2026-12-26 | [Svengoolie](https://www.tvmaze.com/episodes/3846983/svengoolie-32x58-dan-curtis-dracula) | S32E58 | Me-TV | Reality · English |
 | 2026-12-26 | [America's Test Kitchen](https://www.tvmaze.com/episodes/3772174/americas-test-kitchen-27x12-hearty-breakfast) | S27E12 | PBS | Reality · English |
 | 2026-12-26 | [Oceanfront Property Hunt](https://www.tvmaze.com/episodes/3811814/oceanfront-property-hunt-3x08-ken-and-les) | S03E08 | [A&amp;E](https://www.aetv.com/shows/oceanfront-property-hunt) | Reality · English |
 | 2026-12-26 | [Lakefront Luxury](https://www.tvmaze.com/episodes/3838330/lakefront-luxury-6x07-amy-and-sean) | S06E07 | [A&amp;E](https://www.aetv.com/shows/lakefront-luxury) | Reality · English |
@@ -143,7 +145,6 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-19 | [Love &amp; Marriage: Huntsville](https://www.tvmaze.com/episodes/3807617/love-marriage-huntsville-12x15-i-wanda-second-opinion) | S12E15 | Oprah Winfrey Network | Reality · English |
 | 2026-12-19 | [On Patrol: First Shift](https://www.tvmaze.com/episodes/3843410/on-patrol-first-shift-5x42-542) | S05E42 | REELZ | Reality · English |
 | 2026-12-19 | [Storage Wars: Back to the Locker](https://www.tvmaze.com/episodes/3845269/storage-wars-back-to-the-locker-4x04-darrells-vintage-vaults) | S04E04 | A&amp;E | Reality · English |
-| 2026-12-19 | [Svengoolie](https://www.tvmaze.com/episodes/3846862/svengoolie-32x57-house-of-dracula) | S32E57 | Me-TV | Reality · English |
 | 2026-12-19 | [Cook's Country from America's Test Kitchen](https://www.tvmaze.com/episodes/3771579/cooks-country-from-americas-test-kitchen-19x11-glazed-ham-and-gratin-for-a-crowd) | S19E11 | PBS | Reality · English |
 | 2026-12-19 | [MotorWeek](https://www.tvmaze.com/episodes/3871315/motorweek-46x15-2026-lexus-is-350-f-sport-2027-ram-1500-trx-srt) | S46E15 | PBS | Reality · English |
 | 2026-12-19 | [We Baby Bears](https://www.tvmaze.com/episodes/3637592/we-baby-bears-2x39-the-box-and-the-fox) | S02E39 | [Cartoon Network](https://www.cartoonnetwork.com/video/We-Baby-Bears/index.html) | Animation · English |

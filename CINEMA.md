@@ -1,6 +1,6 @@
 # WEPA · Recent movies
 
-**114 titles · U.S. charts · 2026-06-30 to 2026-12-26**
+**116 titles · U.S. charts · 2026-06-30 to 2026-12-26**
 
 [Recent series](WATCH.md) · [Playable in Lit](GUIDE.md) · [Setup](README.md)
 
@@ -17,6 +17,7 @@ For more no-cost options, browse [Tubi recently added](https://tubitv.com/catego
 | 2026-12-07 | [Dune: The Real Story](https://itunes.apple.com/us/movie/dune-the-real-story/id6823661992?uo=2) | Documentary |
 | 2026-12-04 | [Club Kid](https://itunes.apple.com/us/movie/club-kid/id6837065686?uo=2) | Drama |
 | 2026-12-04 | [De Gaulle Part II: Liberty](https://itunes.apple.com/us/movie/de-gaulle-part-ii-liberty/id6830412128?uo=2) | Thriller |
+| 2026-12-01 | [Christmas Offer](https://itunes.apple.com/us/movie/christmas-offer/id6830328052?uo=2) | Holiday |
 | 2026-12-01 | [Nativity!](https://itunes.apple.com/us/movie/nativity/id6841548385?uo=2) | Comedy |
 | 2026-12-01 | [The Ether Ship](https://itunes.apple.com/us/movie/the-ether-ship/id6829064411?uo=2) | Documentary |
 | 2026-12-01 | [The Vile](https://itunes.apple.com/us/movie/the-vile/id6836523653?uo=2) | Horror |
@@ -40,6 +41,7 @@ For more no-cost options, browse [Tubi recently added](https://tubitv.com/catego
 | 2026-11-06 | [Merry Christmas Aubrey Flint](https://itunes.apple.com/us/movie/merry-christmas-aubrey-flint/id6823869085?uo=2) | Holiday |
 | 2026-11-06 | [Soul Patrol](https://itunes.apple.com/us/movie/soul-patrol/id6822875624?uo=2) | Documentary |
 | 2026-11-06 | [The Cat In the Hat](https://itunes.apple.com/us/movie/the-cat-in-the-hat/id6823693602?uo=2) | Comedy |
+| 2026-11-03 | [Kings of the Beach](https://itunes.apple.com/us/movie/kings-of-the-beach/id6816267602?uo=2) | Documentary |
 | 2026-10-30 | [Christmas at the Kringles](https://itunes.apple.com/us/movie/christmas-at-the-kringles/id6836339553?uo=2) | Comedy |
 | 2026-10-30 | [Ebenezer Scrooge: A Christmas Carol Horror](https://itunes.apple.com/us/movie/ebenezer-scrooge-a-christmas-carol-horror/id6830259751?uo=2) | Horror |
 | 2026-10-30 | [If I Go Will They Miss Me](https://itunes.apple.com/us/movie/if-i-go-will-they-miss-me/id6819504154?uo=2) | Sci-Fi &amp; Fantasy |

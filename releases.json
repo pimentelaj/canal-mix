@@ -58,6 +58,14 @@
       "page": "https://itunes.apple.com/us/movie/de-gaulle-part-ii-liberty/id6830412128?uo=2"
     },
     {
+      "name": "Christmas Offer",
+      "day": "2026-12-01",
+      "genres": [
+        "Holiday"
+      ],
+      "page": "https://itunes.apple.com/us/movie/christmas-offer/id6830328052?uo=2"
+    },
+    {
       "name": "Nativity!",
       "day": "2026-12-01",
       "genres": [
@@ -240,6 +248,14 @@
         "Comedy"
       ],
       "page": "https://itunes.apple.com/us/movie/the-cat-in-the-hat/id6823693602?uo=2"
+    },
+    {
+      "name": "Kings of the Beach",
+      "day": "2026-11-03",
+      "genres": [
+        "Documentary"
+      ],
+      "page": "https://itunes.apple.com/us/movie/kings-of-the-beach/id6816267602?uo=2"
     },
     {
       "name": "Christmas at the Kringles",
@@ -915,6 +931,42 @@
     }
   ],
   "shows": [
+    {
+      "show": 75058,
+      "name": "Ainsley MacGregor Mysteries",
+      "type": "Scripted",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "network": "Great American Pure Flix",
+      "official": "",
+      "season": 2026,
+      "number": 2,
+      "day": "2026-12-26",
+      "stamp": 1798336800.0,
+      "page": "https://www.tvmaze.com/episodes/3681759/ainsley-macgregor-mysteries-2026-12-26-a-case-for-the-model-maker",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 22734,
+      "name": "Svengoolie",
+      "type": "Reality",
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "network": "Me-TV",
+      "official": "",
+      "season": 32,
+      "number": 58,
+      "day": "2026-12-26",
+      "stamp": 1798333200.0,
+      "page": "https://www.tvmaze.com/episodes/3846983/svengoolie-32x58-dan-curtis-dracula",
+      "language": "English",
+      "section": "New episodes"
+    },
     {
       "show": 5599,
       "name": "America's Test Kitchen",
@@ -2773,24 +2825,6 @@
       "day": "2026-12-19",
       "stamp": 1797728400.0,
       "page": "https://www.tvmaze.com/episodes/3845269/storage-wars-back-to-the-locker-4x04-darrells-vintage-vaults",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 22734,
-      "name": "Svengoolie",
-      "type": "Reality",
-      "genres": [
-        "Comedy",
-        "Horror"
-      ],
-      "network": "Me-TV",
-      "official": "",
-      "season": 32,
-      "number": 57,
-      "day": "2026-12-19",
-      "stamp": 1797728400.0,
-      "page": "https://www.tvmaze.com/episodes/3846862/svengoolie-32x57-house-of-dracula",
       "language": "English",
       "section": "New episodes"
     },
