@@ -1,6 +1,6 @@
 # WEPA · Recent series
 
-**183 shows · 2026-12-13 to 2026-12-26 · Eastern time**
+**184 shows · 2026-12-13 to 2026-12-26 · Eastern time**
 
 [Recent films](CINEMA.md) · [Playable in Lit](GUIDE.md) · [Setup](README.md)
 
@@ -14,6 +14,7 @@ English and Spanish selections from U.S. and international web schedules. One ro
 
 | Air date | Show | Latest | Network or service | Type |
 |---|---|---|---|---|
+| 2026-12-26 | [Bad Girls Club: Unfinished Business](https://www.tvmaze.com/episodes/3844130/bad-girls-club-unfinished-business-1x01-tba) | S01E01 | Fandango | Reality · English |
 | 2026-12-25 | [Knight Rider: Declassified](https://www.tvmaze.com/episodes/3623770/knight-rider-declassified-1x05-legacy-the-long-pursuit) | S01E05 | WheelHouse TV | Documentary · English |
 | 2026-12-25 | [Frisco King](https://www.tvmaze.com/episodes/3789732/frisco-king-1x03-slow-ride) | S01E03 | [Paramount+](https://www.paramountplus.com/shows/frisco-king/) | Scripted · English |
 | 2026-12-25 | [Harry Potter](https://www.tvmaze.com/episodes/3842044/harry-potter-1x02-the-sorting-hat) | S01E02 | [HBO Max](https://www.hbomax.com/shows/harry-potter/9d3f89d6-da94-4780-88d1-d12a36887992) | Scripted · English |
@@ -51,6 +52,10 @@ English and Spanish selections from U.S. and international web schedules. One ro
 
 | Air date | Show | Latest | Network or service | Type |
 |---|---|---|---|---|
+| 2026-12-26 | [America's Test Kitchen](https://www.tvmaze.com/episodes/3772174/americas-test-kitchen-27x12-hearty-breakfast) | S27E12 | PBS | Reality · English |
+| 2026-12-26 | [Oceanfront Property Hunt](https://www.tvmaze.com/episodes/3811814/oceanfront-property-hunt-3x08-ken-and-les) | S03E08 | [A&amp;E](https://www.aetv.com/shows/oceanfront-property-hunt) | Reality · English |
+| 2026-12-26 | [Lakefront Luxury](https://www.tvmaze.com/episodes/3838330/lakefront-luxury-6x07-amy-and-sean) | S06E07 | [A&amp;E](https://www.aetv.com/shows/lakefront-luxury) | Reality · English |
+| 2026-12-26 | [Milk Street Television](https://www.tvmaze.com/episodes/3775765/milk-street-television-10x17-cooking-with-honey-co) | S10E17 | [PBS](https://www.pbs.org/show/christopher-kimballs-milk-street-television/) | Documentary · English |
 | 2026-12-26 | [Campamento Desventura](https://www.tvmaze.com/episodes/3668476/campamento-desventura-5x25-whats-the-verdict) | S05E25 | YouTube | Scripted · English |
 | 2026-12-26 | [Good Morning America: Weekend Edition](https://www.tvmaze.com/episodes/3865990/good-morning-america-weekend-edition-2026-12-26-roddy-jones-katy-nastro-nicole-lapin) | S2026E103 | [ABC](https://abc.com/shows/good-morning-america) | Variety · English |
 | 2026-12-26 | [Love Is Blind: South Africa](https://www.tvmaze.com/episodes/3868244/love-is-blind-south-africa-1x10-the-reunion) | S01E10 | [Netflix](https://www.netflix.com/title/81717936) | Reality · English |
@@ -140,11 +145,7 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-19 | [Storage Wars: Back to the Locker](https://www.tvmaze.com/episodes/3845269/storage-wars-back-to-the-locker-4x04-darrells-vintage-vaults) | S04E04 | A&amp;E | Reality · English |
 | 2026-12-19 | [Svengoolie](https://www.tvmaze.com/episodes/3846862/svengoolie-32x57-house-of-dracula) | S32E57 | Me-TV | Reality · English |
 | 2026-12-19 | [Cook's Country from America's Test Kitchen](https://www.tvmaze.com/episodes/3771579/cooks-country-from-americas-test-kitchen-19x11-glazed-ham-and-gratin-for-a-crowd) | S19E11 | PBS | Reality · English |
-| 2026-12-19 | [America's Test Kitchen](https://www.tvmaze.com/episodes/3772173/americas-test-kitchen-27x11-a-showstopping-holiday-feast) | S27E11 | PBS | Reality · English |
 | 2026-12-19 | [MotorWeek](https://www.tvmaze.com/episodes/3871315/motorweek-46x15-2026-lexus-is-350-f-sport-2027-ram-1500-trx-srt) | S46E15 | PBS | Reality · English |
-| 2026-12-19 | [Oceanfront Property Hunt](https://www.tvmaze.com/episodes/3811812/oceanfront-property-hunt-3x06-vanessa-and-mike) | S03E06 | [A&amp;E](https://www.aetv.com/shows/oceanfront-property-hunt) | Reality · English |
-| 2026-12-19 | [Lakefront Luxury](https://www.tvmaze.com/episodes/3829166/lakefront-luxury-6x06-sarah-and-wes) | S06E06 | [A&amp;E](https://www.aetv.com/shows/lakefront-luxury) | Reality · English |
-| 2026-12-19 | [Milk Street Television](https://www.tvmaze.com/episodes/3775764/milk-street-television-10x16-italian-vegetables) | S10E16 | [PBS](https://www.pbs.org/show/christopher-kimballs-milk-street-television/) | Documentary · English |
 | 2026-12-19 | [We Baby Bears](https://www.tvmaze.com/episodes/3637592/we-baby-bears-2x39-the-box-and-the-fox) | S02E39 | [Cartoon Network](https://www.cartoonnetwork.com/video/We-Baby-Bears/index.html) | Animation · English |
 | 2026-12-19 | [Mujeres Asesinas](https://www.tvmaze.com/episodes/3806696/mujeres-asesinas-4x08-reyna) | S04E08 | [ViX](https://vix.com/es-es/detail/series-3974) | Scripted · Spanish |
 | 2026-12-18 | [Boston Blue](https://www.tvmaze.com/episodes/3796972/boston-blue-2x08-chaos) | S02E08 | [CBS](https://www.cbs.com/shows/boston-blue/) | Scripted · English |

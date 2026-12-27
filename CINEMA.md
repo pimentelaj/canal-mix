@@ -1,6 +1,6 @@
 # WEPA · Recent movies
 
-**117 titles · U.S. charts · 2026-06-30 to 2026-12-26**
+**114 titles · U.S. charts · 2026-06-30 to 2026-12-26**
 
 [Recent series](WATCH.md) · [Playable in Lit](GUIDE.md) · [Setup](README.md)
 
@@ -45,9 +45,7 @@ For more no-cost options, browse [Tubi recently added](https://tubitv.com/catego
 | 2026-10-30 | [If I Go Will They Miss Me](https://itunes.apple.com/us/movie/if-i-go-will-they-miss-me/id6819504154?uo=2) | Sci-Fi &amp; Fantasy |
 | 2026-10-30 | [The Mongoose](https://itunes.apple.com/us/movie/the-mongoose/id6828622577?uo=2) | Drama |
 | 2026-10-30 | [The Only Living Pickpocket in New York](https://itunes.apple.com/us/movie/the-only-living-pickpocket-in-new-york/id6837132178?uo=2) | Drama |
-| 2026-10-30 | [Who Killed Alex Odeh?](https://itunes.apple.com/us/movie/who-killed-alex-odeh/id6832725219?uo=2) | Documentary |
 | 2026-10-28 | [Breeder](https://itunes.apple.com/us/movie/breeder/id6826382587?uo=2) | Horror |
-| 2026-10-28 | [Closure](https://itunes.apple.com/us/movie/closure/id6825959879?uo=2) | Documentary |
 | 2026-10-23 | [A Talent for Murder](https://itunes.apple.com/us/movie/a-talent-for-murder/id6824669312?uo=2) | Thriller |
 | 2026-10-23 | [Clayface](https://itunes.apple.com/us/movie/clayface/id6820783850?uo=2) | Horror |
 | 2026-10-23 | [Fatherland](https://itunes.apple.com/us/movie/fatherland/id6823626557?uo=2) | Drama |
@@ -75,7 +73,6 @@ For more no-cost options, browse [Tubi recently added](https://tubitv.com/catego
 | 2026-10-09 | [The Social Reckoning](https://itunes.apple.com/us/movie/the-social-reckoning/id6817542115?uo=2) | Drama |
 | 2026-10-02 | [Beware Boiúna](https://itunes.apple.com/us/movie/beware-boi%C3%BAna/id6812862855?uo=2) | Horror |
 | 2026-10-02 | [Verity](https://itunes.apple.com/us/movie/verity/id6808034868?uo=2) | Thriller |
-| 2026-09-26 | [Funny Money: The Dane Cook Story](https://itunes.apple.com/us/movie/funny-money-the-dane-cook-story/id6802820617?uo=2) | Documentary |
 | 2026-09-25 | [Forgotten Island](https://itunes.apple.com/us/movie/forgotten-island/id6811252847?uo=2) | Kids &amp; Family |
 | 2026-09-25 | [Heart of the Beast](https://itunes.apple.com/us/movie/heart-of-the-beast/id6808370288?uo=2) | Action &amp; Adventure |
 | 2026-09-25 | [Never After Dark](https://itunes.apple.com/us/movie/never-after-dark/id6815076553?uo=2) | Horror |
@@ -124,8 +121,8 @@ For more no-cost options, browse [Tubi recently added](https://tubitv.com/catego
 | 2026-07-10 | [Evil Dead Burn](https://itunes.apple.com/us/movie/evil-dead-burn/id6785782991?uo=2) | Horror |
 | 2026-07-10 | [Remake](https://itunes.apple.com/us/movie/remake/id6796061286?uo=2) | Documentary |
 | 2026-07-10 | [The Invite](https://itunes.apple.com/us/movie/the-invite/id6786801261?uo=2) | Comedy |
+| 2026-07-10 | [The Isolate Thief](https://itunes.apple.com/us/movie/the-isolate-thief/id6785937506?uo=2) | Western |
 | 2026-07-03 | [Mary Oliver: Saved by the Beauty of the World](https://itunes.apple.com/us/movie/mary-oliver-saved-by-the-beauty-of-the-world/id1896866392?uo=2) | Documentary |
-| 2026-07-03 | [Sherman's March](https://itunes.apple.com/us/movie/shermans-march/id6798403721?uo=2) | Documentary |
 | 2026-07-01 | [Minions &amp; Monsters](https://itunes.apple.com/us/movie/minions-monsters/id6779829484?uo=2) | Kids &amp; Family |
 
 ---

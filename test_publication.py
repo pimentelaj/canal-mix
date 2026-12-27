@@ -38,3 +38,21 @@ class PublicationTests(unittest.TestCase):
         self.assertFalse(list(page.parent.rglob("*.m3u")))
         guides = re.findall(r"github.com/pimentelaj/canal-mix/blob/main/([A-Z]+\.md)", html)
         self.assertLessEqual({"WATCH.md", "CINEMA.md", "GUIDE.md", "TEAMS.md", "GAMES.md"}, set(guides))
+
+    def test_library_data_is_published_with_both_playlists_and_the_browser(self):
+        job = (ROOT / ".github/workflows/refresh.yml").read_text("utf8")
+        for f in ("catalog.py", "catalog.json", "test_catalog.py", "test_library.cjs"):
+            self.assertIn("      - " + f + "\n", job)
+        self.assertIn("node --test test_library.cjs", job)
+        for command in ["git add -- ", "commit -m 'Refresh WEPA listings' -- "]:
+            args = next(line for line in job.splitlines() if command in line).split()
+            for f in (
+                "tv.m3u",
+                "phone.m3u",
+                "fixtures.json",
+                "recent.json",
+                "releases.json",
+                "websites.json",
+            ):
+                self.assertIn(f, args)
+        self.assertIn("releases.json", (ROOT / "localtv.py").read_text("utf8"))

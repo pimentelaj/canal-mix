@@ -155,6 +155,8 @@ def project_page(root):
         raise ValueError("Unexpected page structure")
     sources = inline("calendar", json.loads((root / "fixtures.json").read_bytes()))
     sources += inline("stationSites", json.loads((root / "websites.json").read_bytes()))
+    if (root / "releases.json").is_file():
+        sources += inline("releaseData", json.loads((root / "releases.json").read_bytes()))
     sources += inline("localLineup", (root / "tv.m3u").read_text(encoding="utf-8"))
     return page.replace(entry, sources + entry).encode("utf-8")
 

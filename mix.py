@@ -14,6 +14,7 @@ from tempfile import TemporaryDirectory
 from urllib.parse import quote
 from urllib.request import urlopen
 
+import catalog
 import recent
 import sports
 import wepa
@@ -122,6 +123,7 @@ def official(records):
             "name": r["name"],
             "country": r["country"].upper(),
             "language": ", ".join(r["language_names"]),
+            "themes": r["categories"],
             "url": r["stream_url"],
             "via": "nexonic",
             "evidence": r["evidence_url"],
@@ -131,17 +133,20 @@ def official(records):
 
 def live(records, directory, meta, blocked, restricted):
     """Reviewed selections come first. Ignore unreviewed changes to an indexed feed."""
-    seen, ids, names, stations = set(), set(), set(), set()
+    seen, ids, names = set(), set(), set()
+    stations, affiliate_calls = {}, set()
     for row in records:
         key, url = row["id"], row["url"]
         base = key.partition("@")[0]
         station = meta.get(base)
+        call = row.get("local_news") if row.get("additional") and world.local_affiliate(row) else None
         if (
             base in blocked
             or key in blocked
             or url in restricted
             or row.get("origin") in restricted
-            or (row.get("additional") and base in stations)
+            or (row.get("additional") and base in stations and not (call and stations[base]))
+            or (call and call in affiliate_calls)
             or not public_media(url)
             or not url.endswith(".m3u8")
             or not row.get("evidence")
@@ -159,7 +164,10 @@ def live(records, directory, meta, blocked, restricted):
             continue
         seen.add(url)
         ids.add(key)
-        stations.add(base)
+        # Only different, individually reviewed call signs can share a network parent.
+        stations[base] = bool(call)
+        if call:
+            affiliate_calls.add(call)
         names.add(name)
         tags = set(station["categories"].split(";")) if station else set()
         tags.add(row["group"])
@@ -256,6 +264,7 @@ ORIGIN = {
     "twit": "TWiT.tv",
     "democracy": "Democracy Now!",
     "blender": "Blender Foundation",
+    "nasa": "NASA",
 }
 
 
@@ -327,6 +336,7 @@ def render(rows, countries):
                 "tvg-language": lang,
                 "group-title": group,
             }
+            attrs.update(catalog.attributes(r))
             if r.get("limited"):
                 attrs["x-schedule"] = "part-time"
             if r["via"] == "doubo":
@@ -357,7 +367,7 @@ def quality_gate(text, previous, floors):
     if len(entries) != text.count("#EXTINF:"):
         raise ValueError("Duplicate or flagged media")
     counts = Counter()
-    ids, countries = set(), set()
+    ids, countries, news_areas = set(), set(), set()
     for link, fields in entries.items():
         key = fields.get("tvg-id")
         if not public_media(link) or not key or key in ids or not fields.get("group-title"):
@@ -367,18 +377,40 @@ def quality_gate(text, previous, floors):
         if fields["duration"] == -1 and link.endswith(".m3u8"):
             if fields["group-title"] in sports.ORDER:
                 counts["sports"] += 1
+            if fields["tvg-country"] == "US" and fields.get("tvg-genre") == "Local news":
+                counts["us_local_news"] += 1
+                if fields.get("x-region"):
+                    news_areas.add(fields["x-region"])
             countries.add(fields["tvg-country"])
             counts["live"] += 1
         elif fields["duration"] > 0 and link.endswith(".mp4"):
             counts["on_demand"] += 1
             group = fields["group-title"]
-            if group in wepa.FEATURES.values() or group == wepa.OTHER_FEATURES:
+            fmt = fields.get("x-format")
+            if group.startswith(("Movies · ", "TV Shows · ")):
+                film = group.startswith("Movies · ")
+                if (
+                    not fields.get("tvg-genre")
+                    or fields.get("tvg-type") != ("movie" if film else "series")
+                    or fmt not in (("feature", "short", "silent") if film else ("episode", "program"))
+                ):
+                    raise ValueError("Inconsistent on-demand category")
+                counts[
+                    {
+                        "feature": "features",
+                        "short": "short_films",
+                        "silent": "silent_films",
+                        "episode": "classic_shows",
+                        "program": "public_programs",
+                    }[fmt]
+                ] += 1
+            elif group in wepa.FEATURES.values() or group == wepa.OTHER_FEATURES:
                 counts["features"] += 1
             elif group.startswith("07."):
                 counts["classic_shows"] += 1
         else:
             raise ValueError("Inconsistent media type")
-    counts.update({"countries": len(countries), "total": len(entries)})
+    counts.update({"countries": len(countries), "total": len(entries), "us_news_areas": len(news_areas)})
     for field, minimum in floors.items():
         if counts[field] < minimum:
             raise ValueError(f"{field}: {counts[field]} below required {minimum}")
@@ -435,7 +467,15 @@ def assemble(inputs, config, picks, library, previous, now):
     library_rows = on_demand(library["archive"], library["shorts"], data["movies"] | data["series"])
     added_episodes = season_rows(library.get("holmes"), data["series"])
     new_episodes = recent.current(library.get("recent", []), now)
-    text, guide = render(chain(live_rows, library_rows, added_episodes, new_episodes), countries)
+    rows = chain(live_rows, library_rows, added_episodes, new_episodes)
+    if config.get("organized"):
+        metadata = library["catalog"]
+        if not metadata.get("genres") or not metadata.get("episodes"):
+            raise ValueError("Incomplete genre or series metadata")
+        rows = catalog.annotate(
+            chain(rows, catalog.science(metadata.get("science", []), now)), data["channels"], metadata
+        )
+    text, guide = render(rows, countries)
     return text, guide, quality_gate(text, previous, config["minimum"])
 
 
@@ -482,6 +522,8 @@ def refresh(root, fetch=download):
         data = dict(zip(SOURCES, pool.map(fetch, SOURCES.values())))
     library = settings("library")
     config = settings("config")
+    if config.get("organized"):
+        library["catalog"] = settings("catalog")
     if config.get("world"):
         library["stations"] = settings("stations")
     if (root / "recent.json").exists():
@@ -495,6 +537,12 @@ def refresh(root, fetch=download):
         datetime.now(timezone.utc),
     )
     files = {"GUIDE.md": guide, "tv.m3u": playlist}
+    if config.get("organized"):
+        phone = catalog.phone(playlist)
+        quality_gate(phone, previous, config["minimum"])
+        if list(parse_m3u(phone)) != list(parse_m3u(playlist)):
+            raise ValueError("Phone playlist migration lost sources")
+        files["phone.m3u"] = phone
     if config.get("world"):
         stations = table(
             data["channels"], "id", ["name", "website", "country", "categories", "closed", "is_nsfw"]

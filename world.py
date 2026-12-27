@@ -37,6 +37,49 @@ CREDIT = {
 }
 
 
+# These public newsroom streams have distinct call signs under a shared network ID.
+# Validate only explicit station pins. A new quality suffix is never a new station.
+NEWS_NETWORKS = frozenset({"ABC.us", "CBS.us", "NBC.us", "Fox.us"})
+
+
+def local_affiliate(row):
+    """Check the market on a reviewed local news stream, not the network's full schedule."""
+    call = row.get("local_news")
+    key, _, feed = row["id"].partition("@")
+    if (
+        key not in NEWS_NETWORKS
+        or row.get("via") not in {"owner", "publisher"}
+        or row.get("country") != "US"
+        or row.get("checked_by") != "Chrome"
+        or not isinstance(call, str)
+        or not re.fullmatch(r"[KW][A-Z]{2,3}", call)
+        or feed not in {call, call + "TV", call + "LD", call + "DT", call + "CD"}
+        or call not in row["name"]
+        or not re.fullmatch(r"[A-Z][a-z]+(?: (?:[A-Z][a-z]+|of)){0,3}", row.get("region", ""))
+        or not SITE.fullmatch(row.get("evidence", ""))
+    ):
+        return False
+    u = row["url"]
+    page = row["evidence"].rstrip("/")
+    if page.endswith("/live"):
+        return bool(re.fullmatch(r"https://content\.uplynk\.com/channel/[0-9a-f]{32}\.m3u8", u))
+    if not page.endswith("/watch"):
+        return False
+    if u.startswith("https://video.tegnaone.com/"):
+        return bool(
+            re.fullmatch(
+                rf"https://video\.tegnaone\.com/{call.lower()}/live/v1/master/[0-9a-z]+/{call}-Production/live/index\.m3u8",
+                u,
+            )
+        )
+    return bool(
+        re.fullmatch(
+            rf"https://[a-z0-9.-]+\.yospace\.com/csm/extlive/[a-z0-9_-]+,{call.lower()}-fast-hls-[a-z0-9-]+\.m3u8",
+            u,
+        )
+    )
+
+
 def additions(pins, directory, verified, doubo, stations):
     """Pin reviewed identities. Direct broadcaster pages need no other directory.
 
@@ -45,6 +88,8 @@ def additions(pins, directory, verified, doubo, stations):
     """
     for row in pins:
         key, cc, url, via = row["id"], row["country"], row["url"], row["via"]
+        if "local_news" in row and not local_affiliate(row):
+            continue
         if via == "moved":
             # Permanent HTTPS move to the same broadcaster path on its CDN's standard port.
             former = row.get("origin", "")
@@ -81,6 +126,10 @@ STATION_PAGES = {
     "Digital15.do": "https://telemicro.com.do/digital-15-en-vivo/",
     "ColorVision.do": "https://colorvision.com.do/en-vivo/",
     "CDN.do": "https://cdn.com.do/",
+    "LiveNOWfromFOX.us": "https://www.livenowfox.com/live",
+    "CBSNewsBaltimore.us": "https://www.cbsnews.com/baltimore/live/",
+    "CBSNewsMiami.us": "https://www.cbsnews.com/miami/live/",
+    "CBSNewsSacramento.us": "https://www.cbsnews.com/sacramento/live/",
 }
 
 # These are optional links, not playable entries. No auto-requests to the broadcasters.
@@ -161,12 +210,35 @@ SITE = re.compile(
 )
 
 
+# These stations publish public local viewing pages but not playlist-ready sources here.
+# Different network affiliates can be streamed and web-only in different cities.
+AFFILIATE_SITES = {
+    "Fox.us@WTTG": ("FOX 5 News – Washington, DC", "https://www.fox5dc.com/live"),
+    "NBC.us@WRCTV": ("NBC4 News – Washington, DC", "https://www.nbcwashington.com/watch/"),
+    "Telemundo.us@WZDCCD": ("Telemundo 44 – Washington, DC", "https://www.telemundowashingtondc.com/ver/"),
+}
+
+
 def websites(stations, countries, blocked, live_ids):
     """Return plain broadcaster pages by origin, never M3U entries or redirects."""
     skip = {s.partition("@")[0] for s in (set(blocked) | set(live_ids))}
     sites = {}
     used = set()
-    for key, row in sorted(stations.items(), key=lambda x: (x[0] not in STATION_PAGES, x[0])):
+    extra = {}
+    for identity, (label, page) in AFFILIATE_SITES.items():
+        base = identity.partition("@")[0]
+        parent = stations.get(base)
+        if (
+            parent
+            and parent.get("country") == "US"
+            and base not in blocked
+            and identity not in blocked
+            and identity not in live_ids
+        ):
+            extra[identity] = dict(parent, name=label, website=page)
+    for key, row in sorted(
+        (stations | extra).items(), key=lambda x: (x[0] not in STATION_PAGES and x[0] not in extra, x[0])
+    ):
         cc = row["country"]
         name = row.get("name", "").strip()
         url = STATION_PAGES.get(key, row.get("website", ""))

@@ -167,6 +167,8 @@ class RecentTests(unittest.TestCase):
                 set(fields),
                 {
                     "tv.m3u",
+                    "phone.m3u",
+                    "releases.json",
                     "GUIDE.md",
                     "GAMES.md",
                     "fixtures.json",

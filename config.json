@@ -6,13 +6,17 @@
     "on_demand": 367,
     "Dominican Republic": 101,
     "Colombia": 32,
-    "United States": 185,
+    "United States": 330,
     "05.01 Live movie channels": 10,
     "05.02 Live series channels": 12,
     "features": 222,
-    "06.07 Short films on Demand": 72,
-    "06.08 Silent films on Demand": 48,
-    "classic_shows": 24
+    "classic_shows": 24,
+    "us_local_news": 90,
+    "us_news_areas": 29,
+    "Ecuador": 12,
+    "Chile": 50,
+    "short_films": 72,
+    "silent_films": 48
   },
   "input_minimum": {
     "countries": 220,
@@ -99,5 +103,6 @@
     "ZBCinema.in"
   ],
   "world": true,
-  "web_minimum": 175
+  "web_minimum": 175,
+  "organized": true
 }

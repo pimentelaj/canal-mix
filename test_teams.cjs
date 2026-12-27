@@ -132,7 +132,7 @@ test('Live TV lists home countries, all of their stations, and no movies on dema
   assert.equal(typeof model.countries,'function','No country browser');
   const entries=model.list().items,live=entries.filter(x=>x.live);
   const regions=Array.from(model.countries(entries));
-  assert.deepEqual(regions.slice(0,3).map(c=>c.code),['DO','CO','US']);
+  assert.deepEqual(regions.slice(0,5).map(c=>c.code),['DO','CO','US','CL','EC']);
   assert.equal(regions.length,new Set(live.map(r=>r.country)).size);
   assert.equal(regions.reduce((n,c)=>n+c.items.length,0),live.length);
   const hand=regions.flatMap(c=>Array.from(c.items,v=>v.id));

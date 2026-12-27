@@ -111,6 +111,10 @@ def normalize(event, asof):
         "show": show["id"],
         "name": name,
         "type": show["type"],
+        "genres": [safe_label(x) for x in (show.get("genres") or []) if isinstance(x, str) and x.strip()][
+            :5
+        ]
+        or [show["type"]],
         "network": safe_label(net["name"]),
         "official": official(SHOW_PAGES.get(show["id"], show.get("officialSite"))),
         "season": event["season"],
@@ -122,7 +126,7 @@ def normalize(event, asof):
     }
 
 
-def listing(events, asof):
+def show_rows(events, asof):
     """Keep the latest aired episode; label season drops even when several air at once."""
     latest = {}
     debuts = set()
@@ -142,12 +146,24 @@ def listing(events, asof):
             latest[series] = row
     if not latest:
         raise ValueError("No qualifying episodes")
-    sections = {"Series premieres": [], "Season premieres": [], "New episodes": []}
+    rows = []
     for item in sorted(latest.values(), key=lambda x: (-x["stamp"], x["name"].casefold())):
         season = item["season"]
         section = "New episodes"
         if (item["show"], season) in debuts:
             section = "Series premieres" if season == 1 else "Season premieres"
+        rows.append(dict(item, section=section))
+    return rows
+
+
+def listing(events, asof):
+    return format_shows(show_rows(events, asof), asof)
+
+
+def format_shows(latest, asof):
+    sections = {"Series premieres": [], "Season premieres": [], "New episodes": []}
+    for item in latest:
+        section, season = item["section"], item["season"]
         network = item["network"]
         if item["official"]:
             network = f"[{network}]({item['official']})"
@@ -198,7 +214,7 @@ MOVIE_WINDOW = 180
 CHART = "https://itunes.apple.com/us/rss/topmovies/limit=200/json"
 
 
-def cinema(entries, asof):
+def film_rows(entries, asof):
     """Use the film date in the store listing, never the date the chart was updated."""
     end = asof.astimezone(EASTERN).date()
     by_id = {}
@@ -218,6 +234,15 @@ def cinema(entries, asof):
         by_id[key] = (day, name, category, address)
     if not by_id:
         raise ValueError("No recent movies")
+    return sorted(by_id.values(), key=lambda row: (-row[0].toordinal(), row[1].casefold()))
+
+
+def cinema(entries, asof):
+    return format_films(film_rows(entries, asof), asof)
+
+
+def format_films(by_id, asof):
+    end = asof.astimezone(EASTERN).date()
     lines = [
         "# WEPA · Recent movies",
         "",
@@ -232,12 +257,7 @@ def cinema(entries, asof):
         "| Release date | Movie | Category |",
         "|---|---|---|",
     ]
-    lines.extend(
-        f"| {day} | [{title}]({url}) | {genre} |"
-        for day, title, genre, url in sorted(
-            by_id.values(), key=lambda row: (-row[0].toordinal(), row[1].casefold())
-        )
-    )
+    lines.extend(f"| {day} | [{title}]({url}) | {genre} |" for day, title, genre, url in by_id)
     lines.extend(["", "---", "", f"Source: [Apple US movie charts]({CHART}) and selected genre charts."])
     return "\n".join(lines) + "\n"
 
@@ -279,14 +299,38 @@ def update(root, asof, read=fetch):
             if not isinstance(data, list):
                 raise TypeError("Invalid TV data")
             events.extend(data)
-    shows = listing(events, asof)
+    latest = show_rows(events, asof)
+    shows = format_shows(latest, asof)
     movies = []
     for url in CHARTS:
         batch = read(url)["feed"]["entry"]
         if not isinstance(batch, list) or not batch:
             raise ValueError("Empty chart")
         movies.extend(batch)
-    films = cinema(movies, asof)
+    titles = film_rows(movies, asof)
+    films = format_films(titles, asof)
+    # These links are a discovery guide, never EXTINF rows or media URLs.
+    releases = {
+        "asof": asof.astimezone(EASTERN).date().isoformat(),
+        "movies": [
+            {
+                "name": html.unescape(name),
+                "day": d.isoformat(),
+                "genres": [html.unescape(genre)],
+                "page": url,
+            }
+            for d, name, genre, url in titles
+        ],
+        "shows": [
+            dict(
+                r,
+                name=html.unescape(r["name"]),
+                network=html.unescape(r["network"]),
+                genres=[html.unescape(g) for g in r["genres"]],
+            )
+            for r in latest
+        ],
+    }
     with TemporaryDirectory(dir=root) as folder:
         for name, contents in [("CINEMA.md", films), ("WATCH.md", shows)]:
             count = count_dated_rows(contents)
@@ -295,7 +339,10 @@ def update(root, asof, read=fetch):
             if count < 10 or count * 2 < prior:
                 raise ValueError("Incomplete release guide")
             (Path(folder) / name).write_bytes(contents.encode("utf-8"))
-        for filename in ("CINEMA.md", "WATCH.md"):
+        (Path(folder) / "releases.json").write_bytes(
+            (json.dumps(releases, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+        )
+        for filename in ("CINEMA.md", "WATCH.md", "releases.json"):
             (Path(folder) / filename).replace(root / filename)
 
 

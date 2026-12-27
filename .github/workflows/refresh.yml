@@ -11,6 +11,10 @@ on:
       - test_mix.py
       - wepa.py
       - test_wepa.py
+      - catalog.py
+      - catalog.json
+      - test_catalog.py
+      - test_library.cjs
       - world.py
       - stations.json
       - test_countries.py
@@ -55,6 +59,7 @@ jobs:
         run: |
           python3 -B -m unittest -v
           node --test test_teams.cjs
+          node --test test_library.cjs
       - name: Refresh official public episode feeds
         shell: bash
         run: |
@@ -82,7 +87,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git add -- tv.m3u GUIDE.md GAMES.md fixtures.json websites.json recent.json WATCH.md CINEMA.md
+          git add -- tv.m3u phone.m3u GUIDE.md GAMES.md fixtures.json websites.json recent.json WATCH.md CINEMA.md releases.json
           git diff --cached --check
           if git diff --cached --quiet; then
             echo 'No listing changes.' >> "$GITHUB_STEP_SUMMARY"
@@ -90,6 +95,6 @@ jobs:
           fi
           git -c user.name='github-actions[bot]' \
               -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-              commit -m 'Refresh WEPA listings' -- tv.m3u GUIDE.md GAMES.md fixtures.json websites.json recent.json WATCH.md CINEMA.md
+              commit -m 'Refresh WEPA listings' -- tv.m3u phone.m3u GUIDE.md GAMES.md fixtures.json websites.json recent.json WATCH.md CINEMA.md releases.json
           git push origin HEAD:refs/heads/main
           echo 'Published validated changes.' >> "$GITHUB_STEP_SUMMARY"

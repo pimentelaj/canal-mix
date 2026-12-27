@@ -2171,7 +2171,7 @@
     },
     {
       "id": "ScarletStreet_546",
-      "name": "Scarlet Street (1945)",
+      "name": "Scarlet Days (1919)",
       "type": "movie",
       "url": "https://archive.org/download/ScarletStreet_546/ScarletDays.mp4",
       "shelf": "film",
@@ -2396,7 +2396,7 @@
     },
     {
       "id": "TheBat1960",
-      "name": "The Bat (1959)",
+      "name": "The Bat — The Dow Hour of Great Mysteries (1960)",
       "type": "movie",
       "url": "https://archive.org/download/TheBat1960/TheBat1960.mp4",
       "shelf": "film",
@@ -3986,6 +3986,15 @@
       "seconds": 888,
       "url": "https://video.blender.org/object-storage/web_videos/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40-720.mp4",
       "evidence": "https://video.blender.org/videos/watch/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40",
+      "license": "Attribution",
+      "shelf": "short"
+    },
+    {
+      "id": "7b2eff2a-35f2-4403-9d88-d0dd6e4b5ba1",
+      "name": "The Daily Dweebs",
+      "seconds": 60,
+      "url": "https://video.blender.org/object-storage/web_videos/7b2eff2a-35f2-4403-9d88-d0dd6e4b5ba1-720.mp4",
+      "evidence": "https://video.blender.org/videos/watch/7b2eff2a-35f2-4403-9d88-d0dd6e4b5ba1",
       "license": "Attribution",
       "shelf": "short"
     }

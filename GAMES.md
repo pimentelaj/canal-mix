@@ -14,7 +14,7 @@ Select a matchup for game details or a league for team schedules. These are U.S.
 
 | ET | Game details | Listed networks |
 |---|---|---|
-| 4:30 PM | [Cincinnati Bengals at Indianapolis Colts](https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts) | NFL Network |
+| 4:30 PM | Cincinnati Bengals at Indianapolis Colts | NFL Network |
 | 8:00 PM | [Washington Commanders at Minnesota Vikings](https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings) | NFL Network |
 
 ### [NBA](TEAMS.md#nba)
@@ -23,8 +23,8 @@ Select a matchup for game details or a league for team schedules. These are U.S.
 |---|---|---|
 | 1:00 PM | [Portland Trail Blazers at Washington Wizards](https://www.espn.com/nba/game/_/gameId/401910187/trail-blazers-wizards) | KUNP 16, BlazerVision, MNMT |
 | 3:30 PM | [Charlotte Hornets at Atlanta Hawks](https://www.espn.com/nba/game/_/gameId/401910188/hornets-hawks) | Check listings |
-| 5:00 PM | [Indiana Pacers at Utah Jazz](https://www.espn.com/nba/game/_/gameId/401910189/pacers-jazz) | KJZZ-TV, Jazz+, DAZN IND |
-| 6:00 PM | [New Orleans Pelicans at Brooklyn Nets](https://www.espn.com/nba/game/_/gameId/401910190/pelicans-nets) | DAZN (YES), GCSEN, Pelicans.com |
+| 5:00 PM | Indiana Pacers at Utah Jazz | KJZZ-TV, Jazz+, DAZN IND |
+| 6:00 PM | New Orleans Pelicans at Brooklyn Nets | DAZN (YES), GCSEN, Pelicans.com |
 | 7:00 PM | [Toronto Raptors at Orlando Magic](https://www.espn.com/nba/game/_/gameId/401910191/raptors-magic) | Check listings |
 | 8:00 PM | [Detroit Pistons at Chicago Bulls](https://www.espn.com/nba/game/_/gameId/401910192/pistons-bulls) | Check listings |
 | 8:00 PM | [Phoenix Suns at Dallas Mavericks](https://www.espn.com/nba/game/_/gameId/401910193/suns-mavericks) | NBA TV, KFAA-TV, MavsTV, Suns Live, Arizona's Family CBS5 |
@@ -34,12 +34,12 @@ Select a matchup for game details or a league for team schedules. These are U.S.
 
 | ET | Game details | Listed networks |
 |---|---|---|
-| 6:00 PM | [Tampa Bay Lightning at Florida Panthers](https://www.espn.com/nhl/game/_/gameId/401892994/lightning-panthers) | ESPN+, Scripps Sports, The Spot - MTN |
-| 7:00 PM | [New York Islanders at Boston Bruins](https://www.espn.com/nhl/game/_/gameId/401892995/islanders-bruins) | ESPN+, MSGSN, NESN |
-| 7:00 PM | [New Jersey Devils at Buffalo Sabres](https://www.espn.com/nhl/game/_/gameId/401892996/devils-sabres) | ESPN+, MSG, MSGB |
+| 6:00 PM | Tampa Bay Lightning at Florida Panthers | ESPN+, Scripps Sports, The Spot - MTN |
+| 7:00 PM | New York Islanders at Boston Bruins | ESPN+, MSGSN, NESN |
+| 7:00 PM | New Jersey Devils at Buffalo Sabres | ESPN+, MSG, MSGB |
 | 7:00 PM | [Toronto Maple Leafs at Montreal Canadiens](https://www.espn.com/nhl/game/_/gameId/401892997/maple-leafs-canadiens) | ESPN+ |
-| 7:00 PM | [Pittsburgh Penguins at Carolina Hurricanes](https://www.espn.com/nhl/game/_/gameId/401892999/penguins-hurricanes) | ESPN+, CARNHL, WRAL-TV |
-| 7:00 PM | [Detroit Red Wings at Nashville Predators](https://www.espn.com/nhl/game/_/gameId/401893000/red-wings-predators) | ESPN+, Scripps Sports, DSN |
+| 7:00 PM | Pittsburgh Penguins at Carolina Hurricanes | ESPN+, CARNHL, WRAL-TV |
+| 7:00 PM | Detroit Red Wings at Nashville Predators | ESPN+, Scripps Sports, DSN |
 | 7:00 PM | [Winnipeg Jets at Minnesota Wild](https://www.espn.com/nhl/game/_/gameId/401893001/jets-wild) | ESPN+, MINNHL |
 | 8:00 PM | [Columbus Blue Jackets at Washington Capitals](https://www.espn.com/nhl/game/_/gameId/401892998/blue-jackets-capitals) | ESPN+, CBJNHL, MNMT |
 | 10:00 PM | [Vancouver Canucks at Calgary Flames](https://www.espn.com/nhl/game/_/gameId/401893002/canucks-flames) | ESPN+ |
@@ -55,7 +55,7 @@ Select a matchup for game details or a league for team schedules. These are U.S.
 | 10:00 AM | [Brighton &amp; Hove Albion at Fulham](https://www.espn.com/soccer/match/_/gameId/401878734/brighton-hove-albion-fulham) | Peacock |
 | 10:00 AM | [Brentford at Ipswich Town](https://www.espn.com/soccer/match/_/gameId/401879196/brentford-ipswich-town) | Peacock |
 | 10:00 AM | [AFC Bournemouth at Tottenham Hotspur](https://www.espn.com/soccer/match/_/gameId/401878731/afc-bournemouth-tottenham-hotspur) | Peacock |
-| 12:30 PM | Liverpool at Hull City | NBC, Universo, Tele |
+| 12:30 PM | [Liverpool at Hull City](https://www.espn.com/soccer/match/_/gameId/401878733/liverpool-hull-city) | NBC, Universo, Tele |
 | 3:00 PM | [Manchester City at Newcastle United](https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united) | NBC, Tele, Universo |
 
 ### [Championship](TEAMS.md#championship)

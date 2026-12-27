@@ -3,6 +3,7 @@
 import re
 import unicodedata
 
+import catalog
 import sports
 
 FIXED = {
@@ -29,7 +30,7 @@ SHOWS = (
     "The Adventures of Ellery Queen",
     "The Beverly Hillbillies",
 )
-FIRST = (FIXED["DO"], FIXED["CO"], FIXED["US"])
+FIRST = (FIXED["DO"], FIXED["CO"], FIXED["US"], "Chile", "Ecuador")
 
 
 def group_order(name):
@@ -37,6 +38,10 @@ def group_order(name):
         return 0, FIRST.index(name)
     if name in sports.ORDER:
         return 2, sports.ORDER.index(name)
+    if name.startswith("Movies · "):
+        return 4, name.casefold()
+    if name.startswith("TV Shows · "):
+        return (6 if name.split(" · ")[1] in catalog.PROGRAMS else 5), name.casefold()
     if re.match(r"^0[5-8]\.", name):
         return 3, name
     return 1, unicodedata.normalize("NFKD", name).casefold()
@@ -50,6 +55,10 @@ def group_for(row, countries):
         return countries.get(row["country"])
     if kind in ("movies", "series"):
         return FIXED[kind]
+    if row.get("genre") and kind == "film":
+        return "Movies · " + row["genre"]
+    if row.get("genre") and kind == "episode":
+        return "TV Shows · " + row["genre"] + " · " + row["show"]
     if kind == "film":
         shelf = row.get("shelf", "film")
         if shelf in ("short", "silent"):
@@ -71,6 +80,12 @@ def group_for(row, countries):
 def ordered(group, rows, countries):
     """Sort each country by station name and keep new episodes first."""
     items = sorted(rows, key=lambda row: (row["name"].casefold(), row["id"]))
-    if group.startswith("08."):
+    if group.startswith("Movies · "):
+        items.sort(key=lambda row: row.get("year", ""), reverse=True)
+    elif group.startswith("TV Shows · ") and items[0].get("format") == "episode":
+        items.sort(key=lambda row: (int(row["season"]), int(row["number"])))
+    elif group.startswith(("08.", "TV Shows · ")):
         items.sort(key=lambda row: row["date"], reverse=True)
+    elif items and items[0]["group"] == "country" and items[0].get("genre"):
+        items.sort(key=lambda row: catalog.TOPICS.index(row["genre"]))
     return items

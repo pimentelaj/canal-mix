@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>WEPA · Live TV by country, teams &amp; movies</title>
+<title>WEPA · Live TV, movies, shows &amp; teams</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='10' fill='%230B2321'/%3E%3Ccircle cx='22' cy='22' r='17' fill='none' stroke='%23ffce78' stroke-width='2.4'/%3E%3Cpath d='M18 12 33 22 18 32Z M12 17h2v10h-2Z' fill='%23ffce78'/%3E%3C/svg%3E"><meta name="color-scheme" content="dark"><meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src https: blob:; connect-src 'self' https:; base-uri 'none'; object-src 'none'; form-action 'none'; frame-src 'none'">
 <style>
@@ -137,6 +137,102 @@ dialog{background:#132b28;color:var(--ink);width:min(545px,calc(100% - 28px));ma
 @media(max-width:815px){#folderBar{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;padding:10px 0}#folderBar .folder:first-child{grid-column:span 2}#folderBar .folder svg{display:block}#body.byCountry #placeList{max-height:clamp(320px,calc(100dvh - 388px),596px)}#body.byCountry #channelList{max-height:clamp(230px,calc(100dvh - 478px),506px)}}
 @media(max-width:640px){#folderBar{grid-template-columns:repeat(3,minmax(0,1fr));padding:10px 0}#folderBar .folder:first-child{grid-column:auto}#folderBar .folder{gap:7px}#body.byCountry{display:flex;flex-direction:column;gap:0;align-items:stretch;padding-top:11px}#body.byCountry[data-pane=places] #stationPane,#body.byCountry[data-pane=stations] #countryPane,#body.byCountry[data-pane=places] .viewer{display:none}#body.byCountry.tuning .viewer{order:-1;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--line)}#body.byCountry #placeList{max-height:clamp(250px,calc(100dvh - 381px),680px)}#body.byCountry #channelList{max-height:clamp(200px,calc(100dvh - 494px),610px)}#allPlaces{display:flex;align-items:center;min-height:44px;margin:-6px 0 0;font-size:15px}.listTitle{min-height:34px;margin-bottom:8px}.listTitle h1,.listTitle h2{font-size:21px}.listTitle>span{font-size:15px}.placeRow{gap:13px;font-size:16px;padding:10px 12px}.placeRow img{width:28px;height:21px}.placeRow small{font-size:14px}.viewChoices button{font-size:14px}.stationRow{padding:9px 13px}.stationRow .rowTitle{font-size:16px}.filterField{margin-bottom:10px}.stationRow svg{width:14px;height:14px}#tvSummary{font-size:13px}.saveTools .tool{width:100%;justify-content:center}}
 @media(max-width:360px){#folderBar .folder{gap:4px;font-size:13px}#folderBar .folder svg{width:15px;height:15px}.viewChoices{gap:14px}.viewChoices button{font-size:13px}.stationRow{padding:9px}#tvSummary{font-size:12px}}
+/* One active surface: live channels, movies, shows, all titles or one league. */
+#folderBar{grid-template-columns:1.24fr 1.15fr 1.32fr 1.16fr repeat(7,minmax(0,1fr));gap:7px}
+#folderBar .folder{font-size:clamp(14px,1.08vw,17px);line-height:1.12;white-space:nowrap;gap:6px}
+#folderBar .folder:nth-child(n+5) svg{display:none}
+#folderBar .folder:nth-child(n+5):not([aria-current=true]){background:transparent;border-color:#304b46;color:#c7dbd2}
+#folderBar .folder:nth-child(n+5):hover{background:#23473f;color:white}
+#body:not(.catalogOpen) .mediaPane,#body.catalogOpen .panel,#body.catalogOpen #start,#body.catalogOpen.noCatalogVideo .viewer{display:none}
+#body.catalogOpen{grid-template-columns:minmax(198px,.73fr) minmax(312px,1.3fr) minmax(360px,1.69fr);gap:clamp(17px,1.95vw,31px);padding-top:20px}
+#body.catalogOpen.noCatalogVideo .catalogPane{grid-column:2/-1}
+.mediaPane{min-width:0}.mediaPane .listTitle{align-items:baseline;min-height:35px;gap:10px}.mediaPane .listTitle h1,.mediaPane .listTitle h2{margin:0;letter-spacing:-.025em}
+.mediaPane #mediaCount{font-size:13px;line-height:1.45}
+#topicBar,.mediaPane select{font-size:14px;color:#e5f0ea;font-weight:540}
+#topicBar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:1px 1px 10px}
+#topicBar>span{color:#b6cec4;font-size:13px;flex:0 0 auto}
+.topicFilter select,.mediaPane select{outline-offset:-2px;min-height:44px;min-width:0;background:#15332e;border:1px solid #3a594f;border-radius:7px;padding:0 9px;max-width:100%;text-overflow:ellipsis;line-height:1.3}
+.topicFilter select{flex:1 1 auto;width:100%}
+.topicFilter option,.mediaPane option{background:#122d28;color:#edf6ed}
+#body.byCountry #channelList{max-height:clamp(225px,calc(100dvh - 508px),730px)}
+#body.byCountry.stationSites #channelList{max-height:clamp(230px,calc(100dvh - 435px),735px)}
+#body.byCountry #channelList .stationLabel>small{font-size:12px}
+#genreList,#mediaRows{display:grid;gap:4px;align-content:start;scrollbar-gutter:stable;min-height:0;min-width:0;padding:2px 6px 2px 1px;position:relative}
+#genreList{max-height:clamp(285px,calc(100dvh - 258px),850px)}
+.genreButton{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;padding:10px 12px;gap:8px;min-height:47px;line-height:1.25;color:#deeee7;font-size:16px;border-radius:7px;min-width:0}
+.genreButton span{overflow-wrap:anywhere}.genreButton small{font:13px var(--mono);color:var(--dim)}
+.genreButton:hover,.mediaRow:hover,.guideItem:hover{background:#1b3e36;color:#fff}
+.genreButton[aria-pressed=true]{background:#21493e;color:#fff;font-weight:650}.genreButton[aria-pressed=true] small{color:#a9ecd4}
+#mediaModes{display:flex;align-items:center;border-bottom:1px solid var(--line);margin:-7px 0 12px;gap:22px}
+#mediaModes button{color:#bfd2cc;border-bottom:2px solid transparent;min-height:45px;font-weight:570;font-size:15px;line-height:1.23}
+#mediaModes button[aria-pressed=true]{color:var(--gold);border-color:currentColor;font-weight:680}
+#mediaModes button:hover{color:white}
+#externalNote,#guideError{color:#c3d6cf;font-size:14px;line-height:1.43;margin:0 0 12px;max-width:74ch}
+#guideError{color:#ffd99e}#guideError button,#showsBack{color:var(--sea);font-size:15px;font-weight:560}
+#showsBack{margin-top:-10px;margin-bottom:3px}#showsBack:hover{text-decoration:underline;text-underline-offset:4px}
+.catalogPane .filterField{margin-bottom:8px}.catalogPane .filterField input{background:none;min-width:0}
+#mediaFilters{display:flex;flex-wrap:wrap;gap:6px;max-width:100%}
+#mediaFilters select{flex:1 1 117px;font-size:14px}
+#mediaFilters #genreSelect{display:none}
+#mediaFilters #mediaSort{flex-basis:119px}
+#mediaFilters #decadeSelect{flex-basis:110px}
+#mediaInfo{font-size:13px;line-height:1.35;color:#b7ccc4;margin:9px 0}
+#mediaInfo:empty{margin:9px 0 0}#providerCredit{font-size:13px;color:#aac4b8;line-height:1.42;margin:12px 0 0}
+#mediaRows{max-height:clamp(245px,calc(100dvh - 480px),760px)}
+#body.noCatalogVideo #mediaRows{grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:7px}
+#body.browsingGuide #mediaRows{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));max-height:clamp(275px,calc(100dvh - 535px),740px)}
+.mediaRow,.guideItem{display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;border-radius:8px;min-height:60px;padding:11px 14px;min-width:0;color:#e7efe9;background:#122e29;scroll-margin-block:6px}
+.mediaRow .mediaLabel,.guideTitle{display:block;flex:1;min-width:0;line-height:1.25}
+.mediaName,.mediaSub{display:block;white-space:normal;overflow-wrap:anywhere}
+.mediaName{font-size:16px;font-weight:630;color:inherit;line-height:1.26}
+.mediaSub{color:#b6cac3;font-size:13px;line-height:1.35;margin-top:5px}
+.mediaRow svg{color:#a2c2b5;flex-shrink:0;width:16px;height:16px;fill:currentColor;stroke:none}.mediaRow[data-series] svg{fill:none;stroke:currentColor;stroke-width:2}
+.mediaRow[aria-current=true]{background:#254b40;color:#ffdc9a}.mediaRow[aria-current=true] .mediaSub{color:#d0e4da}.mediaRow[aria-current=true] svg{color:var(--gold)}
+.mediaRow.onAir{background:var(--gold);color:#152921}.mediaRow.onAir .mediaSub,.mediaRow.onAir svg{color:#244239}.mediaRow.onAir:focus-visible{outline-color:white}
+.guideItem{gap:15px;align-items:center;padding:7px 14px}.guideTitle{padding:8px 2px;text-decoration:none;color:#f0f6ee;min-height:46px}
+.guideTitle:hover .mediaName,.where a:hover{text-decoration:underline;text-underline-offset:3px}
+.guideItem .where{max-width:35%;min-width:0;text-align:right;font-size:14px;overflow-wrap:anywhere;line-height:1.32;color:var(--sea)}
+.where small{display:block;font-size:12px;line-height:1.36;color:var(--gold)}.where a{display:inline-flex;min-height:44px;align-items:center;padding:4px 0;text-decoration:none;color:var(--sea)}.where span{display:block;padding:5px 0}
+#body.catalogOpen:not(.noCatalogVideo) .viewer{min-width:0}
+@media(min-width:1530px){.mediaName,.genreButton{font-size:18px}.mediaSub,#body.byCountry #channelList .stationLabel>small{font-size:14px}.mediaRow{min-height:65px}}
+@media(max-width:1200px){#body.catalogOpen{grid-template-columns:minmax(173px,.67fr) minmax(275px,1.17fr) minmax(330px,1.47fr);gap:15px}.genreButton{font-size:15px;padding:9px}.mediaRow{padding:10px}.mediaName{font-size:15px}#topicBar>span{display:none}#folderBar .folder{font-size:14px;gap:5px}}
+@media(max-width:1020px){#folderBar .folder svg{display:none}#mediaModes{gap:14px}#mediaModes button{font-size:14px}}
+@media(max-width:925px){
+ #folderBar{grid-template-columns:repeat(7,minmax(0,1fr));grid-template-rows:auto auto;gap:5px;padding:10px 0}
+ #folderBar .folder{min-height:42px;font-size:14px}
+ #folderBar .folder:nth-child(-n+4){grid-column:span 2}#folderBar .folder:nth-child(4){grid-column:span 1}
+ #folderBar .folder:nth-child(-n+3) svg{display:block}
+ #body.catalogOpen{display:grid;grid-template-columns:minmax(170px,1fr) minmax(240px,1.9fr);padding-top:17px;gap:14px}
+ #body.catalogOpen:not(.catalogPlaying) .viewer{display:none}#body.catalogPlaying .viewer{grid-column:1/-1;grid-row:1}
+ #body.byCountry #channelList{max-height:clamp(215px,calc(100dvh - 505px),545px)}
+ #body.catalogOpen #mediaRows{max-height:clamp(270px,calc(100dvh - 515px),600px)}#body.catalogOpen #genreList{max-height:clamp(390px,calc(100dvh - 292px),710px)}
+ #body.catalogOpen.browsingGuide #mediaRows{max-height:clamp(252px,calc(100dvh - 590px),565px)}
+ .genreButton{min-height:44px}.where a{min-height:44px}.where .service{font-size:13px}
+}
+@media(max-width:640px){
+ #folderBar{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+ #folderBar .folder:nth-child(-n+4){grid-column:auto}#folderBar .folder:nth-child(-n+3) svg{display:none}#folderBar .folder{min-height:44px;font-size:14px}
+ #folderBar .folder:last-child{grid-column:span 2}
+ #body.catalogOpen{display:flex;flex-direction:column;gap:0;align-items:stretch;padding-top:12px}#body.catalogOpen .genrePane{display:none}
+ #body.catalogPlaying .viewer{order:-1;margin-bottom:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+ #mediaFilters{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px}
+ #mediaFilters #genreSelect{display:block}#mediaFilters select{width:100%;font-size:14px;min-height:44px;padding-left:7px}
+ .mediaPane .listTitle{align-items:center;min-height:32px;gap:8px}#body.catalogOpen .mediaPane .listTitle h1{font-size:20px}
+ .mediaPane #mediaCount{font-size:13px}.mediaRow{min-height:58px;padding:10px 12px}.mediaName{font-size:16px}.mediaSub{font-size:13px}
+ #mediaModes{margin-top:-5px;gap:20px;margin-bottom:10px}#mediaModes button{font-size:15px}
+ #body.catalogOpen #mediaRows,#body.catalogOpen.browsingGuide #mediaRows{grid-template-columns:minmax(0,1fr);max-height:clamp(267px,calc(100dvh - 495px),670px)}
+ .guideItem{padding:6px 10px;gap:10px}.guideItem .where{max-width:31%}.guideItem .mediaName{font-size:15px}#externalNote{font-size:13px}
+ #body.byCountry #channelList{max-height:clamp(230px,calc(100dvh - 536px),570px)}#topicBar>span{display:inline}#topicBar select{font-size:15px}
+}
+@media(max-width:405px){#folderBar .folder{font-size:13px;letter-spacing:-.01em}#mediaFilters select{font-size:13px}.mediaPane #mediaCount{font-size:12px}.topicFilter select{padding:0 6px}}
+@media(max-width:345px){#folderBar .folder{font-size:12px;padding:0 1px}#mediaModes button{font-size:14px}#topicBar>span{display:none}}
+#topicBar,#regionBar{display:grid;grid-template-columns:70px minmax(0,1fr);align-items:center;column-gap:8px;color:#d6e8df;margin:0 1px 8px}
+#regionBar span{color:#b6cec4;font-size:13px}
+#body.byCountry.hasRegions #channelList{max-height:clamp(208px,calc(100dvh - 549px),720px)}
+.countryActions{display:flex;align-items:center;gap:5px 16px;flex-wrap:wrap}
+.countryActions button{min-height:44px}#saveTopics{font-size:14px;color:var(--sea);font-weight:570;text-align:left}#saveTopics:hover{text-decoration:underline;text-underline-offset:3px}
+@media(min-width:641px) and (max-width:1200px),(max-width:345px){#regionBar span,#topicBar span{display:none}#topicBar,#regionBar{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.countryActions{gap:0 12px}#topicBar select,#regionBar select{font-size:14px}#body.byCountry.hasRegions #channelList{max-height:clamp(225px,calc(100dvh - 581px),575px)}}
 </style></head>
 <body><div class="page">
 <header><div class="brand"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19.5" stroke-width="2.8"/><path d="M17 12 33 22 17 32Z" fill="currentColor" stroke="none"/><path d="M10 17v10" stroke-width="3"/></svg><b>WEPA</b><span class="tag">Web player</span></div>
@@ -192,10 +288,39 @@ dialog{background:#132b28;color:var(--ink);width:min(545px,calc(100% - 28px));ma
   <div class="viewChoices" id="viewChoices" role="group" aria-label="Station list">
     <button type="button" id="channelsMode">Channels</button><button type="button" id="sitesMode">Station sites</button>
   </div>
+  <label class="topicFilter" id="topicBar"><span>Category</span><select id="topic" aria-label="Category in this country"></select></label>
+  <label class="topicFilter" id="regionBar" hidden><span>State</span><select id="newsRegion" aria-label="Local news by state or District of Columbia"></select></label>
   <p id="siteNote" hidden>These are station websites, not streams. Links open in a new tab. Some sites may not offer live TV.</p>
   <div class="scroller" id="channelList"></div>
   <p class="tvEmpty" hidden id="stationEmpty">No matches. <button id="resetStations">Clear search</button></p>
-  <div class="countryActions"><button id="saveCountry"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Save country M3U</span></button></div>
+  <div class="countryActions"><button id="saveCountry"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Save country M3U</span></button><button type="button" id="saveTopics" hidden>By category ↓</button></div>
+</section>
+<nav class="genrePane mediaPane" aria-labelledby="genreTitle">
+  <div class="listTitle"><h2 id="genreTitle">Genres</h2><span id="numGenres"></span></div>
+  <div id="genreList" class="scroller"></div>
+</nav>
+<section class="catalogPane mediaPane" aria-labelledby="mediaHeading">
+  <div class="listTitle"><h1 id="mediaHeading">Movies</h1><span id="mediaCount" aria-live="polite"></span></div>
+  <div id="mediaModes" role="group" aria-label="Choose catalog">
+    <button type="button" id="available" aria-pressed="true">Play in WEPA</button>
+    <button type="button" id="discover" aria-pressed="false">New releases ↗</button>
+  </div>
+  <p id="externalNote" hidden></p>
+  <div hidden id="guideError" role="status">The release guide couldn't load. The on-demand library is still available. <button id="retryGuide">Retry</button></div>
+  <button type="button" id="showsBack" hidden>← All shows</button>
+  <label class="filterField"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5"/></svg><input id="mediaQuery" type="search" placeholder="Find a movie" aria-label="Search on demand" autocomplete="off" spellcheck="false"></label>
+  <div id="mediaFilters">
+    <select id="genreSelect" aria-label="Genre"></select>
+    <select id="mediaKind" aria-label="Format or release type"></select>
+    <select id="seasonSelect" hidden aria-label="Season"></select>
+    <select id="mediaSort" aria-label="Sort order"></select>
+    <select id="mediaLang" hidden aria-label="Show language"></select>
+    <select id="decadeSelect" hidden aria-label="Decade"></select>
+  </div>
+  <p id="mediaInfo"></p>
+  <div id="mediaRows" class="scroller"></div>
+  <div id="mediaEmpty" class="tvEmpty" hidden>No matches. <button id="mediaReset" type="button">Clear filters</button></div>
+  <p id="providerCredit" hidden></p>
 </section>
 <nav class="panel" aria-label="Playlist sections"><div class="label">Library <span id="sectionTotal"></span></div><div id="sections" class="scroller"></div></nav>
 <section class="panel" aria-labelledby="heading"><div class="heroTitle"><h1 id="heading"></h1><span id="count"></span></div><button id="back" hidden>← All groups</button><div id="listing" class="scroller"></div><div id="nothing" hidden>No matching titles.<button id="clear">Clear search</button></div><p id="groupHelp"></p></section>
@@ -227,6 +352,16 @@ dialog{background:#132b28;color:var(--ink);width:min(545px,calc(100% - 28px));ma
 <dialog id="help" aria-labelledby="helpTitle">
 <div class="dialog-top"><h2 id="helpTitle">Playlist &amp; guides</h2><button class="tool" id="close">Close</button></div>
 <p id="totals"></p>
+<h3>Find local channels</h3>
+<p>Choose a country, then a category. Under <b>United States → Local news</b>, choose a state or DC, or search for a city or call sign. News streams may repeat earlier newscasts. They don't carry the network’s full schedule.</p>
+<p><b>Save country M3U</b> saves one country as one group. <b>By category ↓</b> saves the same stations in topic groups. Both include the whole country, even when a filter is active.</p>
+<h3>On your phone or tablet</h3>
+<div class="saveTools"><button type="button" class="tool" id="savePhone">Save phone M3U</button></div>
+<p>One playlist with live TV, movies and shows. Look inside a country for labels such as <b>Local news · CBS News Boston</b>. Players choose their own category layout. League channels and scheduled movie or series channels also have separate groups.</p>
+<h3>Movies &amp; TV shows</h3>
+<p><b>Play in WEPA</b> lists direct media only. Movies are grouped by genre. Use the format and decade filters or sort by title. Under TV Shows, open a series and choose a season, or browse the latest dated programs.</p>
+<p><b>New releases ↗</b> opens a separate guide. Its titles are not included in the M3U. A store or streaming service may charge for access. The movie date is the listed release date; the TV date is the latest scheduled episode that has aired.</p>
+<p>Episode and release metadata adapted from <a href="https://www.tvmaze.com/api" target="_blank" rel="noopener noreferrer">TVmaze</a> under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Movie listings from Apple’s U.S. movie charts. Skywatching videos courtesy NASA/JPL-Caltech. Earth science shorts from NASA. No endorsement implied.</p>
 <h3>Live TV by country</h3>
 <p>Start with a country, then choose a channel. Search by country name, two-letter code, DR or RD. The channel search stays within that country. Open Library to search the entire catalog.</p>
 <p>Channel counts include live movie, series and game channels from that country. Part-time stations may be off air. Station sites are separate directory links, not video feeds. Links, regions and availability can change.</p>
@@ -504,106 +639,6 @@ THE SOFTWARE.
    See the License for the specific language governing permissions and
    limitations under the License.</pre></details>
 </dialog>
-<script id="genres" type="application/json">{
-  "ia.TheBrainThatWouldntDie_165": "Horror",
-  "ia.The.Little.Shop.of.Horrors.60": "Comedy",
-  "ia.thoseguysontheradio_gmail_Doa": "Film noir",
-  "ia.Quicksand_clear": "Film noir",
-  "ia.RageAtDawn_618": "Western",
-  "ia.penny-serenade": "Romance",
-  "ia.Santa_Fe_Trail_movie": "Western",
-  "ia.Devil_Bat_movie": "Science fiction and horror",
-  "ia.BeauIdeal": "Romance",
-  "ia.beckysharp": "Drama",
-  "ia.Extravagance1930bwPre-codeFilm": "Comedy",
-  "ia.FightingThru": "Western",
-  "ia.half-shot": "Comedy",
-  "ia.inside-the-lines-1930-poor-audio-version": "Drama",
-  "ia.KeptHusbands1931-02-22": "Comedy",
-  "ia.Millie_992": "Drama",
-  "ia.PardonMyGun": "Comedy",
-  "ia.ReachingForTheMoondecember291930": "Comedy",
-  "ia.ShadowRanch1930-BuckJones": "Western",
-  "ia.SinTakesAHoliday": "Romance",
-  "ia.the-bat-whispers-1930": "Film noir",
-  "ia.The_Gorilla_1939": "Comedy",
-  "ia.TheLadyRefuses1931-03-08": "Drama",
-  "ia.TheLittlePrincess1939": "Drama",
-  "ia.ThePay-Off": "Drama",
-  "ia.the-terror-of-tiny-town-1938": "Comedy",
-  "ia.UnderTexasSkies": "Western",
-  "ia.VictorHalperinsWhiteZombie1932": "Horror",
-  "ia.WingsOfAdventure1930RexLeaseArmidaClydeCookFredMalatesta": "Adventure",
-  "ia.WinningtheWest": "Western",
-  "ia.are-parents-people-1925": "Comedy",
-  "ia.beverly-of-graustark-1926": "Comedy",
-  "ia.border-romance_1929_202506": "Comedy",
-  "ia.bulldog-drummond_1929_202506": "Drama",
-  "ia.dangerous-curves_1929_202506": "Comedy",
-  "ia.devilmaycare_1929_202506": "Musical",
-  "ia.hells-heroes-1929": "Western",
-  "ia.his-first-command": "Comedy",
-  "ia.his-first-flame-1927": "Comedy",
-  "ia.it-1927": "Comedy",
-  "ia.lights-of-new-york-1928_202507": "Drama",
-  "ia.lonesome-1928_202507": "Comedy",
-  "ia.navy-blues_1929_202505": "Comedy",
-  "ia.quality-street-1927": "Comedy",
-  "ia.rio-rita-1929_202505": "Comedy",
-  "ia.sally-1929": "Comedy",
-  "ia.skyscraper-1928_202507": "Comedy",
-  "ia.spring-fever-1927_202507": "Comedy",
-  "ia.the-cameraman-1928_202507": "Comedy",
-  "ia.the-canary-murder-case-1929_202502": "Mystery",
-  "ia.the-flapper-four-tl-edition": "Comedy",
-  "ia.TheHandsOfOrlac1924": "Science fiction and horror",
-  "ia.the-hole-in-the-wall-1929_202505": "Science fiction and horror",
-  "ia.the-letter_1929_202505": "Drama",
-  "ia.the-locked-door_1929_202507": "Drama",
-  "ia.the-lost-zeppelin-1929-fourtl": "Drama",
-  "ia.the-merry-widow-1925_202507": "Comedy",
-  "ia.the-mighty_1929_202506": "Drama",
-  "ia.the-mysterious-island_1929_202506": "Science fiction",
-  "ia.the-phantom-in-the-house-1929_202506": "Drama",
-  "ia.the-racketeer-1929-with-watermark": "Drama",
-  "ia.the-smart-set-1928": "Comedy",
-  "ia.the-studio-murder-mystery-1929_202505": "Mystery",
-  "ia.TheTalkOfHollywood1929NatCarrFayMarbeHopeSutherlandMarkSandrich": "Comedy",
-  "ia.the-taming-of-the-shrew_1929_202505": "Comedy",
-  "ia.the-trespasser_1929_202506": "Drama",
-  "ia.the-trial-of-mary-dugan-1929": "Drama",
-  "ia.the-valiant-1929_202507": "Drama",
-  "ia.the-voice-of-the-city-1929-no-watermark": "Mystery",
-  "ia.the-wheel-of-life-1929_202506": "Drama",
-  "ia.the-wild-party_1929_202506": "Comedy",
-  "ia.they-had-to-see-paris_1929_202506": "Comedy",
-  "ia.untamed_1929_202506": "Comedy",
-  "ia.west-point-1927_202507": "Comedy",
-  "ia.what-price-glory-1926": "Comedy",
-  "ia.white-shadows-in-the-south-seas_1928_202506": "Romance",
-  "ia.why-be-good-1929_202507": "Comedy",
-  "ia.womantowoman_204": "Drama",
-  "ia.woman-trap_1929_202506": "Drama",
-  "ia.i-dont-want-to-be-a-man-1918": "Comedy",
-  "ia.alice-helps-the-romance-1926": "Romance",
-  "ia.alices-spooky-adventure-1924": "Adventure",
-  "ia.BettyBoopBarnacleBill1930": "Animation",
-  "ia.DrJekyllAndMrHyde1913": "Science fiction and horror",
-  "ia.musical-tramps-1914": "Musical",
-  "ia.TheGolfers": "Comedy",
-  "ia.TheMysteryOfTheLeapingFish1916": "Comedy",
-  "ia.TwoPlusFours": "Comedy",
-  "ia.under-the-cock-eyed-moon-1930-silent-short-film-noir-rpf-16mm": "Film noir",
-  "ia.Afgrunden_1910": "Drama",
-  "ia.AmericanAristocracy": "Comedy",
-  "ia.CHASINGCHOOCHOOS": "Comedy",
-  "ia.DuncesandDangers": "Comedy",
-  "ia.J-U-N-K": "Comedy",
-  "ia.TheHauntedHouse": "Comedy",
-  "ia.TheSawMill": "Comedy",
-  "ia.The_Show1922": "Comedy",
-  "ia.tillies-punctured-romance-1914_202304": "Romance"
-}</script>
 <script type="application/json" id="clubs">{"NFL":{"sport":"football/nfl","teams":[{"id":"22","abbr":"ARI","name":"Arizona Cardinals","schedule":"https://www.espn.com/nfl/team/schedule/_/name/ari","color":"a40227","watch":"https://www.nfl.com/ways-to-watch/team-schedule/arizona-cardinals"},{"id":"1","abbr":"ATL","name":"Atlanta Falcons","schedule":"https://www.espn.com/nfl/team/schedule/_/name/atl","color":"a71930","watch":"https://www.nfl.com/ways-to-watch/team-schedule/atlanta-falcons"},{"id":"33","abbr":"BAL","name":"Baltimore Ravens","schedule":"https://www.espn.com/nfl/team/schedule/_/name/bal","color":"29126f","watch":"https://www.nfl.com/ways-to-watch/team-schedule/baltimore-ravens"},{"id":"2","abbr":"BUF","name":"Buffalo Bills","schedule":"https://www.espn.com/nfl/team/schedule/_/name/buf","color":"00338d","watch":"https://www.nfl.com/ways-to-watch/team-schedule/buffalo-bills"},{"id":"29","abbr":"CAR","name":"Carolina Panthers","schedule":"https://www.espn.com/nfl/team/schedule/_/name/car","color":"0085ca","watch":"https://www.nfl.com/ways-to-watch/team-schedule/carolina-panthers"},{"id":"3","abbr":"CHI","name":"Chicago Bears","schedule":"https://www.espn.com/nfl/team/schedule/_/name/chi","color":"0b1c3a","watch":"https://www.nfl.com/ways-to-watch/team-schedule/chicago-bears"},{"id":"4","abbr":"CIN","name":"Cincinnati Bengals","schedule":"https://www.espn.com/nfl/team/schedule/_/name/cin","color":"fb4f14","watch":"https://www.nfl.com/ways-to-watch/team-schedule/cincinnati-bengals"},{"id":"5","abbr":"CLE","name":"Cleveland Browns","schedule":"https://www.espn.com/nfl/team/schedule/_/name/cle","color":"472a08","watch":"https://www.nfl.com/ways-to-watch/team-schedule/cleveland-browns"},{"id":"6","abbr":"DAL","name":"Dallas Cowboys","schedule":"https://www.espn.com/nfl/team/schedule/_/name/dal","color":"002a5c","watch":"https://www.nfl.com/ways-to-watch/team-schedule/dallas-cowboys"},{"id":"7","abbr":"DEN","name":"Denver Broncos","schedule":"https://www.espn.com/nfl/team/schedule/_/name/den","color":"0a2343","watch":"https://www.nfl.com/ways-to-watch/team-schedule/denver-broncos"},{"id":"8","abbr":"DET","name":"Detroit Lions","schedule":"https://www.espn.com/nfl/team/schedule/_/name/det","color":"0076b6","watch":"https://www.nfl.com/ways-to-watch/team-schedule/detroit-lions"},{"id":"9","abbr":"GB","name":"Green Bay Packers","schedule":"https://www.espn.com/nfl/team/schedule/_/name/gb","color":"204e32","watch":"https://www.nfl.com/ways-to-watch/team-schedule/green-bay-packers"},{"id":"34","abbr":"HOU","name":"Houston Texans","schedule":"https://www.espn.com/nfl/team/schedule/_/name/hou","color":"021018","watch":"https://www.nfl.com/ways-to-watch/team-schedule/houston-texans"},{"id":"11","abbr":"IND","name":"Indianapolis Colts","schedule":"https://www.espn.com/nfl/team/schedule/_/name/ind","color":"003b75","watch":"https://www.nfl.com/ways-to-watch/team-schedule/indianapolis-colts"},{"id":"30","abbr":"JAX","name":"Jacksonville Jaguars","schedule":"https://www.espn.com/nfl/team/schedule/_/name/jax","color":"007487","watch":"https://www.nfl.com/ways-to-watch/team-schedule/jacksonville-jaguars"},{"id":"12","abbr":"KC","name":"Kansas City Chiefs","schedule":"https://www.espn.com/nfl/team/schedule/_/name/kc","color":"e31837","watch":"https://www.nfl.com/ways-to-watch/team-schedule/kansas-city-chiefs"},{"id":"13","abbr":"LV","name":"Las Vegas Raiders","schedule":"https://www.espn.com/nfl/team/schedule/_/name/lv","color":"000000","watch":"https://www.nfl.com/ways-to-watch/team-schedule/las-vegas-raiders"},{"id":"24","abbr":"LAC","name":"Los Angeles Chargers","schedule":"https://www.espn.com/nfl/team/schedule/_/name/lac","color":"0080c6","watch":"https://www.nfl.com/ways-to-watch/team-schedule/los-angeles-chargers"},{"id":"14","abbr":"LAR","name":"Los Angeles Rams","schedule":"https://www.espn.com/nfl/team/schedule/_/name/lar","color":"003594","watch":"https://www.nfl.com/ways-to-watch/team-schedule/los-angeles-rams"},{"id":"15","abbr":"MIA","name":"Miami Dolphins","schedule":"https://www.espn.com/nfl/team/schedule/_/name/mia","color":"008e97","watch":"https://www.nfl.com/ways-to-watch/team-schedule/miami-dolphins"},{"id":"16","abbr":"MIN","name":"Minnesota Vikings","schedule":"https://www.espn.com/nfl/team/schedule/_/name/min","color":"4f2683","watch":"https://www.nfl.com/ways-to-watch/team-schedule/minnesota-vikings"},{"id":"17","abbr":"NE","name":"New England Patriots","schedule":"https://www.espn.com/nfl/team/schedule/_/name/ne","color":"002a5c","watch":"https://www.nfl.com/ways-to-watch/team-schedule/new-england-patriots"},{"id":"18","abbr":"NO","name":"New Orleans Saints","schedule":"https://www.espn.com/nfl/team/schedule/_/name/no","color":"d3bc8d","watch":"https://www.nfl.com/ways-to-watch/team-schedule/new-orleans-saints"},{"id":"19","abbr":"NYG","name":"New York Giants","schedule":"https://www.espn.com/nfl/team/schedule/_/name/nyg","color":"003c7f","watch":"https://www.nfl.com/ways-to-watch/team-schedule/new-york-giants"},{"id":"20","abbr":"NYJ","name":"New York Jets","schedule":"https://www.espn.com/nfl/team/schedule/_/name/nyj","color":"115740","watch":"https://www.nfl.com/ways-to-watch/team-schedule/new-york-jets"},{"id":"21","abbr":"PHI","name":"Philadelphia Eagles","schedule":"https://www.espn.com/nfl/team/schedule/_/name/phi","color":"06424d","watch":"https://www.nfl.com/ways-to-watch/team-schedule/philadelphia-eagles"},{"id":"23","abbr":"PIT","name":"Pittsburgh Steelers","schedule":"https://www.espn.com/nfl/team/schedule/_/name/pit","color":"000000","watch":"https://www.nfl.com/ways-to-watch/team-schedule/pittsburgh-steelers"},{"id":"25","abbr":"SF","name":"San Francisco 49ers","schedule":"https://www.espn.com/nfl/team/schedule/_/name/sf","color":"aa0000","watch":"https://www.nfl.com/ways-to-watch/team-schedule/san-francisco-49ers"},{"id":"26","abbr":"SEA","name":"Seattle Seahawks","schedule":"https://www.espn.com/nfl/team/schedule/_/name/sea","color":"002a5c","watch":"https://www.nfl.com/ways-to-watch/team-schedule/seattle-seahawks"},{"id":"27","abbr":"TB","name":"Tampa Bay Buccaneers","schedule":"https://www.espn.com/nfl/team/schedule/_/name/tb","color":"bd1c36","watch":"https://www.nfl.com/ways-to-watch/team-schedule/tampa-bay-buccaneers"},{"id":"10","abbr":"TEN","name":"Tennessee Titans","schedule":"https://www.espn.com/nfl/team/schedule/_/name/ten","color":"4495d2","watch":"https://www.nfl.com/ways-to-watch/team-schedule/tennessee-titans"},{"id":"28","abbr":"WSH","name":"Washington Commanders","schedule":"https://www.espn.com/nfl/team/schedule/_/name/wsh","color":"5a1414","watch":"https://www.nfl.com/ways-to-watch/team-schedule/washington-commanders"}]},"MLB":{"sport":"baseball/mlb","teams":[{"id":"29","abbr":"ARI","name":"Arizona Diamondbacks","schedule":"https://www.espn.com/mlb/team/schedule/_/name/ari","color":"aa182c"},{"id":"11","abbr":"ATH","name":"Athletics","schedule":"https://www.espn.com/mlb/team/schedule/_/name/ath","color":"003831"},{"id":"15","abbr":"ATL","name":"Atlanta Braves","schedule":"https://www.espn.com/mlb/team/schedule/_/name/atl","color":"0c2340"},{"id":"1","abbr":"BAL","name":"Baltimore Orioles","schedule":"https://www.espn.com/mlb/team/schedule/_/name/bal","color":"df4601"},{"id":"2","abbr":"BOS","name":"Boston Red Sox","schedule":"https://www.espn.com/mlb/team/schedule/_/name/bos","color":"0d2b56"},{"id":"16","abbr":"CHC","name":"Chicago Cubs","schedule":"https://www.espn.com/mlb/team/schedule/_/name/chc","color":"0e3386"},{"id":"4","abbr":"CHW","name":"Chicago White Sox","schedule":"https://www.espn.com/mlb/team/schedule/_/name/chw","color":"000000"},{"id":"17","abbr":"CIN","name":"Cincinnati Reds","schedule":"https://www.espn.com/mlb/team/schedule/_/name/cin","color":"c6011f"},{"id":"5","abbr":"CLE","name":"Cleveland Guardians","schedule":"https://www.espn.com/mlb/team/schedule/_/name/cle","color":"002b5c"},{"id":"27","abbr":"COL","name":"Colorado Rockies","schedule":"https://www.espn.com/mlb/team/schedule/_/name/col","color":"33006f"},{"id":"6","abbr":"DET","name":"Detroit Tigers","schedule":"https://www.espn.com/mlb/team/schedule/_/name/det","color":"0a2240"},{"id":"18","abbr":"HOU","name":"Houston Astros","schedule":"https://www.espn.com/mlb/team/schedule/_/name/hou","color":"002d62"},{"id":"7","abbr":"KC","name":"Kansas City Royals","schedule":"https://www.espn.com/mlb/team/schedule/_/name/kc","color":"004687"},{"id":"3","abbr":"LAA","name":"Los Angeles Angels","schedule":"https://www.espn.com/mlb/team/schedule/_/name/laa","color":"ba0021"},{"id":"19","abbr":"LAD","name":"Los Angeles Dodgers","schedule":"https://www.espn.com/mlb/team/schedule/_/name/lad","color":"005a9c"},{"id":"28","abbr":"MIA","name":"Miami Marlins","schedule":"https://www.espn.com/mlb/team/schedule/_/name/mia","color":"00a3e0"},{"id":"8","abbr":"MIL","name":"Milwaukee Brewers","schedule":"https://www.espn.com/mlb/team/schedule/_/name/mil","color":"13294b"},{"id":"9","abbr":"MIN","name":"Minnesota Twins","schedule":"https://www.espn.com/mlb/team/schedule/_/name/min","color":"031f40"},{"id":"21","abbr":"NYM","name":"New York Mets","schedule":"https://www.espn.com/mlb/team/schedule/_/name/nym","color":"002d72"},{"id":"10","abbr":"NYY","name":"New York Yankees","schedule":"https://www.espn.com/mlb/team/schedule/_/name/nyy","color":"132448"},{"id":"22","abbr":"PHI","name":"Philadelphia Phillies","schedule":"https://www.espn.com/mlb/team/schedule/_/name/phi","color":"e81828"},{"id":"23","abbr":"PIT","name":"Pittsburgh Pirates","schedule":"https://www.espn.com/mlb/team/schedule/_/name/pit","color":"000000"},{"id":"25","abbr":"SD","name":"San Diego Padres","schedule":"https://www.espn.com/mlb/team/schedule/_/name/sd","color":"2f241d"},{"id":"26","abbr":"SF","name":"San Francisco Giants","schedule":"https://www.espn.com/mlb/team/schedule/_/name/sf","color":"000000"},{"id":"12","abbr":"SEA","name":"Seattle Mariners","schedule":"https://www.espn.com/mlb/team/schedule/_/name/sea","color":"005c5c"},{"id":"24","abbr":"STL","name":"St. Louis Cardinals","schedule":"https://www.espn.com/mlb/team/schedule/_/name/stl","color":"be0a14"},{"id":"30","abbr":"TB","name":"Tampa Bay Rays","schedule":"https://www.espn.com/mlb/team/schedule/_/name/tb","color":"092c5c"},{"id":"13","abbr":"TEX","name":"Texas Rangers","schedule":"https://www.espn.com/mlb/team/schedule/_/name/tex","color":"003278"},{"id":"14","abbr":"TOR","name":"Toronto Blue Jays","schedule":"https://www.espn.com/mlb/team/schedule/_/name/tor","color":"134a8e"},{"id":"20","abbr":"WSH","name":"Washington Nationals","schedule":"https://www.espn.com/mlb/team/schedule/_/name/wsh","color":"ab0003"}]},"NBA":{"sport":"basketball/nba","teams":[{"id":"1","abbr":"ATL","name":"Atlanta Hawks","schedule":"https://www.espn.com/nba/team/schedule/_/name/atl","color":"c8102e","watch":"https://www.nba.com/hawks/schedule"},{"id":"2","abbr":"BOS","name":"Boston Celtics","schedule":"https://www.espn.com/nba/team/schedule/_/name/bos","color":"008348","watch":"https://www.nba.com/celtics/schedule"},{"id":"17","abbr":"BKN","name":"Brooklyn Nets","schedule":"https://www.espn.com/nba/team/schedule/_/name/bkn","color":"000000","watch":"https://www.nba.com/nets/schedule"},{"id":"30","abbr":"CHA","name":"Charlotte Hornets","schedule":"https://www.espn.com/nba/team/schedule/_/name/cha","color":"008ca8","watch":"https://www.nba.com/hornets/schedule"},{"id":"4","abbr":"CHI","name":"Chicago Bulls","schedule":"https://www.espn.com/nba/team/schedule/_/name/chi","color":"ce1141","watch":"https://www.nba.com/bulls/schedule"},{"id":"5","abbr":"CLE","name":"Cleveland Cavaliers","schedule":"https://www.espn.com/nba/team/schedule/_/name/cle","color":"860038","watch":"https://www.nba.com/cavaliers/schedule"},{"id":"6","abbr":"DAL","name":"Dallas Mavericks","schedule":"https://www.espn.com/nba/team/schedule/_/name/dal","color":"0064b1","watch":"https://www.nba.com/mavs/schedule"},{"id":"7","abbr":"DEN","name":"Denver Nuggets","schedule":"https://www.espn.com/nba/team/schedule/_/name/den","color":"0e2240","watch":"https://www.nba.com/nuggets/schedule"},{"id":"8","abbr":"DET","name":"Detroit Pistons","schedule":"https://www.espn.com/nba/team/schedule/_/name/det","color":"1d428a","watch":"https://www.nba.com/pistons/schedule"},{"id":"9","abbr":"GS","name":"Golden State Warriors","schedule":"https://www.espn.com/nba/team/schedule/_/name/gs","color":"fdb927","watch":"https://www.nba.com/warriors/schedule"},{"id":"10","abbr":"HOU","name":"Houston Rockets","schedule":"https://www.espn.com/nba/team/schedule/_/name/hou","color":"ce0e2d","watch":"https://www.nba.com/rockets/schedule"},{"id":"11","abbr":"IND","name":"Indiana Pacers","schedule":"https://www.espn.com/nba/team/schedule/_/name/ind","color":"0c2340","watch":"https://www.nba.com/pacers/schedule"},{"id":"12","abbr":"LAC","name":"LA Clippers","schedule":"https://www.espn.com/nba/team/schedule/_/name/lac","color":"12173f","watch":"https://www.nba.com/clippers/schedule"},{"id":"13","abbr":"LAL","name":"Los Angeles Lakers","schedule":"https://www.espn.com/nba/team/schedule/_/name/lal","color":"552583","watch":"https://www.nba.com/lakers/schedule"},{"id":"29","abbr":"MEM","name":"Memphis Grizzlies","schedule":"https://www.espn.com/nba/team/schedule/_/name/mem","color":"5d76a9","watch":"https://www.nba.com/grizzlies/schedule"},{"id":"14","abbr":"MIA","name":"Miami Heat","schedule":"https://www.espn.com/nba/team/schedule/_/name/mia","color":"98002e","watch":"https://www.nba.com/heat/schedule"},{"id":"15","abbr":"MIL","name":"Milwaukee Bucks","schedule":"https://www.espn.com/nba/team/schedule/_/name/mil","color":"00471b","watch":"https://www.nba.com/bucks/schedule"},{"id":"16","abbr":"MIN","name":"Minnesota Timberwolves","schedule":"https://www.espn.com/nba/team/schedule/_/name/min","color":"266092","watch":"https://www.nba.com/timberwolves/schedule"},{"id":"3","abbr":"NO","name":"New Orleans Pelicans","schedule":"https://www.espn.com/nba/team/schedule/_/name/no","color":"0a2240","watch":"https://www.nba.com/pelicans/schedule"},{"id":"18","abbr":"NY","name":"New York Knicks","schedule":"https://www.espn.com/nba/team/schedule/_/name/ny","color":"1d428a","watch":"https://www.nba.com/knicks/schedule"},{"id":"25","abbr":"OKC","name":"Oklahoma City Thunder","schedule":"https://www.espn.com/nba/team/schedule/_/name/okc","color":"007ac1","watch":"https://www.nba.com/thunder/schedule"},{"id":"19","abbr":"ORL","name":"Orlando Magic","schedule":"https://www.espn.com/nba/team/schedule/_/name/orl","color":"0150b5","watch":"https://www.nba.com/magic/schedule"},{"id":"20","abbr":"PHI","name":"Philadelphia 76ers","schedule":"https://www.espn.com/nba/team/schedule/_/name/phi","color":"1d428a","watch":"https://www.nba.com/sixers/schedule"},{"id":"21","abbr":"PHX","name":"Phoenix Suns","schedule":"https://www.espn.com/nba/team/schedule/_/name/phx","color":"29127a","watch":"https://www.nba.com/suns/schedule"},{"id":"22","abbr":"POR","name":"Portland Trail Blazers","schedule":"https://www.espn.com/nba/team/schedule/_/name/por","color":"e03a3e","watch":"https://www.nba.com/blazers/schedule"},{"id":"23","abbr":"SAC","name":"Sacramento Kings","schedule":"https://www.espn.com/nba/team/schedule/_/name/sac","color":"5a2d81","watch":"https://www.nba.com/kings/schedule"},{"id":"24","abbr":"SA","name":"San Antonio Spurs","schedule":"https://www.espn.com/nba/team/schedule/_/name/sa","color":"000000","watch":"https://www.nba.com/spurs/schedule"},{"id":"28","abbr":"TOR","name":"Toronto Raptors","schedule":"https://www.espn.com/nba/team/schedule/_/name/tor","color":"d91244","watch":"https://www.nba.com/raptors/schedule"},{"id":"26","abbr":"UTAH","name":"Utah Jazz","schedule":"https://www.espn.com/nba/team/schedule/_/name/utah","color":"4e008e","watch":"https://www.nba.com/jazz/schedule"},{"id":"27","abbr":"WSH","name":"Washington Wizards","schedule":"https://www.espn.com/nba/team/schedule/_/name/wsh","color":"e31837","watch":"https://www.nba.com/wizards/schedule"}]},"NHL":{"sport":"hockey/nhl","teams":[{"id":"25","abbr":"ANA","name":"Anaheim Ducks","schedule":"https://www.espn.com/nhl/team/schedule/_/name/ana","color":"fc4c02"},{"id":"1","abbr":"BOS","name":"Boston Bruins","schedule":"https://www.espn.com/nhl/team/schedule/_/name/bos","color":"231f20"},{"id":"2","abbr":"BUF","name":"Buffalo Sabres","schedule":"https://www.espn.com/nhl/team/schedule/_/name/buf","color":"00468b"},{"id":"3","abbr":"CGY","name":"Calgary Flames","schedule":"https://www.espn.com/nhl/team/schedule/_/name/cgy","color":"dd1a32"},{"id":"7","abbr":"CAR","name":"Carolina Hurricanes","schedule":"https://www.espn.com/nhl/team/schedule/_/name/car","color":"e30426"},{"id":"4","abbr":"CHI","name":"Chicago Blackhawks","schedule":"https://www.espn.com/nhl/team/schedule/_/name/chi","color":"e31937"},{"id":"17","abbr":"COL","name":"Colorado Avalanche","schedule":"https://www.espn.com/nhl/team/schedule/_/name/col","color":"860038"},{"id":"29","abbr":"CBJ","name":"Columbus Blue Jackets","schedule":"https://www.espn.com/nhl/team/schedule/_/name/cbj","color":"002d62"},{"id":"9","abbr":"DAL","name":"Dallas Stars","schedule":"https://www.espn.com/nhl/team/schedule/_/name/dal","color":"20864c"},{"id":"5","abbr":"DET","name":"Detroit Red Wings","schedule":"https://www.espn.com/nhl/team/schedule/_/name/det","color":"e30526"},{"id":"6","abbr":"EDM","name":"Edmonton Oilers","schedule":"https://www.espn.com/nhl/team/schedule/_/name/edm","color":"00205b"},{"id":"26","abbr":"FLA","name":"Florida Panthers","schedule":"https://www.espn.com/nhl/team/schedule/_/name/fla","color":"e51937"},{"id":"8","abbr":"LA","name":"Los Angeles Kings","schedule":"https://www.espn.com/nhl/team/schedule/_/name/la","color":"121212"},{"id":"30","abbr":"MIN","name":"Minnesota Wild","schedule":"https://www.espn.com/nhl/team/schedule/_/name/min","color":"124734"},{"id":"10","abbr":"MTL","name":"Montreal Canadiens","schedule":"https://www.espn.com/nhl/team/schedule/_/name/mtl","color":"c41230"},{"id":"27","abbr":"NSH","name":"Nashville Predators","schedule":"https://www.espn.com/nhl/team/schedule/_/name/nsh","color":"fdba31"},{"id":"11","abbr":"NJ","name":"New Jersey Devils","schedule":"https://www.espn.com/nhl/team/schedule/_/name/nj","color":"e30b2b"},{"id":"12","abbr":"NYI","name":"New York Islanders","schedule":"https://www.espn.com/nhl/team/schedule/_/name/nyi","color":"00529b"},{"id":"13","abbr":"NYR","name":"New York Rangers","schedule":"https://www.espn.com/nhl/team/schedule/_/name/nyr","color":"0056ae"},{"id":"14","abbr":"OTT","name":"Ottawa Senators","schedule":"https://www.espn.com/nhl/team/schedule/_/name/ott","color":"dd1a32"},{"id":"15","abbr":"PHI","name":"Philadelphia Flyers","schedule":"https://www.espn.com/nhl/team/schedule/_/name/phi","color":"fe5823"},{"id":"16","abbr":"PIT","name":"Pittsburgh Penguins","schedule":"https://www.espn.com/nhl/team/schedule/_/name/pit","color":"000000"},{"id":"18","abbr":"SJ","name":"San Jose Sharks","schedule":"https://www.espn.com/nhl/team/schedule/_/name/sj","color":"00788a"},{"id":"124292","abbr":"SEA","name":"Seattle Kraken","schedule":"https://www.espn.com/nhl/team/schedule/_/name/sea","color":"000d33"},{"id":"19","abbr":"STL","name":"St. Louis Blues","schedule":"https://www.espn.com/nhl/team/schedule/_/name/stl","color":"0070b9"},{"id":"20","abbr":"TB","name":"Tampa Bay Lightning","schedule":"https://www.espn.com/nhl/team/schedule/_/name/tb","color":"003e7e"},{"id":"21","abbr":"TOR","name":"Toronto Maple Leafs","schedule":"https://www.espn.com/nhl/team/schedule/_/name/tor","color":"003e7e"},{"id":"129764","abbr":"UTAH","name":"Utah Mammoth","schedule":"https://www.espn.com/nhl/team/schedule/_/name/utah","color":"000000"},{"id":"22","abbr":"VAN","name":"Vancouver Canucks","schedule":"https://www.espn.com/nhl/team/schedule/_/name/van","color":"003e7e"},{"id":"37","abbr":"VGK","name":"Vegas Golden Knights","schedule":"https://www.espn.com/nhl/team/schedule/_/name/vgk","color":"344043"},{"id":"23","abbr":"WSH","name":"Washington Capitals","schedule":"https://www.espn.com/nhl/team/schedule/_/name/wsh","color":"d71830"},{"id":"28","abbr":"WPG","name":"Winnipeg Jets","schedule":"https://www.espn.com/nhl/team/schedule/_/name/wpg","color":"002d62"}]},"WNBA":{"sport":"basketball/wnba","teams":[{"id":"20","abbr":"ATL","name":"Atlanta Dream","schedule":"https://www.espn.com/wnba/team/schedule/_/name/atl","color":"e31837"},{"id":"19","abbr":"CHI","name":"Chicago Sky","schedule":"https://www.espn.com/wnba/team/schedule/_/name/chi","color":"5091cd"},{"id":"3","abbr":"DAL","name":"Dallas Wings","schedule":"https://www.espn.com/wnba/team/schedule/_/name/dal","color":"002b5c"},{"id":"129689","abbr":"GS","name":"Golden State Valkyries","schedule":"https://www.espn.com/wnba/team/schedule/_/name/gs","color":"b38fcf"},{"id":"4","abbr":"HOU","name":"Houston Comets","schedule":"https://www.espn.com/wnba/team/schedule/_/name/hou","color":"ce0e2d"},{"id":"5","abbr":"IND","name":"Indiana Fever","schedule":"https://www.espn.com/wnba/team/schedule/_/name/ind","color":"002d62"},{"id":"17","abbr":"LV","name":"Las Vegas Aces","schedule":"https://www.espn.com/wnba/team/schedule/_/name/lv","color":"a7a8aa"},{"id":"6","abbr":"LA","name":"Los Angeles Sparks","schedule":"https://www.espn.com/wnba/team/schedule/_/name/la","color":"552583"},{"id":"8","abbr":"MIN","name":"Minnesota Lynx","schedule":"https://www.espn.com/wnba/team/schedule/_/name/min","color":"266092"},{"id":"9","abbr":"NY","name":"New York Liberty","schedule":"https://www.espn.com/wnba/team/schedule/_/name/ny","color":"86cebc"},{"id":"11","abbr":"PHX","name":"Phoenix Mercury","schedule":"https://www.espn.com/wnba/team/schedule/_/name/phx","color":"3c286e"},{"id":"132052","abbr":"POR","name":"Portland Fire","schedule":"https://www.espn.com/wnba/team/schedule/_/name/por","color":"cee5eb"},{"id":"14","abbr":"SEA","name":"Seattle Storm","schedule":"https://www.espn.com/wnba/team/schedule/_/name/sea","color":"2c5235"},{"id":"131935","abbr":"TOR","name":"Toronto Tempo","schedule":"https://www.espn.com/wnba/team/schedule/_/name/tor","color":"33476D"},{"id":"16","abbr":"WSH","name":"Washington Mystics","schedule":"https://www.espn.com/wnba/team/schedule/_/name/wsh","color":"e03a3e"}]},"MLS":{"sport":"soccer/usa.1","teams":[{"id":"18418","abbr":"ATL","name":"Atlanta United FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/18418/atlanta-united-fc","color":"9d2235"},{"id":"20906","abbr":"ATX","name":"Austin FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/20906/austin-fc","color":"00b140"},{"id":"9720","abbr":"MTL","name":"CF Montréal","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/9720/cf-montreal","color":"003da6"},{"id":"21300","abbr":"CLT","name":"Charlotte FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/21300/charlotte-fc","color":"0085ca"},{"id":"182","abbr":"CHI","name":"Chicago Fire FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/182/chicago-fire-fc","color":"7ccdef"},{"id":"184","abbr":"COL","name":"Colorado Rapids","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/184/colorado-rapids","color":"8a2432"},{"id":"183","abbr":"CLB","name":"Columbus Crew","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/183/columbus-crew","color":"000000"},{"id":"193","abbr":"DC","name":"D.C. United","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/193/dc-united","color":"000000"},{"id":"18267","abbr":"CIN","name":"FC Cincinnati","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/18267/fc-cincinnati","color":"003087"},{"id":"185","abbr":"DAL","name":"FC Dallas","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/185/fc-dallas","color":"c6093b"},{"id":"6077","abbr":"HOU","name":"Houston Dynamo FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/6077/houston-dynamo-fc","color":"ff6b00"},{"id":"20232","abbr":"MIA","name":"Inter Miami CF","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/20232/inter-miami-cf","color":"231f20"},{"id":"187","abbr":"LA","name":"LA Galaxy","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/187/la-galaxy","color":"00235d"},{"id":"18966","abbr":"LAFC","name":"LAFC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/18966/lafc","color":"000000"},{"id":"17362","abbr":"MIN","name":"Minnesota United FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/17362/minnesota-united-fc","color":"000000"},{"id":"18986","abbr":"NSH","name":"Nashville SC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/18986/nashville-sc","color":"ece83a"},{"id":"189","abbr":"NE","name":"New England Revolution","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/189/new-england-revolution","color":"022166"},{"id":"17606","abbr":"NYC","name":"New York City FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/17606/new-york-city-fc","color":"9fd2ff"},{"id":"12011","abbr":"ORL","name":"Orlando City SC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/12011/orlando-city-sc","color":"60269e"},{"id":"10739","abbr":"PHI","name":"Philadelphia Union","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/10739/philadelphia-union","color":"051f31"},{"id":"9723","abbr":"POR","name":"Portland Timbers","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/9723/portland-timbers","color":"2c5234"},{"id":"4771","abbr":"RSL","name":"Real Salt Lake","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/4771/real-salt-lake","color":"a32035"},{"id":"190","abbr":"RBNY","name":"Red Bull New York","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/190/red-bull-new-york","color":"ba0c2f"},{"id":"22529","abbr":"SD","name":"San Diego FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/22529/san-diego-fc","color":"697a7C"},{"id":"191","abbr":"SJ","name":"San Jose Earthquakes","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/191/san-jose-earthquakes","color":"003da6"},{"id":"9726","abbr":"SEA","name":"Seattle Sounders FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/9726/seattle-sounders-fc","color":"2dc84d"},{"id":"186","abbr":"SKC","name":"Sporting Kansas City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/186/sporting-kansas-city","color":"a7c6ed"},{"id":"21812","abbr":"STL","name":"St. Louis CITY SC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/21812/st-louis-city-sc","color":"ec1458"},{"id":"7318","abbr":"TOR","name":"Toronto FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/7318/toronto-fc","color":"aa182c"},{"id":"9727","abbr":"VAN","name":"Vancouver Whitecaps","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/9727/vancouver-whitecaps","color":"ffffff"}]},"Premier League":{"sport":"soccer/eng.1","teams":[{"id":"349","abbr":"BOU","name":"AFC Bournemouth","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/349/afc-bournemouth","color":"f42727"},{"id":"359","abbr":"ARS","name":"Arsenal","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/359/arsenal","color":"e20520"},{"id":"362","abbr":"AVL","name":"Aston Villa","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/362/aston-villa","color":"660e36"},{"id":"337","abbr":"BRE","name":"Brentford","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/337/brentford","color":"f42727"},{"id":"331","abbr":"BHA","name":"Brighton \u0026 Hove Albion","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/331/brighton-hove-albion","color":"0606fa"},{"id":"363","abbr":"CHE","name":"Chelsea","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/363/chelsea","color":"144992"},{"id":"388","abbr":"COV","name":"Coventry City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/388/coventry-city","color":"87cced"},{"id":"384","abbr":"CRY","name":"Crystal Palace","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/384/crystal-palace","color":"0202fb"},{"id":"368","abbr":"EVE","name":"Everton","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/368/everton","color":"0606fa"},{"id":"370","abbr":"FUL","name":"Fulham","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/370/fulham","color":"ffffff"},{"id":"306","abbr":"HUL","name":"Hull City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/306/hull-city","color":"f28800"},{"id":"373","abbr":"IPS","name":"Ipswich Town","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/373/ipswich-town","color":"0000fa"},{"id":"357","abbr":"LEE","name":"Leeds United","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/357/leeds-united","color":"ffffff"},{"id":"364","abbr":"LIV","name":"Liverpool","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/364/liverpool","color":"d11317"},{"id":"382","abbr":"MNC","name":"Manchester City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/382/manchester-city","color":"99c5ea"},{"id":"360","abbr":"MAN","name":"Manchester United","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/360/manchester-united","color":"da020e"},{"id":"361","abbr":"NEW","name":"Newcastle United","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/361/newcastle-united","color":"000000"},{"id":"393","abbr":"NFO","name":"Nottingham Forest","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/393/nottingham-forest","color":"c8102e"},{"id":"366","abbr":"SUN","name":"Sunderland","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/366/sunderland","color":"EB172B"},{"id":"367","abbr":"TOT","name":"Tottenham Hotspur","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/367/tottenham-hotspur","color":"ffffff"}]},"LaLiga":{"sport":"soccer/esp.1","teams":[{"id":"96","abbr":"ALA","name":"Alavés","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/96/alaves","color":"0000ff"},{"id":"93","abbr":"ATH","name":"Athletic Club","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/93/athletic-club","color":"C8142F"},{"id":"1068","abbr":"ATM","name":"Atlético Madrid","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/1068/atletico-madrid","color":"ca3624"},{"id":"83","abbr":"BAR","name":"Barcelona","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/83/barcelona","color":"990000"},{"id":"85","abbr":"CEL","name":"Celta Vigo","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/85/celta-vigo","color":"6cace4"},{"id":"90","abbr":"DEP","name":"Deportivo","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/90/deportivo","color":"3366CC"},{"id":"3751","abbr":"ELC","name":"Elche","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/3751/elche","color":"288A00"},{"id":"88","abbr":"ESP","name":"Espanyol","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/88/espanyol","color":"3366CC"},{"id":"2922","abbr":"GET","name":"Getafe","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/2922/getafe","color":"0000ff"},{"id":"1538","abbr":"LEV","name":"Levante","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/1538/levante","color":"C8142F"},{"id":"99","abbr":"MCF","name":"Málaga","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/99/malaga","color":"b9e8f0"},{"id":"97","abbr":"OSA","name":"Osasuna","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/97/osasuna","color":"cd0000"},{"id":"87","abbr":"RAC","name":"Racing Santander","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/87/racing-santander","color":"ffffff"},{"id":"101","abbr":"RAY","name":"Rayo Vallecano","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/101/rayo-vallecano","color":"ffffff"},{"id":"244","abbr":"BET","name":"Real Betis","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/244/real-betis","color":"288A00"},{"id":"86","abbr":"RMA","name":"Real Madrid","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/86/real-madrid","color":"ffffff"},{"id":"89","abbr":"RSO","name":"Real Sociedad","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/89/real-sociedad","color":"3366CC"},{"id":"243","abbr":"SEV","name":"Sevilla","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/243/sevilla","color":"ffffff"},{"id":"94","abbr":"VAL","name":"Valencia","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/94/valencia","color":"ffffff"},{"id":"102","abbr":"VIL","name":"Villarreal","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/102/villarreal","color":"ffff00"}]},"Liga MX":{"sport":"soccer/mex.1","teams":[{"id":"227","abbr":"AME","name":"América","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/227/america","color":"ffff91"},{"id":"226","abbr":"ATL","name":"Atlante","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/226/atlante","color":"022789"},{"id":"216","abbr":"ATS","name":"Atlas","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/216/atlas","color":"EF0107"},{"id":"15720","abbr":"ASL","name":"Atlético de San Luis","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/15720/atletico-de-san-luis","color":"EF0107"},{"id":"218","abbr":"CAZ","name":"Cruz Azul","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/218/cruz-azul","color":"0000ff"},{"id":"17851","abbr":"JUA","name":"FC Juárez","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/17851/fc-juarez","color":"89f442"},{"id":"219","abbr":"GDL","name":"Guadalajara","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/219/guadalajara","color":"EF0107"},{"id":"228","abbr":"LEO","name":"León","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/228/leon","color":"008000"},{"id":"220","abbr":"MTY","name":"Monterrey","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/220/monterrey","color":"001C58"},{"id":"229","abbr":"NCX","name":"Necaxa","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/229/necaxa","color":"EF0107"},{"id":"234","abbr":"PAC","name":"Pachuca","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/234/pachuca","color":"001C58"},{"id":"231","abbr":"PUE","name":"Puebla","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/231/puebla","color":"ffffff"},{"id":"233","abbr":"UNAM","name":"Pumas UNAM","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/233/pumas-unam","color":"ffffff"},{"id":"222","abbr":"QRO","name":"Querétaro","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/222/queretaro","color":"212121"},{"id":"225","abbr":"SAN","name":"Santos","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/225/santos","color":"15926d"},{"id":"232","abbr":"UANL","name":"Tigres UANL","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/232/tigres-uanl","color":"ffd011"},{"id":"10125","abbr":"TIJ","name":"Tijuana","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/10125/tijuana","color":"EF0107"},{"id":"223","abbr":"TOL","name":"Toluca","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/223/toluca","color":"EF0107"}]},"Colombia":{"sport":"soccer/col.1","teams":[{"id":"9761","abbr":"AFC","name":"Alianza FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/9761/alianza-fc","color":"000000"},{"id":"8109","abbr":"AME","name":"América de Cali","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/8109/america-de-cali","color":"ff0000"},{"id":"6137","abbr":"BUC","name":"Atlético Bucaramanga","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/6137/atletico-bucaramanga","color":"212121"},{"id":"4815","abbr":"JUN","name":"Atlético Junior","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/4815/atletico-junior","color":"C60000"},{"id":"5264","abbr":"NAL","name":"Atlético Nacional","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/5264/atletico-nacional","color":"06933c"},{"id":"5480","abbr":"CHI","name":"Boyacá Chicó FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/5480/boyaca-chico-fc","color":"0202db"},{"id":"6101","abbr":"CUC","name":"Cúcuta Deportivo","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/6101/cucuta-deportivo","color":"320101"},{"id":"5489","abbr":"TOL","name":"Deportes Tolima","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/5489/deportes-tolima","color":"5b0528"},{"id":"2672","abbr":"DCI","name":"Deportivo Cali","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/2672/deportivo-cali","color":"046d04"},{"id":"5485","abbr":"PAS","name":"Deportivo Pasto","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/5485/deportivo-pasto","color":"fc0100"},{"id":"5486","abbr":"PER","name":"Deportivo Pereira","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/5486/deportivo-pereira","color":"ffff00"},{"id":"4928","abbr":"FOR","name":"Fortaleza CEIF","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/4928/fortaleza-ceif","color":"DC0000"},{"id":"2690","abbr":"DIM","name":"Independiente Medellín","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/2690/independiente-medellin","color":"d70000"},{"id":"5488","abbr":"SFE","name":"Independiente Santa Fe","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/5488/independiente-santa-fe","color":"E33439"},{"id":"7445","abbr":"BOG","name":"Internacional de Bogotá","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/7445/internacional-de-bogota","color":"C5A065"},{"id":"10309","abbr":"COR","name":"Jaguares de Córdoba","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/10309/jaguares-de-cordoba","color":"329BD4"},{"id":"7915","abbr":"LLA","name":"Llaneros FC","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/7915/llaneros-fc","color":"000000"},{"id":"5484","abbr":"MIL","name":"Millonarios","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/5484/millonarios","color":"0202db"},{"id":"2919","abbr":"CAL","name":"Once Caldas","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/2919/once-caldas","color":"000000"},{"id":"9762","abbr":"AGD","name":"Águilas Doradas","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/9762/aguilas-doradas","color":"ffff00"}]},"Serie A":{"sport":"soccer/ita.1","teams":[{"id":"103","abbr":"MIL","name":"AC Milan","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/103/ac-milan","color":"e4002b"},{"id":"104","abbr":"ROMA","name":"AS Roma","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/104/as-roma","color":"990a2c"},{"id":"105","abbr":"ATA","name":"Atalanta","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/105/atalanta","color":"1157bf"},{"id":"107","abbr":"BOL","name":"Bologna","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/107/bologna","color":"04043d"},{"id":"2925","abbr":"CAG","name":"Cagliari","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/2925/cagliari","color":"282846"},{"id":"2572","abbr":"COMO","name":"Como","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/2572/como","color":"4169E1"},{"id":"109","abbr":"FIO","name":"Fiorentina","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/109/fiorentina","color":"4c1d84"},{"id":"4057","abbr":"FRO","name":"Frosinone","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/4057/frosinone","color":"FACF08"},{"id":"3263","abbr":"GEN","name":"Genoa","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/3263/genoa","color":"08305d"},{"id":"110","abbr":"INT","name":"Internazionale","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/110/internazionale","color":"00239c"},{"id":"111","abbr":"JUV","name":"Juventus","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/111/juventus","color":"000000"},{"id":"112","abbr":"LAZ","name":"Lazio","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/112/lazio","color":"74bde7"},{"id":"113","abbr":"LEC","name":"Lecce","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/113/lecce","color":"FCED0B"},{"id":"4007","abbr":"MON","name":"Monza","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/4007/monza","color":"C8142F"},{"id":"114","abbr":"NAP","name":"Napoli","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/114/napoli","color":"0677d2"},{"id":"115","abbr":"PAR","name":"Parma","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/115/parma","color":"19161D"},{"id":"3997","abbr":"SAS","name":"Sassuolo","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/3997/sassuolo","color":"0fa653"},{"id":"239","abbr":"TOR","name":"Torino","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/239/torino","color":"9f0000"},{"id":"118","abbr":"UDI","name":"Udinese","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/118/udinese","color":"19161D"},{"id":"17530","abbr":"VEN","name":"Venezia","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/17530/venezia","color":"000000"}]},"Championship":{"sport":"soccer/eng.2","teams":[{"id":"392","abbr":"BIR","name":"Birmingham City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/392/birmingham-city","color":"0000fa"},{"id":"365","abbr":"BLK","name":"Blackburn Rovers","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/365/blackburn-rovers","color":"0000fa"},{"id":"358","abbr":"BOL","name":"Bolton Wanderers","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/358/bolton-wanderers","color":"ffffff"},{"id":"333","abbr":"BRC","name":"Bristol City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/333/bristol-city","color":"f42727"},{"id":"379","abbr":"BUR","name":"Burnley","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/379/burnley","color":"6C1D45"},{"id":"347","abbr":"CAR","name":"Cardiff City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/347/cardiff-city","color":"0000fa"},{"id":"372","abbr":"CHA","name":"Charlton Athletic","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/372/charlton-athletic","color":"C8142F"},{"id":"374","abbr":"DER","name":"Derby County","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/374/derby-county","color":"ffffff"},{"id":"314","abbr":"LCN","name":"Lincoln City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/314/lincoln-city","color":"C8142F"},{"id":"369","abbr":"MID","name":"Middlesbrough","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/369/middlesbrough","color":"f42727"},{"id":"391","abbr":"MIL","name":"Millwall","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/391/millwall","color":"091453"},{"id":"381","abbr":"NOR","name":"Norwich City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/381/norwich-city","color":"ffff00"},{"id":"385","abbr":"POR","name":"Portsmouth","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/385/portsmouth","color":"0000fa"},{"id":"394","abbr":"PNE","name":"Preston North End","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/394/preston-north-end","color":"ffffff"},{"id":"334","abbr":"QPR","name":"Queens Park Rangers","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/334/queens-park-rangers","color":"0000d4"},{"id":"398","abbr":"SHU","name":"Sheffield United","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/398/sheffield-united","color":"f42727"},{"id":"376","abbr":"SOU","name":"Southampton","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/376/southampton","color":"ED1A3B"},{"id":"336","abbr":"STK","name":"Stoke City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/336/stoke-city","color":"f42727"},{"id":"318","abbr":"SWA","name":"Swansea City","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/318/swansea-city","color":"ffffff"},{"id":"395","abbr":"WAT","name":"Watford","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/395/watford","color":"ffff00"},{"id":"383","abbr":"WBA","name":"West Bromwich Albion","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/383/west-bromwich-albion","color":"091453"},{"id":"371","abbr":"WHU","name":"West Ham United","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/371/west-ham-united","color":"7c2c3b"},{"id":"380","abbr":"WOL","name":"Wolverhampton Wanderers","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/380/wolverhampton-wanderers","color":"fdb913"},{"id":"352","abbr":"WXM","name":"Wrexham","schedule":"https://www.espn.com/soccer/team/fixtures/_/id/352/wrexham","color":"C8142F"}]}}</script>
 <script id="league-rules">
 // A TV listing is not a stream. Only the fresh scoreboard, not a schedule, can authorize tuning.
@@ -705,7 +740,7 @@ function leagueRules(){
 <script id="league-ui">
 function leagueDesk(options){
   'use strict';
-  const {$,el,icon,channels,play,stop,library,large,localChannels}=options;
+  const {$,el,icon,channels,play,stop,library,large,localChannels,shelf}=options;
   const data=JSON.parse($('clubs').textContent), rules=leagueRules();
   const local=location.protocol==='http:'&&location.hostname==='127.0.0.1'&&!!$('localLineup');
   const api='/listings/';
@@ -792,7 +827,7 @@ function leagueDesk(options){
     for(const b of $('folderBar').children)b.setAttribute('aria-current',String(b.dataset.folder===k));
   }
   function setPage(next){
-    mode=next;if(next!=='live')localChannels.hide();
+    mode=next;if(next!=='live')localChannels.hide();if(next!=='media')shelf.hide();
     $('teamDesk').hidden=next!=='folder';$('body').hidden=next==='folder';
     $('body').classList.toggle('theater',next==='watch');$('returnStrip').hidden=next!=='watch';
     $('videoFind').hidden=next!=='library';$('libraryFoot').hidden=next!=='library';
@@ -967,6 +1002,7 @@ function leagueDesk(options){
   function openFolder(key,team=null,tune=false){
     if(key==='Live'){live();return}
     if(key==='Library'){tv();return}
+    if(key==='Movies'||key==='Shows'){cancel();stop();playContext=null;setPage('media');markTab(key);shelf.show(key);return}
     cancel();stop();playContext=null;
     current=key==='Soccer'?$('soccerSelect').value:key;selected=team;events=[];upcoming=[];checked=0;loading=false;
     $('clubSearch').value='';$('teamList').scrollTop=0;setPage('folder');
@@ -974,7 +1010,7 @@ function leagueDesk(options){
     if(soccer(current))$('soccerSelect').value=current;
     $('golfArea').hidden=!golf;$('leagueContent').hidden=golf;$('leagueCount').hidden=golf;$('checkAgain').parentElement.hidden=golf;
     $('leagueTitle').textContent=golf?'Golf':soccer(current)?'Soccer':current+' teams';
-    $('navHint').textContent=golf?'30A Golf Kingdom is not a PGA TOUR event feed.':local?'Select a team to play a matching live feed or see where to watch.':'Schedule view · Use the WEPA Teams PC launcher for live checks.';
+    $('navHint').textContent=golf?'30A Golf Kingdom is not a PGA TOUR event feed.':local?'Select a team to play a matching live feed or see where to watch.':'Schedule view · Use the WEPA PC launcher for live checks.';
     if(golf){
       $('teamDesk').dataset.ready='yes';const golfRow=byId('30AGolfKingdom.us@SD');$('golfPlay').disabled=!golfRow;
       $('golfPlay').onclick=()=>watch(golfRow);return;
@@ -987,6 +1023,7 @@ function leagueDesk(options){
       const a=[...$('folderBar').children];a[(a.indexOf(t)+(key==='ArrowLeft'?-1:1)+a.length)%a.length].focus();e.preventDefault();return true;
     }
     if(mode==='live'){localChannels.keydown(e);return true}
+    if(mode==='media'){shelf.keydown(e);return true}
     if(mode==='watch'){
       if(key==='Escape'&&!large()){e.preventDefault();returnToTeams();return true}
       if(key==='/'||key.startsWith('Arrow')||key==='Home'||key==='End')return true;
@@ -1006,9 +1043,9 @@ function leagueDesk(options){
   }
   const menu=$('soccerSelect');for(const lg of Object.keys(data).filter(soccer))menu.append(new Option(lg,lg));
   menu.onchange=()=>openFolder(menu.value);
-  for(const k of ['Live','Library','NFL','MLB','NBA','GOLF','NHL','WNBA','Soccer']){
-    const b=button(k==='Live'?'Live TV':k,'folder',()=>openFolder(k));b.dataset.folder=k;
-    const mark=icon('go');mark.firstChild.setAttribute('d',k==='Live'?'M3 4H21V18H3ZM9 21H15':k==='Library'?'M4 4V20M9 4V20M14 5L20 19':'M3 7V4H10L13 7H21V20H3ZM3 9H21');b.prepend(mark);$('folderBar').append(b);
+  for(const k of ['Live','Movies','Shows','Library','NFL','MLB','NBA','GOLF','NHL','WNBA','Soccer']){
+    const b=button(k==='Live'?'Live TV':k==='Shows'?'TV Shows':k,'folder',()=>openFolder(k));b.dataset.folder=k;
+    const mark=icon('go');mark.firstChild.setAttribute('d',k==='Live'?'M3 4H21V18H3ZM9 21H15':k==='Movies'?'M3 5H21V19H3ZM3 9H21M6 5L8 9M12 5L14 9M18 5L20 9':k==='Shows'?'M3 7H21V20H3ZM7 3L12 7L17 3M7 12H17M7 16H13':k==='Library'?'M4 4V20M9 4V20M14 5L20 19':'M3 7V4H10L13 7H21V20H3ZM3 9H21');b.prepend(mark);$('folderBar').append(b);
   }
   $('clubSearch').oninput=()=>{$('teamList').scrollTop=0;list()};$('clearClubs').onclick=()=>{$('clubSearch').value='';list();$('clubSearch').focus()};
   $('checkAgain').onclick=()=>{listings=null;load(selected,false)};$('returnTeam').onclick=returnToTeams;
@@ -1037,11 +1074,13 @@ function countryDesk(options){
   const {$,el,icon,model,fullPlaylist,channels,preview,watching,play,stop,toggle,large,small,navigateTo}=options;
   const flags=JSON.parse($('flags').textContent),body=$('body'),places=$('placeList'),list=$('channelList');
   const narrow=matchMedia('(max-width:640px)'),stacked=matchMedia('(max-width:925px)');
-  const query=$('placeFilter'),filter=$('channelFilter');
+  const query=$('placeFilter'),filter=$('channelFilter'),topic=$('topic');
+  const region=$('newsRegion');
+  let chosenTopic='',chosenRegion='';
   const fmt=x=>x.toLocaleString('en-US');
   const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
   const flag=cc=>{const img=el('img');img.alt='';img.width=28;img.height=21;img.src=flags[cc];return img};
-  const quickPicks={DO:['Canal4RD.do','Antena7.do','Antena21.do','RNN.do','Canal17RTVD.do','Telenord8.do'],CO:['SenalColombia.co','RedPlus.co','Telepacifico.co','CanalInstitucional.co','BluRadio.co'],US:['CBSNews247.us','30AGolfKingdom.us','CBSSportsGolazoNetwork.us','ABCNewsLive.us']};
+  const quickPicks={DO:['Canal4RD.do','Antena7.do','Antena21.do','RNN.do','Canal17RTVD.do','Telenord8.do'],CO:['SenalColombia.co','RedPlus.co','Telepacifico.co','CanalInstitucional.co','BluRadio.co'],US:['CBS.us@WUSA','ABC.us@WJLATV','CBSNews247.us','ScrippsNews.us','30AGolfKingdom.us','CBSSportsGolazoNetwork.us']};
   const quick=el('div');quick.id='countryQuick';$('start').after(quick);
   const hint=$('siteNote').textContent;
   let web={},all=[],selected,choices=[],selectedRow=null,webMode=false,visible=false,siteFailed=false;
@@ -1082,7 +1121,7 @@ function countryDesk(options){
   function choose(c,mode=false){
     if(!c)return;
     if(watching()&&(c!==selected||mode!==webMode))stop();
-    selected=c;webMode=!c.items.length||Boolean(mode&&c.sites.length);filter.value='';selectedRow=null;
+    selected=c;webMode=!c.items.length||Boolean(mode&&c.sites.length);filter.value='';chosenTopic='';chosenRegion='';selectedRow=null;
     body.dataset.pane='stations';
     for(const b of places.querySelectorAll('button'))b.setAttribute('aria-current',String(b.dataset.code===c.code));
     renderStations();
@@ -1108,17 +1147,39 @@ function countryDesk(options){
   }
   function shortcuts(){
     quick.replaceChildren();const codes=quickPicks[selected.code]||[];
-    const rows=codes.map(id=>selected.items.find(r=>r.id.split('@')[0]===id)).filter(Boolean);
+    const pinned=codes.map(id=>selected.items.find(r=>r.id===id||r.id.split('@')[0]===id)).filter(Boolean);
+    const rows=(chosenTopic||filter.value.trim())?choices.filter(r=>pinned.includes(r)).slice(0,6):pinned;
     if(!rows.length||webMode)return;
     quick.append(el('p','Quick picks'));
-    const div=el('div');for(const row of rows){const b=el('button',row.name);b.onclick=()=>{filter.value='';selectedRow=row;renderStations();pick(row);const t=list.querySelector('[aria-current="true"]');if(t)list.scrollTop=t.offsetTop-list.offsetTop};div.append(b)}quick.append(div);
+    const div=el('div');for(const row of rows){const b=el('button',row.name);b.onclick=()=>{filter.value='';chosenTopic='';chosenRegion='';selectedRow=row;renderStations();pick(row);const t=list.querySelector('[aria-current="true"]');if(t)list.scrollTop=t.offsetTop-list.offsetTop};div.append(b)}quick.append(div);
   }
   function renderStations(){
     const c=selected;body.classList.toggle('stationSites',webMode);
+    const groups=model.topics(c.items);
+    const news=groups.filter(g=>/news$/i.test(g.label));
+    const merged=news.length>1?{label:'All news',value:'all-news',items:c.items.filter(r=>/news$/i.test(r.genre))}:null;
+    const menu=merged?[merged,...groups]:groups;
+    const bucket=menu.find(g=>(g.value||g.label)===chosenTopic);
+    if(!bucket||webMode)chosenTopic='';
+    $('topicBar').hidden=webMode||!c.items.length;
+    topic.replaceChildren(new Option(`All channels · ${fmt(c.items.length)}`,''),...menu.map(g=>new Option(`${g.label} · ${fmt(g.items.length)}`,g.value||g.label)));
+    topic.value=chosenTopic;topic.setAttribute('aria-label',`Category in ${c.name}`);
+    const local=!webMode&&c.code==='US'&&chosenTopic==='Local news';
+    const pool=bucket?.items||c.items;
+    const states=new Map();
+    if(local)for(const r of pool)if(r.region)states.set(r.region,(states.get(r.region)||0)+1);
+    if(!states.has(chosenRegion))chosenRegion='';
+    $('regionBar').hidden=!local||states.size<2;
+    body.classList.toggle('hasRegions',!$('regionBar').hidden);
+    if(local){
+      const names=[...states.keys()].sort((a,b)=>a.localeCompare(b,'en'));
+      region.replaceChildren(new Option(`All areas · ${fmt(pool.length)}`,''),...names.map(state=>new Option(`${state} · ${fmt(states.get(state))}`,state)));
+      region.value=chosenRegion;
+    }
     $('countryName').textContent=c.name;
     const term=filter.value.trim(),tokens=fold(term).split(/\s+/);
-    choices=webMode?c.sites.filter(r=>tokens.every(t=>fold(r.name+' '+new URL(r.url).hostname).includes(t))):model.search(c.items,term);
-    $('channelCount').textContent=term?fmt(choices.length)+' found':c.sites.length?c.code:fmt(c.items.length)+' live';
+    choices=webMode?c.sites.filter(r=>tokens.every(t=>fold(r.name+' '+new URL(r.url).hostname).includes(t))):model.search(chosenRegion?pool.filter(r=>r.region===chosenRegion):pool,term);
+    $('channelCount').textContent=term||chosenTopic?fmt(choices.length)+' found':c.sites.length?c.code:fmt(c.items.length)+' live';
     $('stationEmpty').hidden=!!choices.length;
     $('channelsMode').textContent='Channels · '+fmt(c.items.length);
     $('sitesMode').textContent='Station sites · '+fmt(c.sites.length);
@@ -1128,8 +1189,10 @@ function countryDesk(options){
     $('siteNote').hidden=!webMode&&!siteFailed;
     $('siteNote').textContent=webMode?hint:'The optional station websites are unavailable. Live TV is still available.';
     $('saveCountry').hidden=webMode||!c.items.length;
+    $('saveTopics').hidden=webMode||groups.length<2;
+    $('saveTopics').title=`Save all ${c.items.length} channels from ${c.name} grouped by category`;
     $('saveCountry').title='Save all '+c.items.length+' live channels from '+c.name;
-    filter.placeholder=webMode?'Search station sites':'Find a channel';filter.setAttribute('aria-label',filter.placeholder+' in '+c.name);
+    filter.placeholder=webMode?'Search station sites':local?'Search by city or station':'Find a channel';filter.setAttribute('aria-label',filter.placeholder+' in '+c.name);
     const nodes=choices.map(row=>{
       const node=el(webMode?'a':'button','','stationRow');
       const desc=el('span','','stationLabel');desc.append(el('span',row.name,'rowTitle'));
@@ -1138,7 +1201,7 @@ function countryDesk(options){
         desc.append(el('small',new URL(row.url).hostname));node.append(desc,el('span','↗','external'));
       }else{
         node.type='button';node.dataset.id=row.id;
-        const sub=[row.lang,row.limited?'Part-time':'',row.part!=='01'?row.label:''].filter(Boolean).join(' · ');
+        const sub=[row.genre,row.lang,row.limited?'Part-time':'',row.part!=='01'?row.label:''].filter(Boolean).join(' · ');
         if(sub)desc.append(el('small',sub));node.append(desc,icon('play'));node.onclick=()=>pick(row);
       }
       return node;
@@ -1152,13 +1215,13 @@ function countryDesk(options){
   }
   function show(row){
     visible=true;body.classList.add('byCountry');$('tvSummary').hidden=false;
-    query.value='';filter.value='';places.scrollTop=0;webMode=false;
+    query.value='';filter.value='';places.scrollTop=0;webMode=false;chosenTopic='';chosenRegion='';
     selected=all.find(c=>c.code===(row?.country||selected.code)&&c.items.length)||all[0];selectedRow=row||null;
     body.dataset.pane=narrow.matches&&!row?'places':'stations';renderPlaces();renderStations();
     if(row)pick(row);
   }
   function hide(){
-    visible=false;body.classList.remove('byCountry','stationSites','noVideoChoice','tuning');$('tvSummary').hidden=true;delete body.dataset.pane;
+    visible=false;body.classList.remove('byCountry','stationSites','noVideoChoice','tuning','hasRegions');$('tvSummary').hidden=true;delete body.dataset.pane;
   }
   function stateChanged(state){
     if(!visible)return;
@@ -1184,9 +1247,12 @@ function countryDesk(options){
       if(watching()){stop();return}
       if(t===query&&query.value){clearPlaces();return}
       if(filter.value){clearStations();return}
+      if(chosenRegion){chosenRegion='';renderStations();region.focus();return}
+      if(chosenTopic){chosenTopic='';renderStations();topic.focus();return}
       if(webMode&&selected.items.length){choose(selected);return}
       if(query.value)clearPlaces();backToList();return;
     }
+    if(t===topic||t===region)return;
     if(t===filter||t===query){
       const buttons=Array.from((t===query?places:list).querySelectorAll('button,a'));
       if(key==='Enter'||key==='ArrowDown'||key==='ArrowUp'){
@@ -1208,6 +1274,13 @@ function countryDesk(options){
   }
   function clearPlaces(){query.value='';places.scrollTop=0;renderPlaces();query.focus()}
   function clearStations(){filter.value='';renderStations();filter.focus()}
+  function chooseFacet(isRegion){
+    if(watching())stop();chosenTopic=topic.value;chosenRegion=isRegion?region.value:'';
+    filter.value='';selectedRow=null;renderStations();
+  }
+  topic.onchange=()=>chooseFacet(false);region.onchange=()=>chooseFacet(true);
+  $('saveTopics').onclick=()=>writeDownload('WEPA-'+selected.code+'-Categories.m3u',model.regional(selected));
+  $('savePhone').onclick=()=>writeDownload('WEPA-Phone.m3u',model.phone());
   $('resetPlaces').onclick=clearPlaces;$('resetStations').onclick=clearStations;
   $('allPlaces').onclick=backToList;$('sitesMode').onclick=()=>choose(selected,true);$('channelsMode').onclick=()=>choose(selected,false);
   $('saveCountry').onclick=()=>saveLive(true);$('saveLive').onclick=()=>saveLive(false);$('saveFull').onclick=()=>writeDownload('WEPA.m3u',fullPlaylist);
@@ -1217,16 +1290,247 @@ function countryDesk(options){
   return {show,hide,update,keydown,stateChanged};
 }
 </script>
+<script id="browsing">
+function browseDesk(options){
+  'use strict';
+  const {$,el,icon,model,channels,preview,watching,play,stop,toggle,large,small,navigateTo,duration}=options;
+  const body=$('body'),list=$('mediaRows'),menu=$('genreList'),genre=$('genreSelect'),query=$('mediaQuery');
+  const kind=$('mediaKind'),sort=$('mediaSort'),season=$('seasonSelect'),decade=$('decadeSelect'),lang=$('mediaLang');
+  const compact=matchMedia('(max-width:925px)');
+  const compare=new Intl.Collator('en',{numeric:true,sensitivity:'base'});
+  const fold=v=>v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const stamp=d=>new Intl.DateTimeFormat('en-US',{timeZone:'UTC',month:'short',day:'numeric',year:'numeric'}).format(new Date(d+'T00:00:00Z'));
+  const words=(...args)=>args.filter(Boolean).join(' · ');
+  const two=n=>String(n).padStart(2,'0');
+  const same=(key,row)=>key===''||key===row;
+  const aired=r=>r.season?'S'+two(r.season)+'E'+two(r.number):'';
+  const byYear=r=>String(Math.floor(Number(r.year)/10)*10);
+  let visible=false,tv=false,external=false,picked='',showName='',release=null,pending=null,version=0;
+  let focused=null, choices=[], lastQuery='';
+  const media=()=>channels().filter(r=>tv?r.part==='07'||r.part==='08':r.part==='06');
+  const catalogue=()=>external?(tv?release?.shows:release?.movies)||[]:media();
+  function select(node,items,value=''){
+    node.replaceChildren(...items.map(([val,name])=>new Option(name,val)));
+    node.value=items.some(pair=>pair[0]===value)?value:items[0]?.[0]||'';
+  }
+  function browseFilters(){
+    const src=catalogue(),counts=new Map();
+    for(const row of src){for(const g of new Set(external?row.genres:[row.genre])){
+      if(!counts.has(g))counts.set(g,new Set());counts.get(g).add(tv&&!external?row.show:row.id||row.page);
+    }}
+    const topics=Array.from(counts,([label,set])=>[label,set.size]).sort((a,b)=>compare.compare(a[0],b[0]));
+    if(!counts.has(picked))picked='';
+    const count=total(src),pairs=[['',count],...topics];
+    $('genreTitle').textContent='Genres';$('numGenres').textContent=topics.length;
+    select(genre,pairs.map(([g,n])=>[g,(g||'All genres')+' · '+n]),picked);
+    menu.replaceChildren(...pairs.map(([g,n])=>{
+      const b=el('button','','genreButton');b.type='button';b.dataset.genre=g;
+      b.append(el('span',g||'All genres'),el('small',n));b.setAttribute('aria-pressed',String(picked===g));
+      b.onclick=()=>selectGenre(g);return b;
+    }));
+  }
+  function total(rows){return tv&&!external?new Set(rows.map(r=>r.show)).size:rows.length}
+  function selectGenre(g){
+    if(watching())stop();picked=g;showName='';query.value='';lastQuery='';genre.value=g;
+    for(const b of menu.children)b.setAttribute('aria-pressed',String(b.dataset.genre===g));
+    configure();render();
+  }
+  function configure(){
+    const series=showName!=='';
+    const choices=external?(tv?[['','All releases'],['Series premieres','Series premieres'],['Season premieres','Season premieres'],['New episodes','New episodes']]:[]):
+     tv?[['','All shows'],['latest','Latest programs'],['episode','Classic series']]:[['','All formats'],['feature','Feature films'],['short','Short films'],['silent','Silent films']];
+    kind.hidden=!choices.length||series;if(!series&&choices.length)select(kind,choices);
+    const options=[['new','Newest first'],['az','A–Z']];if(!external&&!tv)options.push(['old','Oldest first'],['short','Shortest first']);
+    sort.hidden=series;if(!series)select(sort,options);
+    if(!series){select(lang,[['','All languages'],['English','English'],['Spanish','Spanish']]);
+      const decades=[...new Set(media().map(byYear))].filter(v=>Number.isInteger(Number(v))&&v>0).sort().reverse();
+      select(decade,[['','All decades'],...decades.map(d=>[d,d+'s'])]);
+    }
+    lang.hidden=!(external&&tv);decade.hidden=tv||external;
+    const seasons=series?[...new Set(media().filter(r=>r.show===showName&&r.season).map(r=>r.season))].sort((a,b)=>a-b):[];
+    select(season,[['','All seasons'],...seasons.map(s=>[String(s),'Season '+s])]);season.hidden=!seasons.length;
+    $('mediaFilters').classList.toggle('hasSeason',series);$('showsBack').hidden=!series;
+    query.placeholder=series?'Find an episode':tv?'Search shows and episodes':'Search movies';
+    query.setAttribute('aria-label',query.placeholder);
+  }
+  function selectSeries(label){
+    if(watching())stop();showName=label;lastQuery=query.value;query.value='';configure();render();
+    if(!compact.matches)navigateTo(list.firstElementChild||query);
+  }
+  function back(){
+    if(watching())stop();const old=showName,format=kind.value,ordering=sort.value;showName='';query.value=lastQuery;
+    configure();kind.value=format;sort.value=ordering;render();
+    const previous=Array.from(list.children).find(n=>n.dataset.series===old);navigateTo(previous||query);
+  }
+  function setFocus(r){
+    focused=r;
+    if(!watching()&&visible&&!external)preview(r);
+    updateRows();
+  }
+  function updateRows(){
+    const r=watching()||focused;
+    for(const b of list.querySelectorAll('[data-id]')){
+      b.setAttribute('aria-current',String(b.dataset.id===r?.id));b.classList.toggle('onAir',b.dataset.id===watching()?.id);
+    }
+  }
+  function start(r){
+    if(!visible||external||!r||!choices.includes(r))return;
+    focused=r;play(r);updateRows();
+    if(compact.matches)$('screen').scrollIntoView({block:'center',behavior:'instant'});
+  }
+  function itemButton(r){
+    const b=el('button','','mediaRow'),label=el('span','','mediaLabel');b.type='button';
+    if(r.items){
+      b.dataset.series=r.label;
+      label.append(el('span',r.label,'mediaName'),el('small',words(r.items[0].genre,`${r.items.length} episode${r.items.length===1?'':'s'}`),'mediaSub'));
+      b.append(label,icon('go'));b.onclick=()=>selectSeries(r.label);
+    }else{
+      b.dataset.id=r.id;if(r.year)b.dataset.year=r.year;
+      const title=showName&&r.name.startsWith(showName)?r.name.slice(showName.length).replace(/^\s*(?:-\s*)?/,'')||r.name:r.name;
+      const display=title.replace(/ \[Silent - no audio\]$/,'');
+      const note=tv?words(!showName&&r.genre,r.stamp&&stamp(r.stamp),duration(r.seconds)):
+        words(!title.includes('('+r.year+')')&&r.year,r.genre,r.silent?'Silent · no audio':r.format==='short'?'Short':'',duration(r.seconds));
+      label.append(el('span',display,'mediaName'),el('small',note,'mediaSub'));b.append(label,icon('play'));
+      b.onclick=()=>start(r);b.onfocus=()=>{if(visible&&!external&&!watching())setFocus(r)};
+    }
+    return b;
+  }
+  const link=(name,url,style)=>{const a=el('a',name,style);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a};
+  function guideItem(r){
+    const li=el('article','','guideItem');li.dataset.day=r.day;
+    const main=link('',r.page,'guideTitle');main.append(el('span',r.name+' ↗','mediaName'),el('small',words(stamp(r.day),aired(r),r.genres.slice(0,2).join(' / '),r.language),'mediaSub'));
+    main.title=tv?'Episode details on TVmaze':'Open listing on Apple TV';li.append(main);
+    const right=el('div','','where');
+    if(tv&&r.section!=='New episodes')right.append(el('small',r.section==='Series premieres'?'Series premiere':'Season premiere'));
+    if(r.official)right.append(link(r.network+' ↗',r.official,'service'));
+    else right.append(el('span',tv?r.network:'Apple TV · store','service'));
+    li.append(right);return li;
+  }
+  function render(){
+    if(!visible)return;
+    const queryTerms=fold(query.value.trim()).split(/\s+/);
+    let data=catalogue().filter(r=>{
+      if(picked&&!(external?r.genres.includes(picked):r.genre===picked))return false;
+      if(showName&&showName!==r.show)return false;
+      if(!season.hidden&&!same(season.value,String(r.season)))return false;
+      if(!decade.hidden&&!same(decade.value,byYear(r)))return false;
+      if(!kind.hidden&&!same(kind.value,external?r.section:r.format==='program'?'latest':r.format))return false;
+      if(!lang.hidden&&!same(lang.value,r.language))return false;
+      const hay=fold([r.name,r.genre,r.show,r.year,r.network,r.language,r.day,r.stamp,r.genres?.join(' '),external&&aired(r)].filter(Boolean).join(' '));
+      return queryTerms.every(s=>hay.includes(s));
+    });
+    const folders=tv&&!showName&&!external&&kind.value!=='latest';
+    if(folders){
+      const all=media();const expanded=new Set(data.map(r=>r.show));data=model.series(all.filter(r=>expanded.has(r.show)));
+      if(sort.value==='new')data.sort((a,b)=>model.recent(b.items)[0].stamp.localeCompare(model.recent(a.items)[0].stamp));
+    }else if(showName){data=model.series(data)[0]?.items||[]}
+    else if(sort.value==='az')data.sort((a,b)=>compare.compare(a.name,b.name));
+    else if(!external){
+      data=model.recent(data);
+      if(sort.value==='short')data.sort((a,b)=>a.seconds-b.seconds);
+      if(sort.value==='old')data.sort((a,b)=>Number(a.year)-Number(b.year));
+    }
+    choices=data;
+    $('mediaHeading').textContent=showName||(tv?'TV Shows':'Movies');
+    const unit=folders||tv&&external?'show':tv?'episode':'movie';
+    $('mediaCount').textContent=data.length.toLocaleString('en-US')+' '+unit+(data.length===1?'':'s');
+    const guideAvailable=!external||!!release;
+    $('mediaEmpty').hidden=data.length>0||!guideAvailable;
+    $('mediaInfo').textContent=external?(release?words('Updated '+stamp(release.asof),picked):''):showName?words('Available episodes',season.value?'Season '+season.value:''):
+      folders?'Choose a show to see its episodes.':tv?'Public programs, ordered by episode date.':words(picked,decade.value&&decade.value+'s');
+    list.replaceChildren(...data.map(external?guideItem:itemButton));list.scrollTop=0;
+    body.classList.toggle('noCatalogVideo',external||folders||!data.length);
+    if(!external){setFocus(folders?null:data[0]||null)}else focused=null;
+  }
+  function stateChanged(state){
+    if(!visible)return;
+    body.classList.toggle('catalogPlaying',state!=='ready');updateRows();
+  }
+  async function readGuide(){
+    const el=$('releaseData');if(el)return model.guides(JSON.parse(el.textContent));
+    const timeout=new AbortController(),timer=setTimeout(()=>timeout.abort(),12000);
+    try{
+      const response=await fetch(new URL('releases.json',$('playlist').href),{cache:'no-store',redirect:'error',credentials:'omit',signal:timeout.signal});
+      if(response.status!==200)throw Error();const raw=await response.text();if(raw.length>2500000)throw Error();return model.guides(JSON.parse(raw));
+    }finally{clearTimeout(timer)}
+  }
+  function settings(){
+    $('externalNote').hidden=!external;$('providerCredit').hidden=!external;
+    const note=tv?'Episode listings, not streams. Select a title for details or a linked provider to watch. A subscription may be required.':'These movies open in the Apple TV store, not this player. Rental or purchase may be required.';
+    $('externalNote').textContent=note;
+    const credit=$('providerCredit');credit.replaceChildren();
+    if(external&&tv)credit.append('US and web schedules · '+ 'Eastern time · ',link('TVmaze','https://www.tvmaze.com/api',''),' · ',link('CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/',''));
+    if(external&&!tv)credit.textContent='U.S. Apple movie charts · Sorted by listed release date, not streaming arrival.';
+    browseFilters();configure();render();
+  }
+  async function switchTo(guide){
+    if(!visible)return;
+    const id=++version;if(watching())stop();external=guide;showName='';picked='';query.value='';lastQuery='';
+    $('available').setAttribute('aria-pressed',String(!guide));$('discover').setAttribute('aria-pressed',String(guide));
+    body.classList.toggle('browsingGuide',guide);$('guideError').hidden=true;menu.scrollTop=0;
+    if(guide&&!release){
+      settings();$('mediaInfo').textContent='Loading release guide…';
+      try{pending??=readGuide();release=await pending}
+      catch{pending=null;if(id===version&&visible){$('guideError').hidden=false;$('mediaInfo').textContent=''}return}
+      if(id!==version||!visible)return;
+    }
+    settings();
+  }
+  function show(key){
+    visible=true;tv=key==='Shows';body.classList.add('catalogOpen');switchTo(false);
+  }
+  function hide(){
+    visible=false;version++;body.classList.remove('catalogOpen','catalogPlaying','browsingGuide','noCatalogVideo');
+  }
+  function refresh(){if(visible)switchTo(external)}
+  function keydown(e){
+    const k=e.key,t=document.activeElement;
+    if(large()||t?.tagName==='VIDEO'){if(k==='Escape'&&large()){e.preventDefault();small()}return}
+    if(t?.tagName==='SELECT')return;
+    if(k==='Escape'){
+      e.preventDefault();if(watching()){stop();return}
+      if(query.value){query.value='';render();query.focus();return}
+      if(showName){back();return}if(picked){selectGenre('');return}
+      if(external){switchTo(false);return}
+      $('folderBar').querySelector('[aria-current=true]')?.focus();return;
+    }
+    const keys=container=>Array.from(container.querySelectorAll('button,a.guideTitle'));
+    const inMenu=menu.contains(t),inRows=list.contains(t);
+    if(t===query){
+      if(['ArrowDown','ArrowUp','Enter'].includes(k)){
+        e.preventDefault();const b=keys(list)[k==='ArrowUp'?keys(list).length-1:0];if(!b)return;
+        if(k==='Enter'&&!external)b.click();else navigateTo(b);
+      }return;
+    }
+    if(k==='/'){e.preventDefault();query.focus();return}
+    if(k===' '&&watching()&&(inRows||!t?.matches('button,a'))){e.preventDefault();if(!e.repeat)toggle();return}
+    if(k.toLowerCase()==='f'&&focused&&!external&&!e.repeat){e.preventDefault();$('full').click();return}
+    if(!inRows&&!inMenu)return;
+    if(k==='ArrowLeft'&&inRows){e.preventDefault();if(showName)back();else if(genre.offsetWidth)genre.focus();else navigateTo(menu.querySelector('[aria-pressed=true]'));return}
+    if(k==='ArrowRight'&&inMenu){e.preventDefault();t.click();navigateTo(keys(list)[0]||query);return}
+    if(!['ArrowDown','ArrowUp','Home','End'].includes(k))return;
+    const buttons=keys(inMenu?menu:list);const i=buttons.indexOf(t);
+    const at=k==='Home'?0:k==='End'?buttons.length-1:i+(k==='ArrowUp'?-1:1);
+    e.preventDefault();if(at<0)query.focus();else if(buttons[at])navigateTo(buttons[at]);
+  }
+  query.oninput=()=>{if(watching())stop();render()};
+  for(const s of [kind,sort,season,lang,decade])s.onchange=()=>{if(watching())stop();render()};
+  genre.onchange=()=>selectGenre(genre.value);
+  $('available').onclick=()=>switchTo(false);$('discover').onclick=()=>switchTo(true);
+  $('retryGuide').onclick=()=>switchTo(true);$('mediaReset').onclick=()=>switchTo(external);$('showsBack').onclick=back;
+  return {show,hide,refresh,keydown,stateChanged};
+}
+</script>
 <script id="model">
 function wepaModel(draft){
   'use strict';
-  const labels={'01':'Countries','03':'Game channels','05':'Live movies & series','06':'Movies','07':'TV shows','08':'News & tech'};
+  const labels={'01':'Countries','03':'Game channels','05':'Live movies & series','06':'Movies','07':'TV shows','08':'News, science & tech'};
   const places={"AF":"Afghanistan","AX":"Aland","AL":"Albania","DZ":"Algeria","AS":"American Samoa","AD":"Andorra","AO":"Angola","AI":"Anguilla","AQ":"Antarctica","AG":"Antigua and Barbuda","AR":"Argentina","AM":"Armenia","AW":"Aruba","AU":"Australia","AT":"Austria","AZ":"Azerbaijan","BS":"Bahamas","BH":"Bahrain","BD":"Bangladesh","BB":"Barbados","BY":"Belarus","BE":"Belgium","BZ":"Belize","BJ":"Benin","BM":"Bermuda","BT":"Bhutan","BO":"Bolivia","BQ":"Bonaire","BA":"Bosnia and Herzegovina","BW":"Botswana","BV":"Bouvet Island","BR":"Brazil","IO":"British Indian Ocean Territory","VG":"British Virgin Islands","BN":"Brunei","BG":"Bulgaria","BF":"Burkina Faso","BI":"Burundi","KH":"Cambodia","CM":"Cameroon","CA":"Canada","CV":"Cape Verde","KY":"Cayman Islands","CF":"Central African Republic","TD":"Chad","CL":"Chile","CN":"China","CX":"Christmas Island","CC":"Cocos (Keeling) Islands","CO":"Colombia","KM":"Comoros","CK":"Cook Islands","CR":"Costa Rica","HR":"Croatia","CU":"Cuba","CW":"Curacao","CY":"Cyprus","CZ":"Czech Republic","CD":"Democratic Republic of the Congo","DK":"Denmark","DJ":"Djibouti","DM":"Dominica","DO":"Dominican Republic","TL":"East Timor","EC":"Ecuador","EG":"Egypt","SV":"El Salvador","GQ":"Equatorial Guinea","ER":"Eritrea","EE":"Estonia","ET":"Ethiopia","FK":"Falkland Islands","FO":"Faroe Islands","FJ":"Fiji","FI":"Finland","FR":"France","GF":"French Guiana","PF":"French Polynesia","TF":"French Southern Territories","GA":"Gabon","GM":"Gambia","GE":"Georgia","DE":"Germany","GH":"Ghana","GI":"Gibraltar","GR":"Greece","GL":"Greenland","GD":"Grenada","GP":"Guadeloupe","GU":"Guam","GT":"Guatemala","GG":"Guernsey","GN":"Guinea","GW":"Guinea-Bissau","GY":"Guyana","HT":"Haiti","HM":"Heard Island and McDonald Islands","HN":"Honduras","HK":"Hong Kong","HU":"Hungary","IS":"Iceland","IN":"India","ID":"Indonesia","IR":"Iran","IQ":"Iraq","IE":"Ireland","IM":"Isle of Man","IL":"Israel","IT":"Italy","CI":"Ivory Coast","JM":"Jamaica","JP":"Japan","JE":"Jersey","JO":"Jordan","KZ":"Kazakhstan","KE":"Kenya","KI":"Kiribati","XK":"Kosovo","KW":"Kuwait","KG":"Kyrgyzstan","LA":"Laos","LV":"Latvia","LB":"Lebanon","LS":"Lesotho","LR":"Liberia","LY":"Libya","LI":"Liechtenstein","LT":"Lithuania","LU":"Luxembourg","MO":"Macao","MG":"Madagascar","MW":"Malawi","MY":"Malaysia","MV":"Maldives","ML":"Mali","MT":"Malta","MH":"Marshall Islands","MQ":"Martinique","MR":"Mauritania","MU":"Mauritius","YT":"Mayotte","MX":"Mexico","FM":"Micronesia","MD":"Moldova","MC":"Monaco","MN":"Mongolia","ME":"Montenegro","MS":"Montserrat","MA":"Morocco","MZ":"Mozambique","MM":"Myanmar","NA":"Namibia","NR":"Nauru","NP":"Nepal","NL":"Netherlands","NC":"New Caledonia","NZ":"New Zealand","NI":"Nicaragua","NE":"Niger","NG":"Nigeria","NU":"Niue","NF":"Norfolk Island","KP":"North Korea","MK":"North Macedonia","MP":"Northern Mariana Islands","NO":"Norway","OM":"Oman","PK":"Pakistan","PW":"Palau","PS":"Palestine","PA":"Panama","PG":"Papua New Guinea","PY":"Paraguay","PE":"Peru","PH":"Philippines","PN":"Pitcairn Islands","PL":"Poland","PT":"Portugal","PR":"Puerto Rico","QA":"Qatar","CG":"Republic of the Congo","RO":"Romania","RU":"Russia","RW":"Rwanda","RE":"Reunion","BL":"Saint Barthélemy","SH":"Saint Helena","KN":"Saint Kitts and Nevis","LC":"Saint Lucia","MF":"Saint Martin","PM":"Saint Pierre and Miquelon","VC":"Saint Vincent and the Grenadines","WS":"Samoa","SM":"San Marino","SA":"Saudi Arabia","SN":"Senegal","RS":"Serbia","SC":"Seychelles","SL":"Sierra Leone","SG":"Singapore","SX":"Sint Maarten","SK":"Slovakia","SI":"Slovenia","SB":"Solomon Islands","SO":"Somalia","ZA":"South Africa","GS":"South Georgia and the South Sandwich Islands","KR":"South Korea","SS":"South Sudan","ES":"Spain","LK":"Sri Lanka","SD":"Sudan","SR":"Suriname","SJ":"Svalbard and Jan Mayen","SZ":"Swaziland","SE":"Sweden","CH":"Switzerland","SY":"Syria","ST":"Sao Tome and Principe","TW":"Taiwan","TJ":"Tajikistan","TZ":"Tanzania","TH":"Thailand","TG":"Togo","TK":"Tokelau","TO":"Tonga","TT":"Trinidad and Tobago","TN":"Tunisia","TR":"Turkiye","TM":"Turkmenistan","TC":"Turks and Caicos Islands","TV":"Tuvalu","UM":"U.S. Minor Outlying Islands","VI":"U.S. Virgin Islands","UG":"Uganda","UA":"Ukraine","AE":"United Arab Emirates","UK":"United Kingdom","US":"United States","UY":"Uruguay","UZ":"Uzbekistan","VU":"Vanuatu","VA":"Vatican City","VE":"Venezuela","VN":"Vietnam","WF":"Wallis and Futuna","EH":"Western Sahara","YE":"Yemen","ZM":"Zambia","ZW":"Zimbabwe"};
   const ports=new Set(["angelistic.live:3785","cloudvideo.servers10.com:8081","eu1.servers10.com:8081","fox.hostlagarto.com:8081","media.slactech.com:1936","media.streambrothers.com:1936","s.emisoras.tv:8081","soportedvb.click:3017","ss2.tvrdomi.com:1936","streaming.grupomediosdelnorte.com:19360","streamrd.cloud:5443","tv3.bitstreaming.net:3540","video.udwn.net:19360","videoserver.tmcreativos.com:19360"]);
   const gameGroups=new Set(["NFL","MLB","NBA","GOLF","NHL","WNBA","Soccer","Racing","Combat","Bowling","Lacrosse","Outdoors","News \u0026 analysis","Mixed events"]);
   const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
   const compare=new Intl.Collator('en',{numeric:true,sensitivity:'base'});
-  const preferred=['DO','CO','US'];
+  const preferred=['DO','CO','US','CL','EC'];
   const aliases={DO:'dr rd dominicana rep dom quisqueya',US:'usa america eeuu ee uu',UK:'gb britain england reino unido',CI:'cote d ivoire'};
   const spanish=new Intl.DisplayNames(['es'],{type:'region'});
   const fail=()=>{throw Error('Choose a complete WEPA playlist with the same sources.')};
@@ -1239,11 +1543,21 @@ function wepaModel(draft){
       const header=lines[i],url=lines[i+1],attrs=Object.fromEntries(Array.from(header.matchAll(/([\w-]+)="([^"]*)"/g),m=>[m[1],m[2]]));
       const id=attrs['tvg-id'],name=attrs['tvg-name'],tag=attrs['group-title']||'',country=attrs['tvg-country']||'';
       const seconds=Number(header.match(/^#EXTINF:(-?\d+) /)?.[1]),live=seconds===-1;
-      const part=live&&gameGroups.has(tag)?'03':live&&placeName(country)===tag?'01':tag.slice(0,2);
+      const region=attrs['x-region']||'';
+      const genre=attrs['tvg-genre']||'', format=attrs['x-format']||'',show=attrs['x-show']||'';
+      const year=attrs['x-year']||'',stamp=attrs['x-date']||'',season=Number(attrs['x-season']||0),episode=Number(attrs['x-episode']||0);
+      const part=live?(gameGroups.has(tag)?'03':placeName(country)===tag?'01':tag.slice(0,2)):(format==='feature'||format==='short'||format==='silent')?'06':format==='episode'?'07':format==='program'?'08':'';
       if(!name||!id||seen.has(id)||!labels[part]||!tag||tag.length>119||!header.endsWith(','+name))fail();
       if(live){
         if(!placeName(country)||!(gameGroups.has(tag)||tag===places[country]||/^05\.0[12] Live (?:movie|series) channels$/.test(tag)))fail();
-      }else if(!(seconds>0&&/^0[678]\.\d{2} [^"\r\n]+ on Demand$/.test(tag)))fail();
+      }else{
+        if(!(seconds>0)||!genre)fail();
+        if(part==='06'){
+          if(attrs['tvg-type']!=='movie'||tag!==`Movies · ${genre}`||!/^\d{4}$/.test(year))fail();
+        }else if(attrs['tvg-type']!=='series'||!show||tag!==`TV Shows · ${genre} · ${show}`||!/^\d{4}-\d{2}-\d{2}$/.test(stamp))fail();
+        if(part==='07'&&(!Number.isInteger(season)||season<1||!Number.isInteger(episode)||episode<1))fail();
+      }
+      if(!genre||genre.length>60)fail();
       const check=url.match(/^https:\/\/((?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,24})(?::(\d{1,5}))?\/([a-zA-Z0-9._~()+%,:/-]+)$/);
       if(!check||!/^[-\w.@]+$/.test(id)||urls.has(url)||url.length>600||!url.endsWith(live?'.m3u8':'.mp4'))fail();
       if(check[2]&&check[2]!=='443'&&(!live||!ports.has(check[1].toLowerCase()+':'+check[2])))fail();
@@ -1252,10 +1566,10 @@ function wepaModel(draft){
       if(part!==active?.part){active={part,name:labels[part],groups:[],items:[]};sections.push(active)}
       if(tag!==group?.tag){
         if(groupNames.has(tag))fail();groupNames.add(tag);
-        const label=tag.replace(/^\d{2}(?:\.\d{2})? /,'').replace(/ on Demand$/,'');
+        const label=live?tag.replace(/^\d{2}(?:\.\d{2})? /,''):part==='06'?genre:show;
         group={tag,label,items:[]};active.groups.push(group);
       }
-      const item={id,name,part,tag,url,seconds,live,silent:tag.includes('Silent films'),country,lang:attrs['tvg-language']||'',label:group.label,header,limited:attrs['x-schedule']==='part-time'};
+      const item={id,name,part,tag,url,seconds,live,silent:format==='silent',country,genre,region,format,show,year,stamp,season,episode,lang:attrs['tvg-language']||'',label:group.label,header,limited:attrs['x-schedule']==='part-time'};
       items.push(item);group.items.push(item);active.items.push(item);
     }
     return {sections,items};
@@ -1267,6 +1581,7 @@ function wepaModel(draft){
   const verified=new Map(base.items.map(row=>[row.id,row]));
   const core=h=>h.replace(/ group-title="[^"]*"/,'');
   function load(source){
+    if(typeof source==='string'&&source.replace(/\r\n/g,'\n')===phone())return base;
     const draft=parse(source),named=new Set();
     if(draft.items.length!==base.items.length||draft.sections.length!==base.sections.length)fail();
     for(const s of draft.sections){
@@ -1283,7 +1598,7 @@ function wepaModel(draft){
     const keys=fold(q.trim()).split(/\s+/);if(!q.trim())return rows;
     return rows.filter(r=>{
       const source=verified.get(r.id);
-      const hay=fold([r.name,r.label,r.lang,r.country,placeName(r.country),labels[source.part],source.label,r.live?'live':'on demand'].join(' '));
+      const hay=fold([r.name,r.label,r.lang,r.country,r.genre,r.region,r.show,r.year,r.stamp,placeName(r.country),labels[source.part],source.label,r.live?'live':'on demand'].join(' '));
       return keys.every(k=>hay.includes(k));
     });
   }
@@ -1311,7 +1626,7 @@ function wepaModel(draft){
     }
     const result=[...byCode.values()];
     for(const c of result)c.items.sort((a,b)=>compare.compare(a.name,b.name));
-    const rank=c=>!c.items.length?4:preferred.includes(c.code)?preferred.indexOf(c.code):3;
+    const rank=c=>!c.items.length?preferred.length+1:preferred.includes(c.code)?preferred.indexOf(c.code):preferred.length;
     return result.sort((a,b)=>rank(a)-rank(b)||compare.compare(a.name,b.name));
   }
   function findCountries(rows,q){
@@ -1322,15 +1637,81 @@ function wepaModel(draft){
     if(exact.length)return exact;
     return rows.filter(c=>key.split(/\s+/).every(x=>c.terms.includes(x)));
   }
-  return {list:()=>base,load,search,countries,findCountries};
+  // The mobile edition keeps a single country group while surfacing categories in the display names.
+  function phone(){
+    const output=['#EXTM3U'];
+    for(const row of base.items){
+      let line=row.header;
+      if(row.part==='01'&&row.genre){
+        const caption=row.genre+' · '+row.name;
+        line=line.slice(0,-row.name.length).replace(`tvg-name="${row.name}"`,()=>`tvg-name="${caption}"`)+caption;
+      }
+      output.push(line,row.url);
+    }
+    return output.join('\n')+'\n';
+  }
+  // A separate country file uses flat genre groups for apps without nested navigation.
+  function regional(country){
+    if(!country?.items?.length||country.items.some(r=>!r.live||r.country!==country.code||!r.genre))throw Error('Choose a country with live TV');
+    const lines=['#EXTM3U'];
+    for(const section of topics(country.items)){
+      for(const row of section.items){
+        lines.push(row.header.replace(/ group-title="[^"]*"/,()=>` group-title="${section.label}"`),row.url);
+      }
+    }
+    return lines.join('\n')+'\n';
+  }
+  function byField(items,field){
+    const sets=new Map();
+    for(const row of items){const name=row[field];if(!name)continue;if(!sets.has(name))sets.set(name,[]);sets.get(name).push(row)}
+    return Array.from(sets,([label,items])=>({label,items})).sort((a,b)=>compare.compare(a.label,b.label));
+  }
+  function topics(rows){
+    const priority=["Local news","National news","Other news","News","Weather","Business","Sports","General","Movies \u0026 series","Entertainment","Kids \u0026 family","Music","Science \u0026 nature","Lifestyle \u0026 travel","Culture","Education","Community","Government","Faith","Other"];
+    const rank=s=>{const n=priority.indexOf(s.label);return n<0?priority.length:n};
+    const out=byField(rows,'genre');if(rows[0]?.live)out.sort((a,b)=>rank(a)-rank(b));return out;
+  }
+  function recent(rows){return [...rows].sort((a,b)=>compare.compare(b.stamp||b.year,a.stamp||a.year)||compare.compare(a.name,b.name))}
+  function series(rows){
+    const sets=byField(rows,'show');
+    for(const s of sets){
+      if(s.items[0].format==='episode')s.items.sort((a,b)=>a.season-b.season||a.episode-b.episode);
+      else s.items=recent(s.items);
+    }
+    return sets;
+  }
+  function guides(obj){
+    const okDay=d=>typeof d==='string'&&/^20\d\d-\d\d-\d\d$/.test(d)&&Number.isFinite(Date.parse(d))&&new Date(d).toISOString().slice(0,10)===d;
+    if(!obj||!okDay(obj.asof)||![obj.shows,obj.movies].every(z=>Array.isArray(z)&&z.length<=5000))throw Error('Invalid release data');
+    const officialSites=new Set(["abc.com","abc.go.com","abcnews.go.com","adultswim.com","aetv.com","amc.com","amcplus.com","apnews.com","bravotv.com","cartoonnetwork.com","cbs.com","discovery.com","disney.com","disneyplus.com","espn.com","foodnetwork.com","fox.com","fxnetworks.com","hallmarkchannel.com","hbo.com","hbomax.com","history.com","hulu.com","max.com","natgeotv.com","nbc.com","netflix.com","nick.com","paramountplus.com","pbs.org","peacocktv.com","play.max.com","primevideo.com","showtime.com","starz.com","telemundo.com","thecw.com","tlc.com","tubitv.com","tv.apple.com","univision.com","vix.com"]);
+    const valid=s=>typeof s==='string'&&s.length<=156&&s.trim().length>0;
+    const safeOfficial=link=>{
+      if(typeof link!=='string'||link.length>700)return '';
+      const m=link.match(/^https:\/\/(?:www\.)?([A-Za-z0-9.-]+)(\/[A-Za-z0-9./_~-]*)?$/);
+      return m&&officialSites.has(m[1])&&!link.includes('..')?link:'';
+    };
+    function read(rows,tv){
+      const output=[];const seen=new Set();
+      for(const r of rows){
+        if(!r||!okDay(r.day)||r.day>obj.asof||!valid(r.name)||!Array.isArray(r.genres)||!r.genres.length||!r.genres.every(valid)||typeof r.page!=='string'||r.page.length>740||seen.has(r.page))continue;
+        if(tv){
+          if(!/^https:\/\/www\.tvmaze\.com\/episodes\/\d+\/[A-Za-z0-9_-]+$/.test(r.page)||!valid(r.network)||!['English','Spanish'].includes(r.language)||![r.season,r.number].every(x=>Number.isInteger(x)&&x>0&&x<9999))continue;
+        }else if(!/^https:\/\/itunes\.apple\.com\/us\/movie\/[A-Za-z0-9%_-]+\/id\d+(?:\?uo=2)?$/.test(r.page))continue;
+        seen.add(r.page);
+        output.push({name:r.name,day:r.day,genres:r.genres.slice(0,5),page:r.page,network:tv?r.network:'Apple TV',language:tv?r.language:'',official:tv?safeOfficial(r.official):'',section:tv&&['Series premieres','Season premieres','New episodes'].includes(r.section)?r.section:'',number:tv?r.number:null,season:tv?r.season:null});
+      }
+      return output.sort((a,b)=>b.day.localeCompare(a.day)||compare.compare(a.name,b.name));
+    }
+    return {asof:obj.asof,movies:read(obj.movies,false),shows:read(obj.shows,true)};
+  }
+  return {list:()=>base,load,search,countries,findCountries,topics,recent,series,guides,phone,regional};
 }
 </script>
 <script id="player">
 (()=>{
 'use strict';
 const $=id=>document.getElementById(id);
-const genres=JSON.parse($('genres').textContent);
-const providers={ia:'Internet Archive',blender:'Blender Foundation',twit:'TWiT.tv',dn:'Democracy Now!'};
+const providers={nasa:'NASA',ia:'Internet Archive',blender:'Blender Foundation',twit:'TWiT.tv',dn:'Democracy Now!'};
 $('tips').onclick=()=>$('help').showModal();
 $('close').onclick=()=>$('help').close();
 $('copy').onclick=async()=>{
@@ -1379,10 +1760,10 @@ const duration=s=>{const m=Math.max(1,Math.round(s/60));return m<60?m+' min':Mat
 const icon=kind=>{const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg'),p=document.createElementNS(ns,'path');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');p.setAttribute('d',kind==='pause'?'M5 3h5v18H5zM14 3h5v18h-5z':kind==='go'?'M9 5l7 7-7 7':'M5 3v18l16-9z');svg.append(p);return svg};
 const compact=matchMedia('(max-width:925px)');let view=model.list(),section,group=null,active=null,rows=[],position=0,watching=null,media=null,session=null,timer=0,revision=0;
 const shelves=()=>view.sections.filter(s=>s.part!=='01'), sectionAt=()=>shelves().indexOf(section), inSearch=()=>$('search').value.trim()!=='';
-let teams=null,localChannels=null;
+let teams=null,localChannels=null,shelf=null;
 function setState(state,info){
  $('screen').dataset.state=state;$('status').textContent=info;
- localChannels?.stateChanged(state);
+ localChannels?.stateChanged(state);shelf?.stateChanged(state);
  teams?.setPlaying(state==='playing');
  $('loading').hidden=state!=='loading';$('problem').hidden=state!=='failed';$('play').hidden=state!=='ready';
  $('stop').hidden=state==='ready';$('playNow').disabled=state==='loading'||!active;
@@ -1393,8 +1774,8 @@ function preview(row){
  active=row;const r=watching||row;
  if(!r){$('title').textContent='Choose a title';$('byline').textContent='Browse a section or search the playlist.';$('meta').textContent='WEPA';$('play').disabled=true;$('playNow').disabled=true;$('full').disabled=true;return}
  $('title').textContent=r.name;$('play').disabled=false;$('play').setAttribute('aria-label','Play '+r.name);$('posterText').textContent=r.live?'Play live TV':'Play on demand';
- $('meta').textContent=words(r.live?'Live TV':'On demand',r.label);
- const extra=r.live?words(r.lang,r.country):words(duration(r.seconds),r.silent?'Silent film · no audio':null,genres[r.id],providers[r.id.split('.')[0]]);
+ $('meta').textContent=words(r.live?'Live TV':'On demand',r.live?r.label:r.show||'Movies');
+ const extra=r.live?words(r.lang,r.country):words(duration(r.seconds),r.silent?'Silent film · no audio':null,r.genre,r.stamp||r.year,providers[r.id.split('.')[0]]);
  $('byline').textContent=extra||'Public stream';
  if(!watching){$('detail').textContent=r.live?(r.limited?'Part-time':'Live stream'):duration(r.seconds);setState('ready','Ready to play')}
 }
@@ -1502,7 +1883,7 @@ function setup(){
  const count=view.items.filter(r=>r.live).length;
  $('totals').textContent=`${number(view.items.length)} entries in ${view.sections.flatMap(s=>s.groups).length} groups · ${count} live channels and ${view.items.length-count} on-demand titles.`;
  viewSection(shelves().find(s=>s.part==='06')||shelves()[0]);
- localChannels?.update();
+ localChannels?.update();shelf?.refresh();
  const samples=[['Canal4RD.do@SD','Canal 4 RD'],['RedPlus.co@SD','Red+'],['30AGolfKingdom.us@SD','Golf'],['ia.HisGirlFriday1940_201505','His Girl Friday'],['ia.SherlockHolmes1954.s01e02','Sherlock Holmes']];
  $('try').replaceChildren(...samples.filter(([id])=>view.items.some(x=>x.id===id)).map(([id,title])=>{const b=el('button',title);b.onclick=()=>quick(id);return b}));
 }
@@ -1547,7 +1928,8 @@ window.addEventListener('keydown',e=>{
 });
 window.addEventListener('pagehide',()=>{if(watching)stop()});setup();
 localChannels=countryDesk({$,el,icon,model,fullPlaylist,channels:()=>view.items,preview,watching:()=>watching,play:r=>start(r),stop,toggle,large,small,navigateTo});
-teams=leagueDesk({$,el,icon,channels:()=>view.items,play:r=>start(r),stop:()=>{if(watching||media)stop()},library:()=>render(),large,localChannels});
+shelf=browseDesk({$,el,icon,model,channels:()=>view.items,preview,watching:()=>watching,play:r=>start(r),stop,toggle,large,small,navigateTo,duration});
+teams=leagueDesk({$,el,icon,channels:()=>view.items,play:r=>start(r),stop:()=>{if(watching||media)stop()},library:()=>render(),large,localChannels,shelf});
 }
 loadPlaylist();
 })();
