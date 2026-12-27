@@ -1,12 +1,12 @@
 # WEPA
 
-Choose **Live TV → country → category**. A country opens on **All channels**. On small screens use the menu above the list to switch from local news to national news, weather, sports, entertainment or another available category. Pick **Movies** or **TV Shows** for on-demand browsing. The league folders open teams; **Library** searches across everything.
+**Already using WEPA in Lit IPTV?** Refresh your existing playlist. The URL hasn't changed. Search all live channels for `WUSA9` or `WJLA` to check for the expanded lineup.
 
-This is a preview branch. The import link targets the published `main` branch, not this preview. Use `python localtv.py` from the project and open the printed address to test the checked-in files. The standalone preview also works directly in Chrome; only the PC launcher checks live team listings.
+**In the WEPA PC player**, choose **Live TV → country → category**. Each country opens on **All channels**. Pick **Movies** or **TV Shows** for on-demand browsing. The league folders open teams; **Library** searches across everything.
 
 [Recent series](WATCH.md) · [Recent movies](CINEMA.md) · [Find a team](TEAMS.md) · [Three-day game board](GAMES.md) · [Browse the channel guide](GUIDE.md) · [Refresh status](https://github.com/pimentelaj/canal-mix/actions/workflows/refresh.yml)
 
-**One playlist for live television, sports and on-demand viewing.** The stable link is for the public playlist; an unpublished layout won't appear there yet:
+**One playlist for live television, sports and on-demand viewing.** Use this URL for a new import:
 
 ```text
 https://raw.githubusercontent.com/pimentelaj/canal-mix/main/tv.m3u
@@ -26,8 +26,8 @@ https://raw.githubusercontent.com/pimentelaj/canal-mix/main/tv.m3u
 - **Station sites** opens a separate directory. It lists external broadcaster websites, not guaranteed live players. Countries without an eligible feed are marked **Web** below the live list. Links aren't opened until selected and never enter a playlist. This directory is based on public station metadata, not a review of every website.[9]
 - **Save country M3U** includes every channel from that country even if a search is active. Under **Playlist & guides**, select **Save live TV by country** for one group per live origin, or **Save full M3U** for the complete catalog with specialist groups. File exports are snapshots, not auto-updating URLs.
 - **By category ↓** saves the selected country as a dedicated M3U with one group for each subject. It includes every live channel from that origin, including the specialist groups. Changing the state, category, or search does not shorten the file. All news is a combined filter, not a second copy of a channel.
-- **Phone or tablet:** choose **Save phone M3U** for one complete file ([phone.m3u](phone.m3u)) that uses searchable topic labels such as `Local news · CBS News Boston` inside each country. Full and phone versions have identical stream IDs and URLs. Pick one, not both. A saved file is a snapshot; the published URL is a different source until this branch is released.
-- Lit uses playlist categories and has a Favorites filter.[1][10][11] Its menus need not reproduce the browser’s nested folders. If a count is low, check the selected source, turn off Favorites, clear any search, then look for a distinctive station such as `Antena 7` in all live channels. The older `01 Dominican Republic` group is not this preview. Do not delete your account to update a playlist.
+- **Phone or tablet:** choose **Save phone M3U** for one complete file ([phone.m3u](phone.m3u)) that uses searchable topic labels such as `Local news · CBS News Boston` inside each country. Full and phone versions have identical stream IDs and URLs. Pick one, not both. A downloaded file is a snapshot; refresh the URL above for updates.
+- Lit uses playlist categories and has a Favorites filter.[1][10][11] Its menus need not reproduce the browser’s nested folders. If a count is low, check the selected source, turn off Favorites and clear any search. The **United States** group excludes U.S. stations filed under sports, live movies or live series. Search all channels to find those stations. Do not delete your account to update a playlist.
 
 | Full M3U groups | What to look for |
 |---|---|
@@ -75,7 +75,7 @@ Edit the inputs, **not** `tv.m3u`, `phone.m3u`, `releases.json`, `recent.json`, 
 
 ### Browser playback
 
-The candidate page in [`docs/`](docs/) loads `tv.m3u` from the raw URL above and the optional `websites.json` directory and `releases.json` listings from the same branch. For this branch to run on GitHub Pages the player and its inputs must be deployed together. Live streams go straight to their providers. **Load order** accepts only a rearranged copy of the current catalog, not a different set of sources.
+The browser player in [`docs/`](docs/) loads `tv.m3u` from the raw URL above and the optional `websites.json` directory and `releases.json` listings from the same branch. The local launcher uses the files on your PC instead. Live streams go straight to their providers. **Load order** accepts only a rearranged copy of the current catalog, not a different set of sources.
 
 Streams play directly from their sources. Some work in a TV app but not a web browser. The player includes the light build of [hls.js 1.7.5](https://github.com/video-dev/hls.js/tree/v1.7.5), with its notices and Apache 2.0 license in **Playlist & guides**. See the [channel guide](GUIDE.md) for individual credits.
 
