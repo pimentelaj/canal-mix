@@ -125,6 +125,49 @@ class Releases(unittest.TestCase):
         with self.assertRaises(ValueError):
             watch.cinema([], ASOF)
 
+    def test_store_refresh_cannot_turn_a_restoration_into_a_new_film(self):
+        import watch
+
+        recent, period, restored, legacy, old_id, edition, old_title, numbered, boundary = movie_chart(9)[
+            "feed"
+        ]["entry"]
+        period["summary"] = {"label": "The story takes place in 1971 in Texas."}
+        restored["summary"] = {"label": "The 1971 masterpiece returns in a new 4K restoration."}
+        restored["rights"] = {"label": "© 2027 Distributor"}
+        legacy["rights"] = {"label": "© 1998 Studio. Edition © 2026"}
+        old_id["id"] = {
+            "label": "https://itunes.apple.com/us/movie/ken-russells-the-devils/id6836892243?uo=2",
+            "attributes": {"im:id": "6836892243"},
+        }
+        edition["im:name"] = {"label": "Example: 40th Anniversary Edition"}
+        old_title["im:name"] = {"label": "Archive film (1999)"}
+        numbered["im:name"] = {"label": "A Biography: Life in 1984"}
+        boundary["rights"] = {"label": "Original © 2000 Studio"}
+        shown = watch.film_rows(
+            [recent, period, restored, legacy, old_id, edition, old_title, numbered, boundary], ASOF
+        )
+        self.assertEqual(
+            {item[3] for item in shown},
+            {m["id"]["label"] for m in [recent, period, numbered, boundary]},
+        )
+
+    def test_pre_2000_evidence_excludes_the_same_store_id_in_either_order(self):
+        import watch
+
+        edition, period = movie_chart(2)["feed"]["entry"]
+        period["summary"] = {"label": "The story takes place in 1998."}
+        for day, rights in (
+            ("1998-11-26", "© 1998 Studio"),
+            ("1998-11-26", ""),
+            ("2025-11-26", "© 1998 Studio"),
+        ):
+            older = edition | {"im:releaseDate": {"label": day}, "rights": {"label": rights}}
+            for older_first in (True, False):
+                with self.subTest(day=day, rights=rights, older_first=older_first):
+                    pair = (older, edition) if older_first else (edition, older)
+                    shown = watch.film_rows([*pair, period], ASOF)
+                    self.assertEqual([row[3] for row in shown], [period["id"]["label"]])
+
     def test_build_from_separate_sources_and_keep_both_outputs_on_error(self):
         import tempfile
 

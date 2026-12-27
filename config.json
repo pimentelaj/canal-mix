@@ -2,21 +2,21 @@
   "minimum": {
     "countries": 125,
     "live": 1320,
-    "sports": 22,
-    "on_demand": 367,
+    "sports": 28,
+    "on_demand": 155,
     "Dominican Republic": 101,
     "Colombia": 32,
     "United States": 330,
     "05.01 Live movie channels": 10,
     "05.02 Live series channels": 12,
-    "features": 222,
+    "features": 46,
     "classic_shows": 24,
     "us_local_news": 90,
     "us_news_areas": 29,
     "Ecuador": 12,
     "Chile": 50,
-    "short_films": 72,
-    "silent_films": 48
+    "short_films": 12,
+    "public_programs": 30
   },
   "input_minimum": {
     "countries": 220,
@@ -104,5 +104,6 @@
   ],
   "world": true,
   "web_minimum": 175,
-  "organized": true
+  "organized": true,
+  "modern": true
 }

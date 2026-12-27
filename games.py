@@ -66,6 +66,14 @@ LEAGUES = {
     "Colombia": "soccer/col.1",
     "Serie A": "soccer/ita.1",
     "Championship": "soccer/eng.2",
+    "Chile": "soccer/chi.1",
+    "Ecuador": "soccer/ecu.1",
+    "NWSL": "soccer/usa.nwsl",
+    "Bundesliga": "soccer/ger.1",
+    "Ligue 1": "soccer/fra.1",
+    "Argentina": "soccer/arg.1",
+    "Brazil": "soccer/bra.1",
+    "Portugal": "soccer/por.1",
 }
 
 

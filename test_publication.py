@@ -44,6 +44,16 @@ class PublicationTests(unittest.TestCase):
         for f in ("catalog.py", "catalog.json", "test_catalog.py", "test_library.cjs"):
             self.assertIn("      - " + f + "\n", job)
         self.assertIn("node --test test_library.cjs", job)
+        for name in ["film-reviews.json", "films.json", "modern.py", "test_next.cjs", "test_modern.py"]:
+            self.assertIn("      - " + name + "\n", job)
+        self.assertIn("node --test test_next.cjs", job)
+        # The first tests cover the checked-out snapshot; validate the generated one before publishing too.
+        rebuilt = job.index("python3 -B mix.py")
+        publishing = job.index("git add -- ")
+        checks = job[rebuilt:publishing]
+        self.assertIn("\n        run: python3 -B -m unittest -v test_modern\n", checks)
+        for suite in ("test_teams.cjs", "test_library.cjs", "test_next.cjs"):
+            self.assertIn(suite, checks, suite)
         for command in ["git add -- ", "commit -m 'Refresh WEPA listings' -- "]:
             args = next(line for line in job.splitlines() if command in line).split()
             for f in (

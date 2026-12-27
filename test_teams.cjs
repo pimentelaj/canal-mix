@@ -106,10 +106,10 @@ test('Full league roster and clean M3U menu are readable without creating fake g
   const input=fs.readFileSync(path.join(__dirname,'tv.m3u'),'utf8');
   const prog=page.match(/<script id="model">([\s\S]*?)<\/script>/)[1];
   const model=vm.runInNewContext(`${prog}\nwepaModel(input)`,{input});
-  const catalog=model.list();assert.equal(catalog.items.length,input.trimEnd().split('\n').slice(1).length/2);
-  const group=catalog.sections.find(s=>s.part==='03');assert.notEqual(group.name,'Sports');
-  if(input.includes('group-title="GOLF"'))assert(group.groups.some(g=>g.tag==='GOLF'));
-  assert(group.groups.every(g=>!g.tag.includes('Sports - ')));
+  const catalog=model.list();assert.equal(catalog.items.length,input.split('\n').filter(s=>s.startsWith('#EXTINF:')&&!s.includes(' x-wepa-ref=')).length);
+  const group=catalog.sections.find(s=>s.part==='03');assert.equal(group.name,'Sports');
+  assert(group.groups.some(g=>g.tag==='Sports · GOLF'&&g.label==='GOLF'));
+  assert(group.groups.every(g=>g.tag==='Sports · '+g.label));
   assert.equal(model.load(input).items.length,catalog.items.length);
   assert.throws(()=>model.load(input.replace(catalog.items[0].url, 'https://media.example.org/other.m3u8')));
 });

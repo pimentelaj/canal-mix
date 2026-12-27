@@ -1,6 +1,6 @@
 # WEPA · Recent series
 
-**185 shows · 2026-12-13 to 2026-12-26 · Eastern time**
+**180 shows · 2026-12-14 to 2026-12-27 · Eastern time**
 
 [Recent films](CINEMA.md) · [Playable in Lit](GUIDE.md) · [Setup](README.md)
 
@@ -40,13 +40,10 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-21 | [Anne Rice's Mayfair Witches](https://www.tvmaze.com/episodes/3785185/anne-rices-mayfair-witches-3x01-witch-city) | S03E01 | [AMC+](https://www.amc.com/shows/anne-rice-s-mayfair-witches--1059404) | Scripted · English |
 | 2026-12-21 | [Here Come the Irish](https://www.tvmaze.com/episodes/3866070/here-come-the-irish-3x02-trust-beyond-knowing) | S03E02 | [Peacock](https://www.peacocktv.com/watch-online/tv/here-come-the-irish/5149715014807649112) | Documentary · English |
 | 2026-12-21 | [Untold](https://www.tvmaze.com/episodes/3823372/untold-8x01-one-giant-upset) | S08E01 | [Netflix](https://www.netflix.com/untoldcollection) | Documentary · English |
-| 2026-12-20 | [Late Night Law](https://www.tvmaze.com/episodes/3811775/late-night-law-4x04-driver-disappears) | S04E04 | A&amp;E | Reality · English |
-| 2026-12-20 | [Martin Scorsese Presents: The Saints](https://www.tvmaze.com/episodes/3856434/martin-scorsese-presents-the-saints-3x02-paul) | S03E02 | Fox Nation | Documentary · English |
 | 2026-12-19 | [Chibiverse](https://www.tvmaze.com/episodes/3871166/chibiverse-5x01-the-doof-that-ruined-christmas) | S05E01 | Disney Channel | Animation · English |
 | 2026-12-18 | [Hollywood Christmas Parade](https://www.tvmaze.com/episodes/3797474/hollywood-christmas-parade-2026-12-18-the-94th-annual-hollywood-christmas-parade) | S2026E01 | The CW | Reality · English |
 | 2026-12-17 | [iHeartRadio Jingle Ball](https://www.tvmaze.com/episodes/3797472/iheartradio-jingle-ball-2026-12-17-iheartradio-jingle-ball-2026) | S2026E01 | ABC | Variety · English |
 | 2026-12-14 | [CoComelon Lane](https://www.tvmaze.com/episodes/3866110/cocomelon-lane-8x09-babysitter-jj) | S08E09 | [Netflix](https://www.netflix.com/title/81423472) | Animation · English |
-| 2026-12-13 | [White House Christmas](https://www.tvmaze.com/episodes/3823917/white-house-christmas-2026-12-13-white-house-christmas-2026) | S2026E01 | HGTV | Reality · English |
 
 ## New episodes
 
@@ -122,6 +119,7 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-21 | [Tom Scott: England](https://www.tvmaze.com/episodes/3863014/tom-scott-england-1x40-in-20-years-these-forts-might-be-a-tourist-attraction) | S01E40 | Nebula | Documentary · English |
 | 2026-12-20 | [Oobah: Scams for a Better Tomorrow](https://www.tvmaze.com/episodes/3840438/oobah-scams-for-a-better-tomorrow-1x05-royalty) | S01E05 | [HBO](https://www.hbomax.com/show/0e421961-d020-419c-9385-8842f3e4413c) | Documentary · English |
 | 2026-12-20 | [Catfish Murders](https://www.tvmaze.com/episodes/3855711/catfish-murders-1x10-the-girl-at-the-end-of-the-road) | S01E10 | Oxygen True Crime | Documentary · English |
+| 2026-12-20 | [Late Night Law](https://www.tvmaze.com/episodes/3811775/late-night-law-4x04-driver-disappears) | S04E04 | A&amp;E | Reality · English |
 | 2026-12-20 | [Sister Wives](https://www.tvmaze.com/episodes/3829155/sister-wives-21x12-am-i-too-old-to-have-a-boyfriend) | S21E12 | TLC | Reality · English |
 | 2026-12-20 | [The Institute](https://www.tvmaze.com/episodes/3793972/the-institute-2x08-the-other-side) | S02E08 | MGM+ | Scripted · English |
 | 2026-12-20 | [Grimsburg](https://www.tvmaze.com/episodes/3829139/grimsburg-3x12-maternal-affairs) | S03E12 | [FOX](https://www.fox.com/grimsburg/) | Animation · English |
@@ -136,6 +134,7 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-20 | [It's a Wonderful Lifetime](https://www.tvmaze.com/episodes/3860744/its-a-wonderful-lifetime-2026-12-20-christmas-at-mistletoe-hall) | S2026E11 | Lifetime | Scripted · English |
 | 2026-12-20 | [The Real Housewives of Potomac](https://www.tvmaze.com/episodes/3837829/the-real-housewives-of-potomac-11x11-glitch-please) | S11E11 | Bravo | Reality · English |
 | 2026-12-20 | [The Simpsons](https://www.tvmaze.com/episodes/3843184/the-simpsons-38x12-the-offendables) | S38E12 | FOX | Animation · English |
+| 2026-12-20 | [Martin Scorsese Presents: The Saints](https://www.tvmaze.com/episodes/3856434/martin-scorsese-presents-the-saints-3x02-paul) | S03E02 | Fox Nation | Documentary · English |
 | 2026-12-20 | [Death Battle!](https://www.tvmaze.com/episodes/3833167/death-battle-2026-12-20-doctor-doom-vs-vecna) | S2026E12 | YouTube | Animation · English |
 | 2026-12-20 | [Open House Chicago](https://www.tvmaze.com/episodes/3867737/open-house-chicago-3x20-a-very-open-house-chicago-christmas) | S03E20 | YouTube | Reality · English |
 | 2026-12-20 | [Fashion Forward](https://www.tvmaze.com/episodes/3839643/fashion-forward-4x79-episode-79) | S04E79 | Ovation | Reality · English |
@@ -205,10 +204,6 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-14 | [The Voice](https://www.tvmaze.com/episodes/3701137/the-voice-30x17-live-finale-top-5) | S30E17 | NBC | Reality · English |
 | 2026-12-14 | [FBI](https://www.tvmaze.com/episodes/3797494/fbi-9x10-albatross) | S09E10 | [CBS](https://www.cbs.com/shows/fbi/) | Scripted · English |
 | 2026-12-14 | [Art Detectives](https://www.tvmaze.com/episodes/3810387/art-detectives-2x02-the-greater-good-part-two) | S02E02 | Acorn TV | Scripted · English |
-| 2026-12-13 | [Tournament of Champions: All-Star Christmas](https://www.tvmaze.com/episodes/3806171/tournament-of-champions-all-star-christmas-2x06-a-new-team-is-crowned-a-christmas-champion) | S02E06 | Food Network | Reality · English |
-| 2026-12-13 | [America's Funniest Home Videos](https://www.tvmaze.com/episodes/3852865/americas-funniest-home-videos-37x11-ding-dongs-slippery-slopes-and-youre-an-animal) | S37E11 | [ABC](https://abc.com/shows/americas-funniest-home-videos) | Reality · English |
-| 2026-12-13 | [1st Look](https://www.tvmaze.com/episodes/3861782/1st-look-18x03-destination-rhode-island) | S18E03 | [NBC](https://www.nbc.com/1st-look) | Reality · English |
-| 2026-12-13 | [Amazing Facts with Doug Batchelor](https://www.tvmaze.com/episodes/3869099/amazing-facts-with-doug-batchelor-2026-12-12-the-final-beast-of-revelation-pt-2) | S2026E22 | TBN | Reality · English |
 
 ---
 

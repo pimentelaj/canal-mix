@@ -26,16 +26,16 @@ test('Every country can be explored by topic without losing a channel or manufac
 test('Each film has a genre; shows are grouped by series and use actual season numbers or program dates',()=>{
  const m=model(),all=m.list().items;
  const films=all.filter(r=>r.part==='06'),tv=all.filter(r=>['07','08'].includes(r.part));
- assert(films.length>300&&tv.length>=60);assert(films.every(r=>r.genre&&r.year&&r.tag==='Movies · '+r.genre));
- assert(films.some(r=>r.silent&&r.name.includes('Silent - no audio')));
- assert(m.topics(films).length>=6);assert(m.topics(tv).length>=3);assert(tv.every(r=>r.show&&r.stamp));
+ assert(films.length>=14&&tv.length>=60);assert(films.every(r=>r.genre&&Number(r.year)>=2000&&r.tag==='Movies · '+(r.format==='short'?'Shorts · ':'')+r.genre));
+ assert(films.some(r=>r.format==='feature'&&r.seconds>=2400));assert(films.some(r=>r.format==='short'));
+ assert(m.topics(films).length>=2);assert(m.topics(tv).length>=3);assert(tv.every(r=>r.show&&r.stamp));
  const series=m.series(tv);assert.equal(series.reduce((n,s)=>n+s.items.length,0),tv.length);
  for(const s of series)assert(s.items.every(r=>r.show===s.label&&!r.live));
  const holmes=series.find(s=>s.label==='Sherlock Holmes (1954)');assert(holmes);assert.equal(holmes.items[0].season,1);assert.equal(holmes.items[0].episode,1);
  assert(holmes.items.every(r=>r.name.includes(`S01E${String(r.episode).padStart(2,'0')}`)));
  const latest=m.recent(tv);assert(latest[0].stamp>=latest.at(-1).stamp);assert(latest.every((r,i)=>!i||latest[i-1].stamp>=r.stamp));
  const tech=tv.filter(r=>r.genre==='Technology');assert(tech.every(r=>!r.season));
- assert(m.search(films,'Comedy').some(r=>r.genre==='Comedy'));
+ assert(m.search(films,'Animation').some(r=>r.genre==='Animation'));
 });
 test('Release discovery never introduces player sources; unsafe or future links are not offered',()=>{
  const m=model();const data=JSON.parse(text('releases.json'));

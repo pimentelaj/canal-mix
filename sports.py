@@ -33,6 +33,9 @@ SPORT = {
     "TVSBowlingNetwork.us": "Bowling",
     "LacrosseTV.us": "Lacrosse",
     "CBSSportsHQ.us": "News & analysis",
+    "VSiN.us": "News & analysis",
+    "WomensSportsNetwork.us": "Mixed events",
+    "AHSAATVNetwork.us": "Mixed events",
     "SportsLineLive.us": "News & analysis",
     "RealitateaSportiva.ro": "News & analysis",
 }

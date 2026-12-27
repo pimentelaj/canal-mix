@@ -57,4 +57,8 @@ class PcTests(unittest.TestCase):
             (root / "tv.m3u").read_text(encoding="utf-8").count("#EXTINF:")
             + (root / "docs/index.html").read_text(encoding="utf-8").count("#EXTINF:"),
         )
-        self.assertEqual(len(localtv.Listings(html.encode()).roster), 12)
+        roster = localtv.Listings(html.encode()).roster
+        self.assertGreaterEqual(len(roster), 20)
+        self.assertIn("soccer/chi.1", roster)
+        self.assertIn("soccer/ecu.1", roster)
+        self.assertGreaterEqual(sum(map(len, roster.values())), 443)

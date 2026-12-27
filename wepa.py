@@ -34,8 +34,16 @@ FIRST = (FIXED["DO"], FIXED["CO"], FIXED["US"], "Chile", "Ecuador")
 
 
 def group_order(name):
+    if name.startswith("Sports · "):
+        return 2, sports.ORDER.index(name.removeprefix("Sports · "))
+    if " · " in name and not name.startswith(("Movies · ", "TV Shows · ")):
+        origin, topic = name.split(" · ", 1)
+        rank = catalog.TOPICS.index(topic)
+        if origin in FIRST:
+            return 0, (FIRST.index(origin), rank)
+        return 1, (unicodedata.normalize("NFKD", origin).casefold(), rank)
     if name in FIRST:
-        return 0, FIRST.index(name)
+        return 0, (FIRST.index(name), 0)
     if name in sports.ORDER:
         return 2, sports.ORDER.index(name)
     if name.startswith("Movies · "):
@@ -44,7 +52,7 @@ def group_order(name):
         return (6 if name.split(" · ")[1] in catalog.PROGRAMS else 5), name.casefold()
     if re.match(r"^0[5-8]\.", name):
         return 3, name
-    return 1, unicodedata.normalize("NFKD", name).casefold()
+    return 1, (unicodedata.normalize("NFKD", name).casefold(), 0)
 
 
 def group_for(row, countries):

@@ -12,6 +12,11 @@ on:
       - wepa.py
       - test_wepa.py
       - catalog.py
+      - modern.py
+      - film-reviews.json
+      - films.json
+      - test_modern.py
+      - test_next.cjs
       - catalog.json
       - test_catalog.py
       - test_library.cjs
@@ -60,6 +65,7 @@ jobs:
           python3 -B -m unittest -v
           node --test test_teams.cjs
           node --test test_library.cjs
+          node --test test_next.cjs
       - name: Refresh official public episode feeds
         shell: bash
         run: |
@@ -83,6 +89,10 @@ jobs:
             echo '::warning::Release data incomplete. Keeping the dated viewing guides.'
             echo 'TV or film listings unavailable. Check guide dates.' >> "$GITHUB_STEP_SUMMARY"
           fi
+      - name: Check reviewed station pins in the rebuilt playlists
+        run: python3 -B -m unittest -v test_modern
+      - name: Check the regenerated player and playlist together
+        run: node --test test_teams.cjs test_library.cjs test_next.cjs
       - name: Publish validated changes together
         shell: bash
         run: |

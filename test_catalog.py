@@ -269,7 +269,8 @@ class OrganizedTests(unittest.TestCase):
     def test_movie_shelf_follows_the_original_work_not_the_mislabeled_archive_page(self):
         catalog = json.loads((Path(__file__).parent / "library.json").read_bytes())
         by_id = {p["id"]: p for p in catalog["archive"]}
-        self.assertEqual(by_id["ScarletStreet_546"]["name"], "Scarlet Days (1919)")
+        self.assertNotIn("ScarletStreet_546", by_id)
+        self.assertEqual([r["id"] for r in by_id.values() if r["type"] == "movie"], ["TheBat1960"])
         self.assertEqual(by_id["TheBat1960"]["name"], "The Bat — The Dow Hour of Great Mysteries (1960)")
 
     def test_station_sites_can_include_a_different_local_affiliate_without_duplicating_the_live_feed(self):

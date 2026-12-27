@@ -212,12 +212,21 @@ def format_shows(latest, asof):
 
 MOVIE_WINDOW = 180
 CHART = "https://itunes.apple.com/us/rss/topmovies/limit=200/json"
+# The store can use the date of a restoration instead of the film's release.
+# Keep the known original year even when the short description is missing.
+ORIGINAL_YEARS = {"6836892243": 1971}  # Ken Russell's The Devils
+REISSUE = re.compile(
+    r"\b(?:remaster(?:ed|ing)?|re[- ]?(?:release|issue)d?|\d+(?:st|nd|rd|th) anniversary|"
+    r"(?:[248]K|digital|film) restoration|restored (?:in |to )?(?:[248]K|edition|version))\b",
+    re.IGNORECASE,
+)
 
 
 def film_rows(entries, asof):
-    """Use the film date in the store listing, never the date the chart was updated."""
+    """Filter recent store editions separately from the reviewed playable films."""
     end = asof.astimezone(EASTERN).date()
     by_id = {}
+    exclude = set()
     for item in entries:
         meta = item["id"]
         key = meta["attributes"]["im:id"]
@@ -228,10 +237,28 @@ def film_rows(entries, asof):
             continue
         day = datetime.fromisoformat(item["im:releaseDate"]["label"]).date()
         name = safe_label(item["im:name"]["label"])
-        if not name or not 0 <= (end - day).days < MOVIE_WINDOW:
+        if not name:
+            continue
+        # Even an out-of-window listing can disqualify a recent edition with the same ID.
+        # Do not mistake years in a story's setting for the date of the film.
+        rights = (item.get("rights") or {}).get("label") or ""
+        summary = (item.get("summary") or {}).get("label") or ""
+        if (
+            day.year < 2000
+            or (key in ORIGINAL_YEARS and ORIGINAL_YEARS[key] < 2000)
+            or re.search(r"\((?:18|19)\d{2}\)", name)
+            or re.search(r"\b(?:18|19)\d{2}\b", rights)
+            or REISSUE.search(name)
+            or REISSUE.search(summary)
+        ):
+            exclude.add(key)
+            continue
+        if not 0 <= (end - day).days < MOVIE_WINDOW:
             continue
         category = safe_label(item["category"]["attributes"]["label"])
         by_id[key] = (day, name, category, address)
+    for key in exclude:
+        by_id.pop(key, None)
     if not by_id:
         raise ValueError("No recent movies")
     return sorted(by_id.values(), key=lambda row: (-row[0].toordinal(), row[1].casefold()))
@@ -250,11 +277,11 @@ def format_films(by_id, asof):
         "",
         "[Recent series](WATCH.md) · [Playable in Lit](GUIDE.md) · [Setup](README.md)",
         "",
-        "These links open the Apple store, not the playlist. Check if you need to rent or buy. Dates come from film listings, not the date a title arrived on streaming.",
+        "These links open the Apple store, not the playlist. Check if you need to rent or buy. Dates refer to the listed edition. Known pre-2000 films and identified reissues are excluded.",
         "",
         "For more no-cost options, browse [Tubi recently added](https://tubitv.com/category/recently_added), [Plex](https://www.plex.tv/watch-free/) or [PBS](https://www.pbs.org/video/). Availability varies by location.",
         "",
-        "| Release date | Movie | Category |",
+        "| Listed date | Movie | Category |",
         "|---|---|---|",
     ]
     lines.extend(f"| {day} | [{title}]({url}) | {genre} |" for day, title, genre, url in by_id)

@@ -648,31 +648,5 @@
     "date": "2026-11-17",
     "license": "CC BY-NC-ND 4.0",
     "feed": "mbw"
-  },
-  {
-    "id": "twit.uls.279",
-    "name": "Untitled Linux Show #279 - Slow Day at the Office - Crashing Linux, Restoring Manjaro, & Fixing RAID (2026-11-15)",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/294/cdn.twit.tv/video/uls/uls0279/uls0279_h264m_1920x1080.mp4",
-    "evidence": "https://twit.tv/shows/untitled-linux-show/episodes/279",
-    "duration": 5767,
-    "group": "episode",
-    "via": "twit",
-    "language": "English",
-    "date": "2026-11-15",
-    "license": "CC BY-NC-ND 4.0",
-    "feed": "uls"
-  },
-  {
-    "id": "twit.twit.1110",
-    "name": "This Week in Tech #1110 - High-End Electronic Drumkits - Air Traffic Control & Microsoft 365 Issues Halt the US (2026-11-15)",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/294/cdn.twit.tv/video/twit/twit1110/twit1110_h264m_1920x1080.mp4",
-    "evidence": "https://twit.tv/shows/this-week-in-tech/episodes/1110",
-    "duration": 10038,
-    "group": "episode",
-    "via": "twit",
-    "language": "English",
-    "date": "2026-11-15",
-    "license": "CC BY-NC-ND 4.0",
-    "feed": "twit"
   }
 ]

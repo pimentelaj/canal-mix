@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-26",
+  "asof": "2026-12-27",
   "movies": [
     {
       "name": "Spin Wars",
@@ -34,14 +34,6 @@
       "page": "https://itunes.apple.com/us/movie/killing-castro/id6842096476?uo=2"
     },
     {
-      "name": "Dune: The Real Story",
-      "day": "2026-12-07",
-      "genres": [
-        "Documentary"
-      ],
-      "page": "https://itunes.apple.com/us/movie/dune-the-real-story/id6823661992?uo=2"
-    },
-    {
       "name": "Club Kid",
       "day": "2026-12-04",
       "genres": [
@@ -56,14 +48,6 @@
         "Thriller"
       ],
       "page": "https://itunes.apple.com/us/movie/de-gaulle-part-ii-liberty/id6830412128?uo=2"
-    },
-    {
-      "name": "Christmas Offer",
-      "day": "2026-12-01",
-      "genres": [
-        "Holiday"
-      ],
-      "page": "https://itunes.apple.com/us/movie/christmas-offer/id6830328052?uo=2"
     },
     {
       "name": "Nativity!",
@@ -136,14 +120,6 @@
         "Action & Adventure"
       ],
       "page": "https://itunes.apple.com/us/movie/the-last-temptation-of-becky/id6828743254?uo=2"
-    },
-    {
-      "name": "Ever After",
-      "day": "2026-11-17",
-      "genres": [
-        "Documentary"
-      ],
-      "page": "https://itunes.apple.com/us/movie/ever-after/id6813619254?uo=2"
     },
     {
       "name": "God With Us",
@@ -234,6 +210,14 @@
       "page": "https://itunes.apple.com/us/movie/merry-christmas-aubrey-flint/id6823869085?uo=2"
     },
     {
+      "name": "Mouse",
+      "day": "2026-11-06",
+      "genres": [
+        "Drama"
+      ],
+      "page": "https://itunes.apple.com/us/movie/mouse/id6828997140?uo=2"
+    },
+    {
       "name": "Soul Patrol",
       "day": "2026-11-06",
       "genres": [
@@ -248,22 +232,6 @@
         "Comedy"
       ],
       "page": "https://itunes.apple.com/us/movie/the-cat-in-the-hat/id6823693602?uo=2"
-    },
-    {
-      "name": "Kings of the Beach",
-      "day": "2026-11-03",
-      "genres": [
-        "Documentary"
-      ],
-      "page": "https://itunes.apple.com/us/movie/kings-of-the-beach/id6816267602?uo=2"
-    },
-    {
-      "name": "Christmas at the Kringles",
-      "day": "2026-10-30",
-      "genres": [
-        "Comedy"
-      ],
-      "page": "https://itunes.apple.com/us/movie/christmas-at-the-kringles/id6836339553?uo=2"
     },
     {
       "name": "Ebenezer Scrooge: A Christmas Carol Horror",
@@ -306,6 +274,14 @@
       "page": "https://itunes.apple.com/us/movie/breeder/id6826382587?uo=2"
     },
     {
+      "name": "Closure",
+      "day": "2026-10-28",
+      "genres": [
+        "Documentary"
+      ],
+      "page": "https://itunes.apple.com/us/movie/closure/id6825959879?uo=2"
+    },
+    {
       "name": "A Talent for Murder",
       "day": "2026-10-23",
       "genres": [
@@ -328,6 +304,14 @@
         "Drama"
       ],
       "page": "https://itunes.apple.com/us/movie/fatherland/id6823626557?uo=2"
+    },
+    {
+      "name": "Ghosts: The Possession of Button House",
+      "day": "2026-10-23",
+      "genres": [
+        "Comedy"
+      ],
+      "page": "https://itunes.apple.com/us/movie/ghosts-the-possession-of-button-house/id6835619480?uo=2"
     },
     {
       "name": "Klara and the Sun",
@@ -376,22 +360,6 @@
         "Horror"
       ],
       "page": "https://itunes.apple.com/us/movie/crawlers/id6818678657?uo=2"
-    },
-    {
-      "name": "Ken Russell’s The Devils",
-      "day": "2026-10-16",
-      "genres": [
-        "Drama"
-      ],
-      "page": "https://itunes.apple.com/us/movie/ken-russells-the-devils/id6836892243?uo=2"
-    },
-    {
-      "name": "Once Upon a Time In Texas",
-      "day": "2026-10-16",
-      "genres": [
-        "Western"
-      ],
-      "page": "https://itunes.apple.com/us/movie/once-upon-a-time-in-texas/id6825396139?uo=2"
     },
     {
       "name": "Sense and Sensibility (2026)",
@@ -458,14 +426,6 @@
       "page": "https://itunes.apple.com/us/movie/fjord/id6809928097?uo=2"
     },
     {
-      "name": "Guillermo del Toro's Pan's Labyrinth 20th Anniversary",
-      "day": "2026-10-09",
-      "genres": [
-        "Sci-Fi & Fantasy"
-      ],
-      "page": "https://itunes.apple.com/us/movie/guillermo-del-toros-pans-labyrinth-20th-anniversary/id1893853178?uo=2"
-    },
-    {
       "name": "Jack Johnson: Surfilmusic",
       "day": "2026-10-09",
       "genres": [
@@ -514,12 +474,28 @@
       "page": "https://itunes.apple.com/us/movie/beware-boi%C3%BAna/id6812862855?uo=2"
     },
     {
+      "name": "Rolling Loud: The Movie",
+      "day": "2026-10-02",
+      "genres": [
+        "Comedy"
+      ],
+      "page": "https://itunes.apple.com/us/movie/rolling-loud-the-movie/id6829034602?uo=2"
+    },
+    {
       "name": "Verity",
       "day": "2026-10-02",
       "genres": [
         "Thriller"
       ],
       "page": "https://itunes.apple.com/us/movie/verity/id6808034868?uo=2"
+    },
+    {
+      "name": "Funny Money: The Dane Cook Story",
+      "day": "2026-09-26",
+      "genres": [
+        "Documentary"
+      ],
+      "page": "https://itunes.apple.com/us/movie/funny-money-the-dane-cook-story/id6802820617?uo=2"
     },
     {
       "name": "Forgotten Island",
@@ -656,6 +632,14 @@
         "Holiday"
       ],
       "page": "https://itunes.apple.com/us/movie/christmas-in-chicago/id6791467269?uo=2"
+    },
+    {
+      "name": "Occupational Hazard: The First Coral Reefers",
+      "day": "2026-09-05",
+      "genres": [
+        "Documentary"
+      ],
+      "page": "https://itunes.apple.com/us/movie/occupational-hazard-the-first-coral-reefers/id6815393965?uo=2"
     },
     {
       "name": "By Any Means",
@@ -818,14 +802,6 @@
       "page": "https://itunes.apple.com/us/movie/the-rivals-of-amziah-king/id6801665221?uo=2"
     },
     {
-      "name": "Train to Busan",
-      "day": "2026-08-14",
-      "genres": [
-        "Horror"
-      ],
-      "page": "https://itunes.apple.com/us/movie/train-to-busan/id1163982660?uo=2"
-    },
-    {
       "name": "Ice Cream Man",
       "day": "2026-08-07",
       "genres": [
@@ -920,6 +896,14 @@
         "Documentary"
       ],
       "page": "https://itunes.apple.com/us/movie/mary-oliver-saved-by-the-beauty-of-the-world/id1896866392?uo=2"
+    },
+    {
+      "name": "Young Washington",
+      "day": "2026-07-03",
+      "genres": [
+        "Action & Adventure"
+      ],
+      "page": "https://itunes.apple.com/us/movie/young-washington/id6781748241?uo=2"
     },
     {
       "name": "Minions & Monsters",
@@ -2405,7 +2389,7 @@
       "stamp": 1797822000.0,
       "page": "https://www.tvmaze.com/episodes/3811775/late-night-law-4x04-driver-disappears",
       "language": "English",
-      "section": "Season premieres"
+      "section": "New episodes"
     },
     {
       "show": 1390,
@@ -2671,7 +2655,7 @@
       "stamp": 1797786000.0,
       "page": "https://www.tvmaze.com/episodes/3856434/martin-scorsese-presents-the-saints-3x02-paul",
       "language": "English",
-      "section": "Season premieres"
+      "section": "New episodes"
     },
     {
       "show": 44725,
@@ -4090,92 +4074,6 @@
       "page": "https://www.tvmaze.com/episodes/3866110/cocomelon-lane-8x09-babysitter-jj",
       "language": "English",
       "section": "Season premieres"
-    },
-    {
-      "show": 87542,
-      "name": "Tournament of Champions: All-Star Christmas",
-      "type": "Reality",
-      "genres": [
-        "Food"
-      ],
-      "network": "Food Network",
-      "official": "",
-      "season": 2,
-      "number": 6,
-      "day": "2026-12-13",
-      "stamp": 1797210000.0,
-      "page": "https://www.tvmaze.com/episodes/3806171/tournament-of-champions-all-star-christmas-2x06-a-new-team-is-crowned-a-christmas-champion",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 5889,
-      "name": "America's Funniest Home Videos",
-      "type": "Reality",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "network": "ABC",
-      "official": "https://abc.com/shows/americas-funniest-home-videos",
-      "season": 37,
-      "number": 11,
-      "day": "2026-12-13",
-      "stamp": 1797206400.0,
-      "page": "https://www.tvmaze.com/episodes/3852865/americas-funniest-home-videos-37x11-ding-dongs-slippery-slopes-and-youre-an-animal",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 10095,
-      "name": "White House Christmas",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "HGTV",
-      "official": "",
-      "season": 2026,
-      "number": 1,
-      "day": "2026-12-13",
-      "stamp": 1797202800.0,
-      "page": "https://www.tvmaze.com/episodes/3823917/white-house-christmas-2026-12-13-white-house-christmas-2026",
-      "language": "English",
-      "section": "Season premieres"
-    },
-    {
-      "show": 7795,
-      "name": "1st Look",
-      "type": "Reality",
-      "genres": [
-        "Travel"
-      ],
-      "network": "NBC",
-      "official": "https://www.nbc.com/1st-look",
-      "season": 18,
-      "number": 3,
-      "day": "2026-12-13",
-      "stamp": 1797141720.0,
-      "page": "https://www.tvmaze.com/episodes/3861782/1st-look-18x03-destination-rhode-island",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 8831,
-      "name": "Amazing Facts with Doug Batchelor",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "TBN",
-      "official": "",
-      "season": 2026,
-      "number": 22,
-      "day": "2026-12-13",
-      "stamp": 1797141600.0,
-      "page": "https://www.tvmaze.com/episodes/3869099/amazing-facts-with-doug-batchelor-2026-12-12-the-final-beast-of-revelation-pt-2",
-      "language": "English",
-      "section": "New episodes"
     }
   ]
 }

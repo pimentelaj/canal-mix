@@ -15,6 +15,7 @@ from urllib.parse import quote
 from urllib.request import urlopen
 
 import catalog
+import modern as lineup
 import recent
 import sports
 import wepa
@@ -26,6 +27,8 @@ ATTR = re.compile(r'([\w-]+)="([^"]*)"')
 
 def parse_m3u(text, restricted=None):
     """Pair each EXTINF with its URL; a quoted attribute may contain commas."""
+    if restricted is None and lineup.LINK in text:
+        text = lineup.canonical(text)
     lines = text.lstrip("\ufeff").splitlines()
     if not lines or not re.match(r"^#EXTM3U(?:\s|$)", lines[0]):
         raise ValueError("Missing M3U header")
@@ -93,8 +96,10 @@ def public_media(url):
         return False
     if any(host == s or host.endswith("." + s) for s in SKIP_DOMAINS):
         return False
-    if "%" in path and (
-        host != "archive.org" or re.search(r"%(?!20|21|27|28|29|2C|3A|26|22)", path, re.IGNORECASE)
+    if (
+        "%" in path
+        and not lineup.nasa_file(url)
+        and (host != "archive.org" or re.search(r"%(?!20|21|27|28|29|2C|3A|26|22)", path, re.IGNORECASE))
     ):
         return False
     return not any(part in {"", ".", ".."} for part in path.split("/"))
@@ -131,7 +136,31 @@ def official(records):
         }
 
 
-def live(records, directory, meta, blocked, restricted):
+def station_name(row):
+    return row["country"], row["name"].casefold().strip()
+
+
+def feed_identity(row):
+    return tuple(row.get(k) for k in ("id", "url", "country", "name", "language", "evidence"))
+
+
+def station_reports(records, pins):
+    """Reserve configured identities even if an upstream change invalidates a pin."""
+    bases, names, urls = set(), set(), set()
+    for pin in pins:
+        bases.add(pin["id"].partition("@")[0])
+        names.add(station_name(pin))
+        urls.update((pin["url"], pin.get("origin")))
+    independent, overlaps = [], {}
+    for row in official(records):
+        if row["id"].partition("@")[0] in bases or station_name(row) in names or row["url"] in urls:
+            overlaps[feed_identity(row)] = row
+        else:
+            independent.append(row)
+    return independent, overlaps
+
+
+def live(records, directory, meta, blocked, restricted, *, overlaps=None):
     """Reviewed selections come first. Ignore unreviewed changes to an indexed feed."""
     seen, ids, names = set(), set(), set()
     stations, affiliate_calls = {}, set()
@@ -159,7 +188,7 @@ def live(records, directory, meta, blocked, restricted):
             station["is_nsfw"] != "FALSE" or station["closed"] or station["country"] != row["country"]
         ):
             continue
-        name = (row["country"], row["name"].casefold().strip())
+        name = station_name(row)
         if url in seen or key in ids or name in names:
             continue
         seen.add(url)
@@ -169,6 +198,10 @@ def live(records, directory, meta, blocked, restricted):
         if call:
             affiliate_calls.add(call)
         names.add(name)
+        # Preserve report grouping and credit only for an identical, already admitted feed.
+        # Local affiliates always keep their individually reviewed market metadata.
+        if row.get("additional") and not call and overlaps:
+            row = overlaps.get(feed_identity(row), row)
         tags = set(station["categories"].split(";")) if station else set()
         tags.add(row["group"])
         # An added local station is filed in its country, also when it shows films.
@@ -265,6 +298,7 @@ ORIGIN = {
     "democracy": "Democracy Now!",
     "blender": "Blender Foundation",
     "nasa": "NASA",
+    "open": "Publisher archive",
 }
 
 
@@ -274,7 +308,7 @@ def clean(value):
     return value.strip().replace('"', "'")
 
 
-def render(rows, countries):
+def render(rows, countries, *, modern=False):
     """Return a single M3U and a matching, navigable source guide."""
     groups = defaultdict(list)
     used = set()
@@ -286,14 +320,18 @@ def render(rows, countries):
             continue
         used.add(link)
         cc = r.get("country", "")
+        if modern:
+            r = lineup.classify(r, countries)
         group = wepa.group_for(r, countries)
         if not group or (r["duration"] == -1 and cc not in countries):
             raise ValueError("Missing country or group")
-        groups[clean(group)].append(r)
+        groups[clean(lineup.label(r, group) if modern else group)].append(r)
 
     m3u = ["#EXTM3U"]
     live_origins = [r["country"] for r in chain.from_iterable(groups.values()) if r["duration"] == -1]
-    sports_count = sum(len(items) for name, items in groups.items() if name in sports.ORDER)
+    sports_count = sum(
+        len(items) for name, items in groups.items() if name.removeprefix(lineup.PREFIX) in sports.ORDER
+    )
     guide = [
         "# WEPA · Channel guide",
         "",
@@ -314,6 +352,15 @@ def render(rows, countries):
         ),
         "",
     ]
+    if modern:
+        guide += [
+            (
+                "Movies: original releases from 2000 onward. TV episodes and scheduled channels are separate. "
+                "In the full M3U each sports station has a country shortcut and a Sports listing. "
+                "The guide counts each station once. [Browse teams](TEAMS.md)"
+            ),
+            "",
+        ]
     if any(t["via"] == "doubo" for g in groups.values() for t in g):
         guide += [world.ATTRIBUTION, ""]
     for group in sorted(groups, key=wepa.group_order):
@@ -355,14 +402,35 @@ def render(rows, countries):
             source = ORIGIN[r["via"]]
             if r.get("license"):
                 source += " · " + r["license"]
+            if r["via"] == "open":
+                source = (
+                    html.escape(r["credit"])
+                    + " · ["
+                    + html.escape(r["license"])
+                    + "]("
+                    + r["license_url"]
+                    + ")"
+                )
+                if r["rights"] not in {r["license_url"], site}:
+                    label = (
+                        "Archived notice"
+                        if r["rights"].startswith("https://web.archive.org/")
+                        else "Release notes"
+                    )
+                    source += f" · [{label}]({r['rights']})"
             escaped = html.escape(title, quote=False).replace("[", "&#91;").replace("]", "&#93;")
             guide.append(f"| [{escaped}]({site}) | {clean(note)} | {source} |")
         guide.append("")
-    return "\n".join(m3u) + "\n", "\n".join(guide)
+    text = "\n".join(m3u) + "\n"
+    return (lineup.dual(text) if modern else text), "\n".join(guide)
 
 
-def quality_gate(text, previous, floors):
+def quality_gate(text, previous, floors, *, modern=False, phone=False):
     """Reject a partial refresh, even if it was an HTTP 200 with a valid heading."""
+    aliases = text.count(lineup.LINK)
+    text = lineup.canonical(text)
+    if previous:
+        previous = lineup.canonical(previous)
     entries = parse_m3u(text)
     if len(entries) != text.count("#EXTINF:"):
         raise ValueError("Duplicate or flagged media")
@@ -375,8 +443,27 @@ def quality_gate(text, previous, floors):
         ids.add(key)
         counts[fields["group-title"]] += 1
         if fields["duration"] == -1 and link.endswith(".m3u8"):
-            if fields["group-title"] in sports.ORDER:
+            section = fields["group-title"]
+            if section.removeprefix(lineup.PREFIX) in sports.ORDER:
                 counts["sports"] += 1
+            if modern:
+                home = fields.get("x-home")
+                genre = fields.get("tvg-genre")
+                if not genre or not fields.get("tvg-country"):
+                    raise ValueError("Missing live category")
+                if genre == "Sports":
+                    if (
+                        not home
+                        or not section.startswith(lineup.PREFIX)
+                        or section.removeprefix(lineup.PREFIX) not in sports.ORDER
+                    ):
+                        raise ValueError("Unlinked sports feed")
+                elif not section.startswith("05.") and (
+                    not home or section not in (home, home + " · " + genre)
+                ):
+                    raise ValueError("Country group mismatch")
+                if home and home != section:
+                    counts[home] += 1
             if fields["tvg-country"] == "US" and fields.get("tvg-genre") == "Local news":
                 counts["us_local_news"] += 1
                 if fields.get("x-region"):
@@ -387,6 +474,17 @@ def quality_gate(text, previous, floors):
             counts["on_demand"] += 1
             group = fields["group-title"]
             fmt = fields.get("x-format")
+            if modern:
+                if fields.get("tvg-type") == "movie" and not lineup.valid_year(
+                    fields.get("x-year"), datetime.now(recent.EASTERN).date()
+                ):
+                    raise ValueError("Only movies from 2000 onward are allowed")
+                if fields.get("tvg-type") == "movie":
+                    expected = "feature" if fields["duration"] >= 2400 else "short"
+                    if fmt != expected or not fields["title"].endswith(" (" + fields["x-year"] + ")"):
+                        raise ValueError("Movie year or runtime class does not match the edition")
+                if not group.startswith(("Movies · ", "TV Shows · ")):
+                    raise ValueError("Unknown video shelf")
             if group.startswith(("Movies · ", "TV Shows · ")):
                 film = group.startswith("Movies · ")
                 if (
@@ -410,11 +508,16 @@ def quality_gate(text, previous, floors):
                 counts["classic_shows"] += 1
         else:
             raise ValueError("Inconsistent media type")
+    if modern and aliases != (0 if phone else counts["sports"]):
+        raise ValueError("Missing or unexpected sports shortcuts")
     counts.update({"countries": len(countries), "total": len(entries), "us_news_areas": len(news_areas)})
     for field, minimum in floors.items():
         if counts[field] < minimum:
             raise ValueError(f"{field}: {counts[field]} below required {minimum}")
-    if previous and len(entries) * 100 < previous.count("#EXTINF:") * 85:
+    previous_size = (
+        (lineup.comparison_size(previous) if modern else previous.count("#EXTINF:")) if previous else 0
+    )
+    if len(entries) * 100 < previous_size * 85:
         raise ValueError("Refusing to remove over 15% of the previous playlist")
     if previous and counts["live"] * 100 < previous.count("#EXTINF:-1 ") * 85:
         raise ValueError("Refusing to remove over 15% of live stations")
@@ -456,14 +559,14 @@ def assemble(inputs, config, picks, library, previous, now):
             raise ValueError(f"Incomplete input: {key}")
     countries = {code: v["name"] for code, v in data["countries"].items()}
     blocked = set(data["blocked"]).union(config["exclude_ids"])
+    picks = tuple(picks)
+    pins = tuple(library["stations"]) if config.get("world") else ()
     more = ()
-    if config.get("world"):
-        more = world.additions(
-            library["stations"], data["iptv"], data["verified"], data["doubo"], data["channels"]
-        )
-    live_rows = live(
-        chain(picks, official(data["nexonic"]), more), data["iptv"], data["channels"], blocked, restricted
-    )
+    if pins:
+        more = world.additions(pins, data["iptv"], data["verified"], data["doubo"], data["channels"])
+    reports, overlaps = station_reports(data["nexonic"], chain(picks, pins))
+    candidates = chain(picks, more, reports)
+    live_rows = live(candidates, data["iptv"], data["channels"], blocked, restricted, overlaps=overlaps)
     library_rows = on_demand(library["archive"], library["shorts"], data["movies"] | data["series"])
     added_episodes = season_rows(library.get("holmes"), data["series"])
     new_episodes = recent.current(library.get("recent", []), now)
@@ -475,8 +578,12 @@ def assemble(inputs, config, picks, library, previous, now):
         rows = catalog.annotate(
             chain(rows, catalog.science(metadata.get("science", []), now)), data["channels"], metadata
         )
-    text, guide = render(rows, countries)
-    return text, guide, quality_gate(text, previous, config["minimum"])
+    modern = config.get("modern", False)
+    if modern:
+        today = now.astimezone(recent.EASTERN).date()
+        rows = lineup.selected(chain(rows, lineup.films(library["films"], today)), today)
+    text, guide = render(rows, countries, modern=modern)
+    return text, guide, quality_gate(text, previous, config["minimum"], modern=modern)
 
 
 NX = "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/"
@@ -526,6 +633,8 @@ def refresh(root, fetch=download):
         library["catalog"] = settings("catalog")
     if config.get("world"):
         library["stations"] = settings("stations")
+    if config.get("modern"):
+        library["films"] = settings("films")
     if (root / "recent.json").exists():
         library["recent"] = settings("recent")
     playlist, guide, counts = assemble(
@@ -539,7 +648,7 @@ def refresh(root, fetch=download):
     files = {"GUIDE.md": guide, "tv.m3u": playlist}
     if config.get("organized"):
         phone = catalog.phone(playlist)
-        quality_gate(phone, previous, config["minimum"])
+        quality_gate(phone, previous, config["minimum"], modern=config.get("modern", False), phone=True)
         if list(parse_m3u(phone)) != list(parse_m3u(playlist)):
             raise ValueError("Phone playlist migration lost sources")
         files["phone.m3u"] = phone
@@ -572,6 +681,9 @@ if __name__ == "__main__":
         "on_demand",
         "features",
         "classic_shows",
-        *wepa.FIXED.values(),
+        *wepa.FIRST,
+        "short_films",
+        "public_programs",
+        "us_local_news",
     )
     print(json.dumps({k: stats[k] for k in keys}))

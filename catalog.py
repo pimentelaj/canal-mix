@@ -230,6 +230,7 @@ def attributes(row):
     extra = {}
     for src, dest in [
         ("genre", "tvg-genre"),
+        ("home", "x-home"),
         ("region", "x-region"),
         ("year", "x-year"),
         ("format", "x-format"),
@@ -242,6 +243,11 @@ def attributes(row):
             extra[dest] = str(row[src])
     if row.get("episode_source"):
         extra["x-credit"] = "TVmaze · CC BY-SA 4.0 · adapted episode data · " + row["episode_source"]
+    if row["via"] == "open":
+        extra["x-credit"] = row["credit"] + " · " + row["license"]
+        extra["x-rights"] = row["rights"]
+        extra["x-license"] = row["license_url"]
+        extra["x-origin"] = row["evidence"]
     if row["via"] == "nasa":
         extra["x-credit"] = row["license"]
     if row["via"] == "blender":
@@ -253,20 +259,24 @@ def attributes(row):
 
 def phone(text):
     """Flat player fallback: one country and one play URL, with a visible subject in both display fields."""
-    lines = text.splitlines()
+    from modern import canonical
+
+    lines = canonical(text).splitlines()
     for i, line in enumerate(lines):
         if not line.startswith("#EXTINF:-1 "):
             continue
         tags = dict(re.findall(r'([\w-]+)="([^"\r\n]+)"', line))
         category = tags.get("tvg-genre")
         group = tags["group-title"]
-        if not category or group in sports.ORDER or group.startswith("05."):
+        if not category or group in sports.ORDER or group.startswith(("05.", "Sports · ")):
             continue
         if category not in TOPICS:
             raise ValueError("Unknown channel category")
         name = tags["tvg-name"]
         if not line.endswith("," + name):
             raise ValueError("Title mismatch")
+        if tags.get("x-home"):
+            line = line.replace(f'group-title="{group}"', f'group-title="{tags["x-home"]}"', 1)
         shown = category + " · " + name
         lines[i] = line[: -len(name)].replace(f'tvg-name="{name}"', f'tvg-name="{shown}"', 1) + shown
     return "\n".join(lines) + "\n"
