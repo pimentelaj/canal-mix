@@ -58,14 +58,14 @@ Select a matchup for game details or a league for team schedules. These are U.S.
 | ET | Game details | Listed networks |
 |---|---|---|
 | 9:00 AM | [Chelsea at Coventry City](https://www.espn.com/soccer/match/_/gameId/401878736/chelsea-coventry-city) | USA Net, Tele |
-| 11:30 AM | [Nottingham Forest at Manchester United](https://www.espn.com/soccer/match/_/gameId/401879195/nottingham-forest-manchester-united) | USA Net, Tele |
+| 11:30 AM | Nottingham Forest at Manchester United | USA Net, Tele |
 | 2:00 PM | [Arsenal at Crystal Palace](https://www.espn.com/soccer/match/_/gameId/401878735/arsenal-crystal-palace) | NBC, Tele |
 
 ### [Portugal](TEAMS.md#portugal)
 
 | ET | Game details | Listed networks |
 |---|---|---|
-| 10:30 AM | [Estrela at Santa Clara](https://www.espn.com/soccer/match/_/gameId/401885351/estrela-santa-clara) | Check listings |
+| 10:30 AM | Estrela at Santa Clara | Check listings |
 
 ## Monday, December 28
 

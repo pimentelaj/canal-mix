@@ -274,14 +274,6 @@
       "page": "https://itunes.apple.com/us/movie/breeder/id6826382587?uo=2"
     },
     {
-      "name": "Closure",
-      "day": "2026-10-28",
-      "genres": [
-        "Documentary"
-      ],
-      "page": "https://itunes.apple.com/us/movie/closure/id6825959879?uo=2"
-    },
-    {
       "name": "A Talent for Murder",
       "day": "2026-10-23",
       "genres": [
@@ -528,6 +520,14 @@
         "Thriller"
       ],
       "page": "https://itunes.apple.com/us/movie/primetime/id6817876384?uo=2"
+    },
+    {
+      "name": "The Incomer",
+      "day": "2026-09-25",
+      "genres": [
+        "Comedy"
+      ],
+      "page": "https://itunes.apple.com/us/movie/the-incomer/id6814549351?uo=2"
     },
     {
       "name": "Peaking: Psychedelics and the Pursuit of Happiness",
@@ -898,14 +898,6 @@
       "page": "https://itunes.apple.com/us/movie/mary-oliver-saved-by-the-beauty-of-the-world/id1896866392?uo=2"
     },
     {
-      "name": "Young Washington",
-      "day": "2026-07-03",
-      "genres": [
-        "Action & Adventure"
-      ],
-      "page": "https://itunes.apple.com/us/movie/young-washington/id6781748241?uo=2"
-    },
-    {
       "name": "Minions & Monsters",
       "day": "2026-07-01",
       "genres": [
@@ -915,6 +907,57 @@
     }
   ],
   "shows": [
+    {
+      "show": 85487,
+      "name": "Batman Exordium",
+      "type": "Animation",
+      "genres": [
+        "Animation"
+      ],
+      "network": "YouTube",
+      "official": "",
+      "season": 1,
+      "number": 2,
+      "day": "2026-12-27",
+      "stamp": 1798372800.0,
+      "page": "https://www.tvmaze.com/episodes/3842893/batman-exordium-1x02-ch2-ashes-to-empiricism",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 18876,
+      "name": "Good Morning America: Weekend Edition",
+      "type": "Variety",
+      "genres": [
+        "Variety"
+      ],
+      "network": "ABC",
+      "official": "https://abc.com/shows/good-morning-america",
+      "season": 2026,
+      "number": 104,
+      "day": "2026-12-27",
+      "stamp": 1798372800.0,
+      "page": "https://www.tvmaze.com/episodes/3865991/good-morning-america-weekend-edition-2026-12-27-dec-27-2026",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 78808,
+      "name": "Fashion Forward",
+      "type": "Reality",
+      "genres": [
+        "Reality"
+      ],
+      "network": "Ovation",
+      "official": "",
+      "season": 4,
+      "number": 80,
+      "day": "2026-12-27",
+      "stamp": 1798369200.0,
+      "page": "https://www.tvmaze.com/episodes/3839644/fashion-forward-4x80-episode-80",
+      "language": "English",
+      "section": "New episodes"
+    },
     {
       "show": 75058,
       "name": "Ainsley MacGregor Mysteries",
@@ -952,23 +995,6 @@
       "section": "New episodes"
     },
     {
-      "show": 5599,
-      "name": "America's Test Kitchen",
-      "type": "Reality",
-      "genres": [
-        "Food"
-      ],
-      "network": "PBS",
-      "official": "",
-      "season": 27,
-      "number": 12,
-      "day": "2026-12-26",
-      "stamp": 1798313400.0,
-      "page": "https://www.tvmaze.com/episodes/3772174/americas-test-kitchen-27x12-hearty-breakfast",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
       "show": 81679,
       "name": "Oceanfront Property Hunt",
       "type": "Reality",
@@ -1001,6 +1027,24 @@
       "page": "https://www.tvmaze.com/episodes/3844130/bad-girls-club-unfinished-business-1x01-tba",
       "language": "English",
       "section": "Series premieres"
+    },
+    {
+      "show": 63390,
+      "name": "Chibi Tiny Tales",
+      "type": "Animation",
+      "genres": [
+        "Comedy",
+        "Children"
+      ],
+      "network": "Disney Channel",
+      "official": "",
+      "season": 7,
+      "number": 15,
+      "day": "2026-12-26",
+      "stamp": 1798304400.0,
+      "page": "https://www.tvmaze.com/episodes/3873325/chibi-tiny-tales-7x15-star-vs-the-forces-of-evil-nacho-mountain",
+      "language": "English",
+      "section": "New episodes"
     },
     {
       "show": 37340,
@@ -1050,23 +1094,6 @@
       "day": "2026-12-26",
       "stamp": 1798286400.0,
       "page": "https://www.tvmaze.com/episodes/3668476/campamento-desventura-5x25-whats-the-verdict",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 18876,
-      "name": "Good Morning America: Weekend Edition",
-      "type": "Variety",
-      "genres": [
-        "Variety"
-      ],
-      "network": "ABC",
-      "official": "https://abc.com/shows/good-morning-america",
-      "season": 2026,
-      "number": 103,
-      "day": "2026-12-26",
-      "stamp": 1798286400.0,
-      "page": "https://www.tvmaze.com/episodes/3865990/good-morning-america-weekend-edition-2026-12-26-roddy-jones-katy-nastro-nicole-lapin",
       "language": "English",
       "section": "New episodes"
     },
@@ -2062,6 +2089,24 @@
       "section": "New episodes"
     },
     {
+      "show": 96301,
+      "name": "Whiskin' It All with Ms. Pat",
+      "type": "Reality",
+      "genres": [
+        "Comedy",
+        "Food"
+      ],
+      "network": "VH1",
+      "official": "",
+      "season": 1,
+      "number": 6,
+      "day": "2026-12-21",
+      "stamp": 1797910200.0,
+      "page": "https://www.tvmaze.com/episodes/3867237/whiskin-it-all-with-ms-pat-1x06-thou-shalt-eat",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
       "show": 4887,
       "name": "Fatal Attraction",
       "type": "Documentary",
@@ -2115,24 +2160,6 @@
       "section": "New episodes"
     },
     {
-      "show": 96301,
-      "name": "Whiskin' It All with Ms. Pat",
-      "type": "Reality",
-      "genres": [
-        "Comedy",
-        "Food"
-      ],
-      "network": "VH1",
-      "official": "",
-      "season": 1,
-      "number": 6,
-      "day": "2026-12-21",
-      "stamp": 1797908400.0,
-      "page": "https://www.tvmaze.com/episodes/3867237/whiskin-it-all-with-ms-pat-1x06-thou-shalt-eat",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
       "show": 95206,
       "name": "America's Funniest People",
       "type": "Reality",
@@ -2144,7 +2171,7 @@
       "season": 1,
       "number": 12,
       "day": "2026-12-21",
-      "stamp": 1797904800.0,
+      "stamp": 1797906600.0,
       "page": "https://www.tvmaze.com/episodes/3833123/americas-funniest-people-1x12-whose-child-is-this",
       "language": "English",
       "section": "New episodes"
@@ -2693,23 +2720,6 @@
       "section": "New episodes"
     },
     {
-      "show": 78808,
-      "name": "Fashion Forward",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "Ovation",
-      "official": "",
-      "season": 4,
-      "number": 79,
-      "day": "2026-12-20",
-      "stamp": 1797764400.0,
-      "page": "https://www.tvmaze.com/episodes/3839643/fashion-forward-4x79-episode-79",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
       "show": 361,
       "name": "Saturday Night Live",
       "type": "Variety",
@@ -2826,6 +2836,23 @@
       "day": "2026-12-19",
       "stamp": 1797712200.0,
       "page": "https://www.tvmaze.com/episodes/3771579/cooks-country-from-americas-test-kitchen-19x11-glazed-ham-and-gratin-for-a-crowd",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 5599,
+      "name": "America's Test Kitchen",
+      "type": "Reality",
+      "genres": [
+        "Food"
+      ],
+      "network": "PBS",
+      "official": "",
+      "season": 27,
+      "number": 11,
+      "day": "2026-12-19",
+      "stamp": 1797708600.0,
+      "page": "https://www.tvmaze.com/episodes/3772173/americas-test-kitchen-27x11-a-showstopping-holiday-feast",
       "language": "English",
       "section": "New episodes"
     },

@@ -1,6 +1,6 @@
 # WEPA · Recent series
 
-**180 shows · 2026-12-14 to 2026-12-27 · Eastern time**
+**182 shows · 2026-12-14 to 2026-12-27 · Eastern time**
 
 [Recent films](CINEMA.md) · [Playable in Lit](GUIDE.md) · [Setup](README.md)
 
@@ -49,14 +49,16 @@ English and Spanish selections from U.S. and international web schedules. One ro
 
 | Air date | Show | Latest | Network or service | Type |
 |---|---|---|---|---|
+| 2026-12-27 | [Batman Exordium](https://www.tvmaze.com/episodes/3842893/batman-exordium-1x02-ch2-ashes-to-empiricism) | S01E02 | YouTube | Animation · English |
+| 2026-12-27 | [Good Morning America: Weekend Edition](https://www.tvmaze.com/episodes/3865991/good-morning-america-weekend-edition-2026-12-27-dec-27-2026) | S2026E104 | [ABC](https://abc.com/shows/good-morning-america) | Variety · English |
+| 2026-12-27 | [Fashion Forward](https://www.tvmaze.com/episodes/3839644/fashion-forward-4x80-episode-80) | S04E80 | Ovation | Reality · English |
 | 2026-12-26 | [Ainsley MacGregor Mysteries](https://www.tvmaze.com/episodes/3681759/ainsley-macgregor-mysteries-2026-12-26-a-case-for-the-model-maker) | S2026E02 | Great American Pure Flix | Scripted · English |
 | 2026-12-26 | [Svengoolie](https://www.tvmaze.com/episodes/3846983/svengoolie-32x58-dan-curtis-dracula) | S32E58 | Me-TV | Reality · English |
-| 2026-12-26 | [America's Test Kitchen](https://www.tvmaze.com/episodes/3772174/americas-test-kitchen-27x12-hearty-breakfast) | S27E12 | PBS | Reality · English |
 | 2026-12-26 | [Oceanfront Property Hunt](https://www.tvmaze.com/episodes/3811814/oceanfront-property-hunt-3x08-ken-and-les) | S03E08 | [A&amp;E](https://www.aetv.com/shows/oceanfront-property-hunt) | Reality · English |
+| 2026-12-26 | [Chibi Tiny Tales](https://www.tvmaze.com/episodes/3873325/chibi-tiny-tales-7x15-star-vs-the-forces-of-evil-nacho-mountain) | S07E15 | Disney Channel | Animation · English |
 | 2026-12-26 | [Lakefront Luxury](https://www.tvmaze.com/episodes/3838330/lakefront-luxury-6x07-amy-and-sean) | S06E07 | [A&amp;E](https://www.aetv.com/shows/lakefront-luxury) | Reality · English |
 | 2026-12-26 | [Milk Street Television](https://www.tvmaze.com/episodes/3775765/milk-street-television-10x17-cooking-with-honey-co) | S10E17 | [PBS](https://www.pbs.org/show/christopher-kimballs-milk-street-television/) | Documentary · English |
 | 2026-12-26 | [Campamento Desventura](https://www.tvmaze.com/episodes/3668476/campamento-desventura-5x25-whats-the-verdict) | S05E25 | YouTube | Scripted · English |
-| 2026-12-26 | [Good Morning America: Weekend Edition](https://www.tvmaze.com/episodes/3865990/good-morning-america-weekend-edition-2026-12-26-roddy-jones-katy-nastro-nicole-lapin) | S2026E103 | [ABC](https://abc.com/shows/good-morning-america) | Variety · English |
 | 2026-12-26 | [Love Is Blind: South Africa](https://www.tvmaze.com/episodes/3868244/love-is-blind-south-africa-1x10-the-reunion) | S01E10 | [Netflix](https://www.netflix.com/title/81717936) | Reality · English |
 | 2026-12-26 | [SolarBalls](https://www.tvmaze.com/episodes/3871167/solarballs-2026-12-26-what-if-proto-and-theia-were-alive-part-2) | S2026E45 | YouTube | Animation · English |
 | 2026-12-26 | [Live to Farm](https://www.tvmaze.com/episodes/3860077/live-to-farm-3x13-putt-ing-it-to-the-test) | S03E13 | Discovery | Reality · English |
@@ -105,10 +107,10 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-22 | [Only Murders in the Building](https://www.tvmaze.com/episodes/3714473/only-murders-in-the-building-6x05-forced-perspective) | S06E05 | [Hulu](https://www.hulu.com/series/only-murders-in-the-building) | Scripted · English |
 | 2026-12-22 | [The Boulet Brothers' Dragula](https://www.tvmaze.com/episodes/3838313/the-boulet-brothers-dragula-7x09-the-boulet-brothers-fairytales-of-horror) | S07E09 | Shudder | Reality · English |
 | 2026-12-22 | [Tyler Perry's Ruthless](https://www.tvmaze.com/episodes/3869985/tyler-perrys-ruthless-6x15-prisoner-of-lust) | S06E15 | [Paramount+](https://www.paramountplus.com/shows/tyler-perrys-ruthless/) | Scripted · English |
+| 2026-12-21 | [Whiskin' It All with Ms. Pat](https://www.tvmaze.com/episodes/3867237/whiskin-it-all-with-ms-pat-1x06-thou-shalt-eat) | S01E06 | VH1 | Reality · English |
 | 2026-12-21 | [Fatal Attraction](https://www.tvmaze.com/episodes/3858336/fatal-attraction-17x24-when-rumors-run-wild) | S17E24 | TV One | Documentary · English |
 | 2026-12-21 | [Harlan Coben's Final Twist](https://www.tvmaze.com/episodes/3824943/harlan-cobens-final-twist-2x11-a-family-erased) | S02E11 | [CBS](https://www.cbs.com/shows/harlan-cobens-final-twist/) | Documentary · English |
 | 2026-12-21 | [Hunt for Love: Between the Sheets](https://www.tvmaze.com/episodes/3867279/hunt-for-love-between-the-sheets-2x12-the-boy-who-took-the-plunge) | S02E12 | TLC | Reality · English |
-| 2026-12-21 | [Whiskin' It All with Ms. Pat](https://www.tvmaze.com/episodes/3867237/whiskin-it-all-with-ms-pat-1x06-thou-shalt-eat) | S01E06 | VH1 | Reality · English |
 | 2026-12-21 | [America's Funniest People](https://www.tvmaze.com/episodes/3833123/americas-funniest-people-1x12-whose-child-is-this) | S01E12 | VH1 | Reality · English |
 | 2026-12-21 | [The Fall and Rise of Reggie Dinkins](https://www.tvmaze.com/episodes/3656891/the-fall-and-rise-of-reggie-dinkins-2x07-a-spaceship-full-of-gold) | S02E07 | [NBC](https://www.nbc.com/the-fall-and-rise-of-reggie-dinkins) | Scripted · English |
 | 2026-12-21 | [90 Day: Hunt for Love](https://www.tvmaze.com/episodes/3829169/90-day-hunt-for-love-2x12-the-boy-who-took-the-plunge) | S02E12 | [TLC](https://www.tlc.com/shows/90-day-hunt-for-love) | Reality · English |
@@ -137,7 +139,6 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-20 | [Martin Scorsese Presents: The Saints](https://www.tvmaze.com/episodes/3856434/martin-scorsese-presents-the-saints-3x02-paul) | S03E02 | Fox Nation | Documentary · English |
 | 2026-12-20 | [Death Battle!](https://www.tvmaze.com/episodes/3833167/death-battle-2026-12-20-doctor-doom-vs-vecna) | S2026E12 | YouTube | Animation · English |
 | 2026-12-20 | [Open House Chicago](https://www.tvmaze.com/episodes/3867737/open-house-chicago-3x20-a-very-open-house-chicago-christmas) | S03E20 | YouTube | Reality · English |
-| 2026-12-20 | [Fashion Forward](https://www.tvmaze.com/episodes/3839643/fashion-forward-4x79-episode-79) | S04E79 | Ovation | Reality · English |
 | 2026-12-19 | [Saturday Night Live](https://www.tvmaze.com/episodes/3700605/saturday-night-live-52x09-timothee-chalamet-charli-xcx) | S52E09 | NBC | Variety · English |
 | 2026-12-19 | [On Patrol: Live](https://www.tvmaze.com/episodes/3855553/on-patrol-live-5x42-542) | S05E42 | REELZ | Reality · English |
 | 2026-12-19 | [Storage Wars](https://www.tvmaze.com/episodes/3845270/storage-wars-19x04-bid-loudly-and-carry-a-big-stick) | S19E04 | A&amp;E | Reality · English |
@@ -145,6 +146,7 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-19 | [On Patrol: First Shift](https://www.tvmaze.com/episodes/3843410/on-patrol-first-shift-5x42-542) | S05E42 | REELZ | Reality · English |
 | 2026-12-19 | [Storage Wars: Back to the Locker](https://www.tvmaze.com/episodes/3845269/storage-wars-back-to-the-locker-4x04-darrells-vintage-vaults) | S04E04 | A&amp;E | Reality · English |
 | 2026-12-19 | [Cook's Country from America's Test Kitchen](https://www.tvmaze.com/episodes/3771579/cooks-country-from-americas-test-kitchen-19x11-glazed-ham-and-gratin-for-a-crowd) | S19E11 | PBS | Reality · English |
+| 2026-12-19 | [America's Test Kitchen](https://www.tvmaze.com/episodes/3772173/americas-test-kitchen-27x11-a-showstopping-holiday-feast) | S27E11 | PBS | Reality · English |
 | 2026-12-19 | [MotorWeek](https://www.tvmaze.com/episodes/3871315/motorweek-46x15-2026-lexus-is-350-f-sport-2027-ram-1500-trx-srt) | S46E15 | PBS | Reality · English |
 | 2026-12-19 | [We Baby Bears](https://www.tvmaze.com/episodes/3637592/we-baby-bears-2x39-the-box-and-the-fox) | S02E39 | [Cartoon Network](https://www.cartoonnetwork.com/video/We-Baby-Bears/index.html) | Animation · English |
 | 2026-12-19 | [Mujeres Asesinas](https://www.tvmaze.com/episodes/3806696/mujeres-asesinas-4x08-reyna) | S04E08 | [ViX](https://vix.com/es-es/detail/series-3974) | Scripted · Spanish |

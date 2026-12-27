@@ -1,6 +1,6 @@
 # WEPA · Recent movies
 
-**114 titles · U.S. charts · 2026-07-01 to 2026-12-27**
+**113 titles · U.S. charts · 2026-07-01 to 2026-12-27**
 
 [Recent series](WATCH.md) · [Playable in Lit](GUIDE.md) · [Setup](README.md)
 
@@ -44,7 +44,6 @@ For more no-cost options, browse [Tubi recently added](https://tubitv.com/catego
 | 2026-10-30 | [The Mongoose](https://itunes.apple.com/us/movie/the-mongoose/id6828622577?uo=2) | Drama |
 | 2026-10-30 | [The Only Living Pickpocket in New York](https://itunes.apple.com/us/movie/the-only-living-pickpocket-in-new-york/id6837132178?uo=2) | Drama |
 | 2026-10-28 | [Breeder](https://itunes.apple.com/us/movie/breeder/id6826382587?uo=2) | Horror |
-| 2026-10-28 | [Closure](https://itunes.apple.com/us/movie/closure/id6825959879?uo=2) | Documentary |
 | 2026-10-23 | [A Talent for Murder](https://itunes.apple.com/us/movie/a-talent-for-murder/id6824669312?uo=2) | Thriller |
 | 2026-10-23 | [Clayface](https://itunes.apple.com/us/movie/clayface/id6820783850?uo=2) | Horror |
 | 2026-10-23 | [Fatherland](https://itunes.apple.com/us/movie/fatherland/id6823626557?uo=2) | Drama |
@@ -76,6 +75,7 @@ For more no-cost options, browse [Tubi recently added](https://tubitv.com/catego
 | 2026-09-25 | [Heart of the Beast](https://itunes.apple.com/us/movie/heart-of-the-beast/id6808370288?uo=2) | Action &amp; Adventure |
 | 2026-09-25 | [Never After Dark](https://itunes.apple.com/us/movie/never-after-dark/id6815076553?uo=2) | Horror |
 | 2026-09-25 | [Primetime](https://itunes.apple.com/us/movie/primetime/id6817876384?uo=2) | Thriller |
+| 2026-09-25 | [The Incomer](https://itunes.apple.com/us/movie/the-incomer/id6814549351?uo=2) | Comedy |
 | 2026-09-24 | [Peaking: Psychedelics and the Pursuit of Happiness](https://itunes.apple.com/us/movie/peaking-psychedelics-and-the-pursuit-of-happiness/id6837302933?uo=2) | Documentary |
 | 2026-09-24 | [Your Mother Your Mother Your Mother](https://itunes.apple.com/us/movie/your-mother-your-mother-your-mother/id6816251186?uo=2) | Action &amp; Adventure |
 | 2026-09-19 | [Actually, It Is Rocket Science](https://itunes.apple.com/us/movie/actually-it-is-rocket-science/id6831478435?uo=2) | Documentary |
@@ -122,7 +122,6 @@ For more no-cost options, browse [Tubi recently added](https://tubitv.com/catego
 | 2026-07-10 | [The Invite](https://itunes.apple.com/us/movie/the-invite/id6786801261?uo=2) | Comedy |
 | 2026-07-10 | [The Isolate Thief](https://itunes.apple.com/us/movie/the-isolate-thief/id6785937506?uo=2) | Western |
 | 2026-07-03 | [Mary Oliver: Saved by the Beauty of the World](https://itunes.apple.com/us/movie/mary-oliver-saved-by-the-beauty-of-the-world/id1896866392?uo=2) | Documentary |
-| 2026-07-03 | [Young Washington](https://itunes.apple.com/us/movie/young-washington/id6781748241?uo=2) | Action &amp; Adventure |
 | 2026-07-01 | [Minions &amp; Monsters](https://itunes.apple.com/us/movie/minions-monsters/id6779829484?uo=2) | Kids &amp; Family |
 
 ---
