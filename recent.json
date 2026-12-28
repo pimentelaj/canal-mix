@@ -1,5 +1,18 @@
 [
   {
+    "id": "dn.2026-12-28",
+    "name": "Democracy Now! - 2026-12-28",
+    "url": "https://dts.podtrac.com/redirect.mp4/democracynow.cachefly.net/democracynow/video-podcast/dn2026-1228.mp4",
+    "evidence": "https://www.democracynow.org/shows/2026/12/28",
+    "duration": 3540,
+    "group": "episode",
+    "via": "democracy",
+    "language": "English",
+    "date": "2026-12-28",
+    "license": "CC BY-NC-ND 3.0 US",
+    "feed": "dn"
+  },
+  {
     "id": "dn.2026-12-25",
     "name": "Democracy Now! - 2026-12-25",
     "url": "https://dts.podtrac.com/redirect.mp4/democracynow.cachefly.net/democracynow/video-podcast/dn2026-1225.mp4",

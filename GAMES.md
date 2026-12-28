@@ -1,71 +1,12 @@
 # WEPA · Game board
 
-**2026-12-27 to 2026-12-29 · Eastern time** · [Find your team](TEAMS.md) · [Lit channels](GUIDE.md)
+**2026-12-28 to 2026-12-30 · Eastern time** · [Find your team](TEAMS.md) · [Lit channels](GUIDE.md)
 
 Select a matchup for game details or a league for team schedules. These are U.S. TV and streaming listings, not direct streams. A subscription or local access may be required. NFL Network is not the free NFL Channel. Times and TV assignments can change.
 
 [NFL](TEAMS.md#nfl) · [NBA](TEAMS.md#nba) · [WNBA](TEAMS.md#wnba) · [MLB](TEAMS.md#mlb) · [NHL](TEAMS.md#nhl) · [MLS](TEAMS.md#mls) · [Premier League](TEAMS.md#premier-league) · [LaLiga](TEAMS.md#laliga) · [Liga MX](TEAMS.md#liga-mx) · [Colombia](TEAMS.md#colombia) · [Serie A](TEAMS.md#serie-a) · [Championship](TEAMS.md#championship) · [Chile](TEAMS.md#chile) · [Ecuador](TEAMS.md#ecuador) · [NWSL](TEAMS.md#nwsl) · [Bundesliga](TEAMS.md#bundesliga) · [Ligue 1](TEAMS.md#ligue-1) · [Argentina](TEAMS.md#argentina) · [Brazil](TEAMS.md#brazil) · [Portugal](TEAMS.md#portugal)
 
 [All sports on TV](https://www.espn.com/where-to-watch) · [NFL viewing options](https://www.nfl.com/ways-to-watch/team-schedule) · [PGA Tour](https://www.espn.com/where-to-watch/leagues/pga)
-
-## Sunday, December 27
-
-### [NFL](TEAMS.md#nfl)
-
-| ET | Game details | Listed networks |
-|---|---|---|
-| 1:00 PM | [Tampa Bay Buccaneers at Atlanta Falcons](https://www.espn.com/nfl/game/_/gameId/401873146/buccaneers-falcons) | CBS |
-| 1:00 PM | [Los Angeles Chargers at Miami Dolphins](https://www.espn.com/nfl/game/_/gameId/401873150/chargers-dolphins) | Fox |
-| 1:00 PM | [Arizona Cardinals at New Orleans Saints](https://www.espn.com/nfl/game/_/gameId/401873148/cardinals-saints) | Fox |
-| 1:00 PM | [New England Patriots at New York Jets](https://www.espn.com/nfl/game/_/gameId/401873151/patriots-jets) | CBS |
-| 1:00 PM | [Carolina Panthers at Pittsburgh Steelers](https://www.espn.com/nfl/game/_/gameId/401873144/panthers-steelers) | Fox |
-| 1:00 PM | [Cleveland Browns at Baltimore Ravens](https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens) | CBS |
-| 4:05 PM | [Tennessee Titans at Las Vegas Raiders](https://www.espn.com/nfl/game/_/gameId/401873152/titans-raiders) | Fox |
-| 4:25 PM | [San Francisco 49ers at Kansas City Chiefs](https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs) | CBS |
-| 8:20 PM | [Jacksonville Jaguars at Dallas Cowboys](https://www.espn.com/nfl/game/_/gameId/401873154/jaguars-cowboys) | NBC |
-
-### [NBA](TEAMS.md#nba)
-
-| ET | Game details | Listed networks |
-|---|---|---|
-| 3:30 PM | [Oklahoma City Thunder at Houston Rockets](https://www.espn.com/nba/game/_/gameId/401910195/thunder-rockets) | KSBI, Thunder App |
-| 6:00 PM | [Washington Wizards at Cleveland Cavaliers](https://www.espn.com/nba/game/_/gameId/401910196/wizards-cavaliers) | DAZN CLE, MNMT |
-| 6:00 PM | [Charlotte Hornets at Miami Heat](https://www.espn.com/nba/game/_/gameId/401910197/hornets-heat) | Check listings |
-| 6:00 PM | [Brooklyn Nets at New York Knicks](https://www.espn.com/nba/game/_/gameId/401910198/nets-knicks) | DAZN (YES) |
-| 6:00 PM | [Milwaukee Bucks at Orlando Magic](https://www.espn.com/nba/game/_/gameId/401910199/bucks-magic) | MyMi, Bucks App |
-| 6:00 PM | [Utah Jazz at Sacramento Kings](https://www.espn.com/nba/game/_/gameId/401910200/jazz-kings) | KJZZ-TV, Jazz+ |
-| 7:00 PM | [Portland Trail Blazers at Detroit Pistons](https://www.espn.com/nba/game/_/gameId/401910201/trail-blazers-pistons) | BlazerVision |
-| 7:00 PM | [Atlanta Hawks at San Antonio Spurs](https://www.espn.com/nba/game/_/gameId/401910202/hawks-spurs) | DAZN SAS |
-| 8:00 PM | [Indiana Pacers at Denver Nuggets](https://www.espn.com/nba/game/_/gameId/401910203/pacers-nuggets) | DAZN IND |
-| 8:30 PM | [Minnesota Timberwolves at Golden State Warriors](https://www.espn.com/nba/game/_/gameId/401910204/timberwolves-warriors) | DAZN MIN |
-| 9:00 PM | [Philadelphia 76ers at LA Clippers](https://www.espn.com/nba/game/_/gameId/401910205/76ers-clippers) | ClipperVision |
-| 9:00 PM | [Memphis Grizzlies at Los Angeles Lakers](https://www.espn.com/nba/game/_/gameId/401910206/grizzlies-lakers) | NBA TV, Spectrum Sports Net, Spectrum Sports Net +, DAZN MEM |
-
-### [NHL](TEAMS.md#nhl)
-
-| ET | Game details | Listed networks |
-|---|---|---|
-| 3:00 PM | [Philadelphia Flyers at Chicago Blackhawks](https://www.espn.com/nhl/game/_/gameId/401893005/flyers-blackhawks) | ESPN+, NBC Sports Phil, CHSN |
-| 5:00 PM | [New York Rangers at St. Louis Blues](https://www.espn.com/nhl/game/_/gameId/401893007/rangers-blues) | ESPN+, MSG2, Blues App, BN+ |
-| 6:00 PM | [Edmonton Oilers at Columbus Blue Jackets](https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets) | ESPN+, CBJNHL |
-| 7:00 PM | [Dallas Stars at Montreal Canadiens](https://www.espn.com/nhl/game/_/gameId/401893008/stars-canadiens) | ESPN+, Prime Video (Local) |
-| 7:00 PM | [Boston Bruins at New Jersey Devils](https://www.espn.com/nhl/game/_/gameId/401893009/bruins-devils) | ESPN+, MSGSN, NESN |
-| 7:00 PM | [Ottawa Senators at New York Islanders](https://www.espn.com/nhl/game/_/gameId/401893010/senators-islanders) | ESPN+, MSG2 |
-| 8:00 PM | [Colorado Avalanche at Anaheim Ducks](https://www.espn.com/nhl/game/_/gameId/401893011/avalanche-ducks) | ESPN+, KTTV, Altitude 2 Sports, Prime Video (Local) |
-
-### [Premier League](TEAMS.md#premier-league)
-
-| ET | Game details | Listed networks |
-|---|---|---|
-| 9:00 AM | [Chelsea at Coventry City](https://www.espn.com/soccer/match/_/gameId/401878736/chelsea-coventry-city) | USA Net, Tele |
-| 11:30 AM | Nottingham Forest at Manchester United | USA Net, Tele |
-| 2:00 PM | [Arsenal at Crystal Palace](https://www.espn.com/soccer/match/_/gameId/401878735/arsenal-crystal-palace) | NBC, Tele |
-
-### [Portugal](TEAMS.md#portugal)
-
-| ET | Game details | Listed networks |
-|---|---|---|
-| 10:30 AM | Estrela at Santa Clara | Check listings |
 
 ## Monday, December 28
 
@@ -88,7 +29,7 @@ Select a matchup for game details or a league for team schedules. These are U.S.
 
 | ET | Game details | Listed networks |
 |---|---|---|
-| 2:00 PM | [Vegas Golden Knights at Minnesota Wild](https://www.espn.com/nhl/game/_/gameId/401893012/golden-knights-wild) | ESPN+, Scripps Sports, MINNHL |
+| 2:00 PM | Vegas Golden Knights at Minnesota Wild | ESPN+, Scripps Sports, MINNHL |
 | 7:00 PM | [Detroit Red Wings at Buffalo Sabres](https://www.espn.com/nhl/game/_/gameId/401893013/red-wings-sabres) | ESPN+, MSGB, DSN |
 | 7:00 PM | [Nashville Predators at Florida Panthers](https://www.espn.com/nhl/game/_/gameId/401893014/predators-panthers) | ESPN+, Scripps Sports |
 | 7:00 PM | [Edmonton Oilers at Washington Capitals](https://www.espn.com/nhl/game/_/gameId/401893015/oilers-capitals) | ESPN+, MNMT |
@@ -101,7 +42,7 @@ Select a matchup for game details or a league for team schedules. These are U.S.
 | ET | Game details | Listed networks |
 |---|---|---|
 | 1:00 PM | [Braga at Maritimo](https://www.espn.com/soccer/match/_/gameId/401885354/braga-maritimo) | Check listings |
-| 1:45 PM | [Arouca at Gil Vicente](https://www.espn.com/soccer/match/_/gameId/401885355/arouca-gil-vicente) | Check listings |
+| 1:45 PM | Arouca at Gil Vicente | Check listings |
 | 3:45 PM | [C.D. Nacional at FC Porto](https://www.espn.com/soccer/match/_/gameId/401885352/cd-nacional-fc-porto) | Check listings |
 
 ## Tuesday, December 29
@@ -167,6 +108,47 @@ Select a matchup for game details or a league for team schedules. These are U.S.
 |---|---|---|
 | 1:45 PM | [FC Famalicao at Casa Pia](https://www.espn.com/soccer/match/_/gameId/401885357/fc-famalicao-casa-pia) | Check listings |
 | 3:45 PM | [Sporting CP at Benfica](https://www.espn.com/soccer/match/_/gameId/401885350/sporting-cp-benfica) | Check listings |
+
+## Wednesday, December 30
+
+### [NBA](TEAMS.md#nba)
+
+| ET | Game details | Listed networks |
+|---|---|---|
+| 7:00 PM | [New Orleans Pelicans at Detroit Pistons](https://www.espn.com/nba/game/_/gameId/401910220/pelicans-pistons) | GCSEN, Pelicans.com |
+| 7:30 PM | [Washington Wizards at Toronto Raptors](https://www.espn.com/nba/game/_/gameId/401910221/wizards-raptors) | NBA TV, MNMT |
+| 8:00 PM | [Boston Celtics at Chicago Bulls](https://www.espn.com/nba/game/_/gameId/401910222/celtics-bulls) | Check listings |
+| 9:00 PM | [Philadelphia 76ers at Phoenix Suns](https://www.espn.com/nba/game/_/gameId/401910223/76ers-suns) | Suns Live, Arizona's Family 3TV |
+| 9:00 PM | [New York Knicks at Utah Jazz](https://www.espn.com/nba/game/_/gameId/401910224/knicks-jazz) | KJZZ-TV, Jazz+ |
+| 10:00 PM | [Houston Rockets at Golden State Warriors](https://www.espn.com/nba/game/_/gameId/401910225/rockets-warriors) | NBA TV |
+
+### [NHL](TEAMS.md#nhl)
+
+| ET | Game details | Listed networks |
+|---|---|---|
+| 4:00 PM | [Washington Capitals at New York Islanders](https://www.espn.com/nhl/game/_/gameId/401893030/capitals-islanders) | ESPN+, MSGSN, MNMT |
+| 7:00 PM | [Buffalo Sabres at Florida Panthers](https://www.espn.com/nhl/game/_/gameId/401893031/sabres-panthers) | ESPN+, MSGB, Scripps Sports |
+| 7:30 PM | [Edmonton Oilers at Boston Bruins](https://www.espn.com/nhl/game/_/gameId/401893032/oilers-bruins) | ESPN+, NESN |
+| 9:30 PM | [Seattle Kraken at Vancouver Canucks](https://www.espn.com/nhl/game/_/gameId/401893033/kraken-canucks) | ESPN+, KONG, Prime Video (Local) |
+| 10:00 PM | [Toronto Maple Leafs at Los Angeles Kings](https://www.espn.com/nhl/game/_/gameId/401893034/maple-leafs-kings) | ESPN+, ABTV |
+
+### [Premier League](TEAMS.md#premier-league)
+
+| ET | Game details | Listed networks |
+|---|---|---|
+| 2:30 PM | [Brentford at Coventry City](https://www.espn.com/soccer/match/_/gameId/401878730/brentford-coventry-city) | Peacock |
+| 2:30 PM | [AFC Bournemouth at Crystal Palace](https://www.espn.com/soccer/match/_/gameId/401879193/afc-bournemouth-crystal-palace) | Peacock |
+| 2:30 PM | [Arsenal at Fulham](https://www.espn.com/soccer/match/_/gameId/401879191/arsenal-fulham) | Peacock |
+| 2:30 PM | [Sunderland at Manchester United](https://www.espn.com/soccer/match/_/gameId/401879188/sunderland-manchester-united) | Peacock |
+| 2:30 PM | [Nottingham Forest at Newcastle United](https://www.espn.com/soccer/match/_/gameId/401879187/nottingham-forest-newcastle-united) | Peacock |
+| 3:15 PM | [Liverpool at Aston Villa](https://www.espn.com/soccer/match/_/gameId/401879194/liverpool-aston-villa) | USA Net, Universo |
+| 3:15 PM | [Chelsea at Ipswich Town](https://www.espn.com/soccer/match/_/gameId/401879189/chelsea-ipswich-town) | Peacock |
+
+### [Portugal](TEAMS.md#portugal)
+
+| ET | Game details | Listed networks |
+|---|---|---|
+| 3:15 PM | [Alverca at Estoril](https://www.espn.com/soccer/match/_/gameId/401885356/alverca-estoril) | Check listings |
 
 ---
 

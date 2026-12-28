@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-27",
+  "asof": "2026-12-28",
   "movies": [
     {
       "name": "Spin Wars",
@@ -34,6 +34,14 @@
       "page": "https://itunes.apple.com/us/movie/killing-castro/id6842096476?uo=2"
     },
     {
+      "name": "Dune: The Real Story",
+      "day": "2026-12-07",
+      "genres": [
+        "Documentary"
+      ],
+      "page": "https://itunes.apple.com/us/movie/dune-the-real-story/id6823661992?uo=2"
+    },
+    {
       "name": "Club Kid",
       "day": "2026-12-04",
       "genres": [
@@ -48,22 +56,6 @@
         "Thriller"
       ],
       "page": "https://itunes.apple.com/us/movie/de-gaulle-part-ii-liberty/id6830412128?uo=2"
-    },
-    {
-      "name": "Nativity!",
-      "day": "2026-12-01",
-      "genres": [
-        "Comedy"
-      ],
-      "page": "https://itunes.apple.com/us/movie/nativity/id6841548385?uo=2"
-    },
-    {
-      "name": "The Ether Ship",
-      "day": "2026-12-01",
-      "genres": [
-        "Documentary"
-      ],
-      "page": "https://itunes.apple.com/us/movie/the-ether-ship/id6829064411?uo=2"
     },
     {
       "name": "The Vile",
@@ -112,6 +104,14 @@
         "Holiday"
       ],
       "page": "https://itunes.apple.com/us/movie/oh-season/id6830287222?uo=2"
+    },
+    {
+      "name": "The Hunger Games: Sunrise on the Reaping",
+      "day": "2026-11-20",
+      "genres": [
+        "Action & Adventure"
+      ],
+      "page": "https://itunes.apple.com/us/movie/the-hunger-games-sunrise-on-the-reaping/id6833116258?uo=2"
     },
     {
       "name": "The Last Temptation of Becky",
@@ -232,14 +232,6 @@
         "Comedy"
       ],
       "page": "https://itunes.apple.com/us/movie/the-cat-in-the-hat/id6823693602?uo=2"
-    },
-    {
-      "name": "Ebenezer Scrooge: A Christmas Carol Horror",
-      "day": "2026-10-30",
-      "genres": [
-        "Horror"
-      ],
-      "page": "https://itunes.apple.com/us/movie/ebenezer-scrooge-a-christmas-carol-horror/id6830259751?uo=2"
     },
     {
       "name": "If I Go Will They Miss Me",
@@ -482,14 +474,6 @@
       "page": "https://itunes.apple.com/us/movie/verity/id6808034868?uo=2"
     },
     {
-      "name": "Funny Money: The Dane Cook Story",
-      "day": "2026-09-26",
-      "genres": [
-        "Documentary"
-      ],
-      "page": "https://itunes.apple.com/us/movie/funny-money-the-dane-cook-story/id6802820617?uo=2"
-    },
-    {
       "name": "Forgotten Island",
       "day": "2026-09-25",
       "genres": [
@@ -544,6 +528,14 @@
         "Action & Adventure"
       ],
       "page": "https://itunes.apple.com/us/movie/your-mother-your-mother-your-mother/id6816251186?uo=2"
+    },
+    {
+      "name": "Boorman and the Devil",
+      "day": "2026-09-22",
+      "genres": [
+        "Documentary"
+      ],
+      "page": "https://itunes.apple.com/us/movie/boorman-and-the-devil/id6805276164?uo=2"
     },
     {
       "name": "Actually, It Is Rocket Science",
@@ -802,6 +794,14 @@
       "page": "https://itunes.apple.com/us/movie/the-rivals-of-amziah-king/id6801665221?uo=2"
     },
     {
+      "name": "Cookie Queens",
+      "day": "2026-08-07",
+      "genres": [
+        "Documentary"
+      ],
+      "page": "https://itunes.apple.com/us/movie/cookie-queens/id6790555697?uo=2"
+    },
+    {
       "name": "Ice Cream Man",
       "day": "2026-08-07",
       "genres": [
@@ -888,25 +888,362 @@
         "Western"
       ],
       "page": "https://itunes.apple.com/us/movie/the-isolate-thief/id6785937506?uo=2"
-    },
-    {
-      "name": "Mary Oliver: Saved by the Beauty of the World",
-      "day": "2026-07-03",
-      "genres": [
-        "Documentary"
-      ],
-      "page": "https://itunes.apple.com/us/movie/mary-oliver-saved-by-the-beauty-of-the-world/id1896866392?uo=2"
-    },
-    {
-      "name": "Minions & Monsters",
-      "day": "2026-07-01",
-      "genres": [
-        "Kids & Family"
-      ],
-      "page": "https://itunes.apple.com/us/movie/minions-monsters/id6779829484?uo=2"
     }
   ],
   "shows": [
+    {
+      "show": 75194,
+      "name": "Beyond the Gates",
+      "type": "Scripted",
+      "genres": [
+        "Drama",
+        "Family"
+      ],
+      "network": "CBS",
+      "official": "https://www.cbs.com/shows/beyond-the-gates/",
+      "season": 2026,
+      "number": 238,
+      "day": "2026-12-28",
+      "stamp": 1798484400.0,
+      "page": "https://www.tvmaze.com/episodes/3859656/beyond-the-gates-2026-12-28-episode-437",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 4189,
+      "name": "General Hospital",
+      "type": "Scripted",
+      "genres": [
+        "Drama",
+        "Medical"
+      ],
+      "network": "ABC",
+      "official": "",
+      "season": 2026,
+      "number": 250,
+      "day": "2026-12-28",
+      "stamp": 1798484400.0,
+      "page": "https://www.tvmaze.com/episodes/3860510/general-hospital-2026-12-28-ep-16115",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 806,
+      "name": "The Bold and the Beautiful",
+      "type": "Scripted",
+      "genres": [
+        "Drama",
+        "Family",
+        "Romance"
+      ],
+      "network": "CBS",
+      "official": "https://www.cbs.com/shows/the_bold_and_the_beautiful/",
+      "season": 2026,
+      "number": 252,
+      "day": "2026-12-28",
+      "stamp": 1798482600.0,
+      "page": "https://www.tvmaze.com/episodes/3867207/the-bold-and-the-beautiful-2026-12-28-ep-9936",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 4344,
+      "name": "The Young and the Restless",
+      "type": "Scripted",
+      "genres": [
+        "Drama",
+        "Family",
+        "Romance"
+      ],
+      "network": "CBS",
+      "official": "",
+      "season": 2026,
+      "number": 252,
+      "day": "2026-12-28",
+      "stamp": 1798479000.0,
+      "page": "https://www.tvmaze.com/episodes/3867200/the-young-and-the-restless-2026-12-28-ep-13534",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 812,
+      "name": "Days of Our Lives",
+      "type": "Scripted",
+      "genres": [
+        "Drama",
+        "Family",
+        "Romance"
+      ],
+      "network": "Peacock",
+      "official": "https://www.peacocktv.com/stream-tv/days-of-our-lives",
+      "season": 2026,
+      "number": 258,
+      "day": "2026-12-28",
+      "stamp": 1798477200.0,
+      "page": "https://www.tvmaze.com/episodes/3840789/days-of-our-lives-2026-12-28-ep-15540",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 78966,
+      "name": "Here Come the Irish",
+      "type": "Documentary",
+      "genres": [
+        "Sports"
+      ],
+      "network": "Peacock",
+      "official": "https://www.peacocktv.com/watch-online/tv/here-come-the-irish/5149715014807649112",
+      "season": 3,
+      "number": 3,
+      "day": "2026-12-28",
+      "stamp": 1798477200.0,
+      "page": "https://www.tvmaze.com/episodes/3866071/here-come-the-irish-3x03-irish-go-west",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 85351,
+      "name": "One Night in Idaho: The College Murders",
+      "type": "Documentary",
+      "genres": [
+        "Crime",
+        "History"
+      ],
+      "network": "Prime Video",
+      "official": "",
+      "season": 2,
+      "number": 3,
+      "day": "2026-12-28",
+      "stamp": 1798459200.0,
+      "page": "https://www.tvmaze.com/episodes/3873888/one-night-in-idaho-the-college-murders-2x03-episode-3",
+      "language": "English",
+      "section": "Season premieres"
+    },
+    {
+      "show": 90999,
+      "name": "Tom Scott: England",
+      "type": "Documentary",
+      "genres": [
+        "Travel"
+      ],
+      "network": "Nebula",
+      "official": "",
+      "season": 1,
+      "number": 41,
+      "day": "2026-12-28",
+      "stamp": 1798459200.0,
+      "page": "https://www.tvmaze.com/episodes/3869506/tom-scott-england-1x41-pulling-out-all-the-stops-makes-it-sound-worse",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 92484,
+      "name": "Late Night Law",
+      "type": "Reality",
+      "genres": [
+        "Reality"
+      ],
+      "network": "A&E",
+      "official": "",
+      "season": 4,
+      "number": 6,
+      "day": "2026-12-27",
+      "stamp": 1798426800.0,
+      "page": "https://www.tvmaze.com/episodes/3811777/late-night-law-4x06-violent-threats",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 1390,
+      "name": "Sister Wives",
+      "type": "Reality",
+      "genres": [
+        "Reality"
+      ],
+      "network": "TLC",
+      "official": "",
+      "season": 21,
+      "number": 13,
+      "day": "2026-12-27",
+      "stamp": 1798426800.0,
+      "page": "https://www.tvmaze.com/episodes/3855050/sister-wives-21x13-all-i-want-is-honesty",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 95132,
+      "name": "Fixer Upper: Chip Bought a Mansion",
+      "type": "Reality",
+      "genres": [
+        "DIY"
+      ],
+      "network": "Magnolia Network",
+      "official": "",
+      "season": 1,
+      "number": 2,
+      "day": "2026-12-27",
+      "stamp": 1798425000.0,
+      "page": "https://www.tvmaze.com/episodes/3794671/fixer-upper-chip-bought-a-mansion-1x02-lakefront-living",
+      "language": "English",
+      "section": "Series premieres"
+    },
+    {
+      "show": 58638,
+      "name": "Grimsburg",
+      "type": "Animation",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "network": "FOX",
+      "official": "https://www.fox.com/grimsburg/",
+      "season": 3,
+      "number": 13,
+      "day": "2026-12-27",
+      "stamp": 1798425000.0,
+      "page": "https://www.tvmaze.com/episodes/3843193/grimsburg-3x13-prostate-of-mind",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 65072,
+      "name": "Universal Basic Guys",
+      "type": "Animation",
+      "genres": [
+        "Comedy"
+      ],
+      "network": "FOX",
+      "official": "https://www.fox.com/universal-basic-guys/",
+      "season": 3,
+      "number": 13,
+      "day": "2026-12-27",
+      "stamp": 1798423200.0,
+      "page": "https://www.tvmaze.com/episodes/3848578/universal-basic-guys-3x13-ring-of-dreams",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 63266,
+      "name": "Animal Control",
+      "type": "Scripted",
+      "genres": [
+        "Comedy"
+      ],
+      "network": "FOX",
+      "official": "https://www.fox.com/detail/series/SER002759ZZTO/animal-control",
+      "season": 5,
+      "number": 12,
+      "day": "2026-12-27",
+      "stamp": 1798421400.0,
+      "page": "https://www.tvmaze.com/episodes/3819148/animal-control-5x12-coyotes-and-chicken-bones",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 6865,
+      "name": "Kennedy Center Honors",
+      "type": "Variety",
+      "genres": [
+        "Variety"
+      ],
+      "network": "CBS",
+      "official": "",
+      "season": 2026,
+      "number": 1,
+      "day": "2026-12-27",
+      "stamp": 1798421400.0,
+      "page": "https://www.tvmaze.com/episodes/3824826/kennedy-center-honors-2026-12-27-the-49th-annual-kennedy-center-honors",
+      "language": "English",
+      "section": "Season premieres"
+    },
+    {
+      "show": 42175,
+      "name": "90 Day Fiancé: The Other Way",
+      "type": "Reality",
+      "genres": [
+        "Romance",
+        "Travel"
+      ],
+      "network": "TLC",
+      "official": "",
+      "season": 8,
+      "number": 13,
+      "day": "2026-12-27",
+      "stamp": 1798419600.0,
+      "page": "https://www.tvmaze.com/episodes/3855046/90-day-fiance-the-other-way-8x13-nonsense-instability",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 31218,
+      "name": "American Pickers: Best Of",
+      "type": "Reality",
+      "genres": [
+        "Travel",
+        "History"
+      ],
+      "network": "History",
+      "official": "",
+      "season": 8,
+      "number": 16,
+      "day": "2026-12-27",
+      "stamp": 1798419600.0,
+      "page": "https://www.tvmaze.com/episodes/3868843/american-pickers-best-of-8x16-bright-lights-big-picks",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 88549,
+      "name": "Baddies USA",
+      "type": "Reality",
+      "genres": [
+        "Reality"
+      ],
+      "network": "Zeus",
+      "official": "",
+      "season": 3,
+      "number": 9,
+      "day": "2026-12-27",
+      "stamp": 1798419600.0,
+      "page": "https://www.tvmaze.com/episodes/3839703/baddies-usa-3x09-episode-9",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 12135,
+      "name": "Home Town",
+      "type": "Reality",
+      "genres": [
+        "DIY"
+      ],
+      "network": "HGTV",
+      "official": "",
+      "season": 11,
+      "number": 1,
+      "day": "2026-12-27",
+      "stamp": 1798419600.0,
+      "page": "https://www.tvmaze.com/episodes/3823918/home-town-11x01-house-full-of-memories",
+      "language": "English",
+      "section": "Season premieres"
+    },
+    {
+      "show": 83,
+      "name": "The Simpsons",
+      "type": "Animation",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "network": "FOX",
+      "official": "",
+      "season": 38,
+      "number": 13,
+      "day": "2026-12-27",
+      "stamp": 1798419600.0,
+      "page": "https://www.tvmaze.com/episodes/3848577/the-simpsons-38x13-lock-stock-and-one-stupid-narrator",
+      "language": "English",
+      "section": "New episodes"
+    },
     {
       "show": 85487,
       "name": "Batman Exordium",
@@ -959,8 +1296,25 @@
       "section": "New episodes"
     },
     {
+      "show": 96607,
+      "name": "Animal Oddballs",
+      "type": "Documentary",
+      "genres": [
+        "Documentary"
+      ],
+      "network": "National Geographic",
+      "official": "",
+      "season": 1,
+      "number": 3,
+      "day": "2026-12-26",
+      "stamp": 1798342500.0,
+      "page": "https://www.tvmaze.com/episodes/3867722/animal-oddballs-1x03-scrappy-eaters",
+      "language": "English",
+      "section": "Series premieres"
+    },
+    {
       "show": 75058,
-      "name": "Ainsley MacGregor Mysteries",
+      "name": "Ainsley McGregor Mysteries",
       "type": "Scripted",
       "genres": [
         "Crime",
@@ -972,7 +1326,7 @@
       "number": 2,
       "day": "2026-12-26",
       "stamp": 1798336800.0,
-      "page": "https://www.tvmaze.com/episodes/3681759/ainsley-macgregor-mysteries-2026-12-26-a-case-for-the-model-maker",
+      "page": "https://www.tvmaze.com/episodes/3681759/ainsley-mcgregor-mysteries-2026-12-26-a-case-for-the-model-maker",
       "language": "English",
       "section": "New episodes"
     },
@@ -1185,25 +1539,6 @@
       "section": "New episodes"
     },
     {
-      "show": 812,
-      "name": "Days of Our Lives",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Family",
-        "Romance"
-      ],
-      "network": "Peacock",
-      "official": "https://www.peacocktv.com/stream-tv/days-of-our-lives",
-      "season": 2026,
-      "number": 257,
-      "day": "2026-12-25",
-      "stamp": 1798218000.0,
-      "page": "https://www.tvmaze.com/episodes/3840788/days-of-our-lives-2026-12-25-ep-15539",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
       "show": 89066,
       "name": "Inside the College Football Playoff",
       "type": "Documentary",
@@ -1319,7 +1654,7 @@
         "Supernatural"
       ],
       "network": "HBO Max",
-      "official": "https://www.hbomax.com/shows/harry-potter/9d3f89d6-da94-4780-88d1-d12a36887992",
+      "official": "https://www.hbomax.com/show/9d3f89d6-da94-4780-88d1-d12a36887992",
       "season": 1,
       "number": 2,
       "day": "2026-12-25",
@@ -1361,44 +1696,6 @@
       "day": "2026-12-24",
       "stamp": 1798164000.0,
       "page": "https://www.tvmaze.com/episodes/3824817/my-favorite-murder-1x04-brooklyn",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 806,
-      "name": "The Bold and the Beautiful",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Family",
-        "Romance"
-      ],
-      "network": "CBS",
-      "official": "https://www.cbs.com/shows/the_bold_and_the_beautiful/",
-      "season": 2026,
-      "number": 251,
-      "day": "2026-12-24",
-      "stamp": 1798137000.0,
-      "page": "https://www.tvmaze.com/episodes/3867206/the-bold-and-the-beautiful-2026-12-24-ep-9935",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 4344,
-      "name": "The Young and the Restless",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Family",
-        "Romance"
-      ],
-      "network": "CBS",
-      "official": "",
-      "season": 2026,
-      "number": 251,
-      "day": "2026-12-24",
-      "stamp": 1798133400.0,
-      "page": "https://www.tvmaze.com/episodes/3867199/the-young-and-the-restless-2026-12-24-ep-13533",
       "language": "English",
       "section": "New episodes"
     },
@@ -1611,42 +1908,6 @@
       "day": "2026-12-23",
       "stamp": 1798074000.0,
       "page": "https://www.tvmaze.com/episodes/3838302/the-real-housewives-of-salt-lake-city-7x15-your-energy-is-tragic-tragic",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 75194,
-      "name": "Beyond the Gates",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Family"
-      ],
-      "network": "CBS",
-      "official": "https://www.cbs.com/shows/beyond-the-gates/",
-      "season": 2026,
-      "number": 237,
-      "day": "2026-12-23",
-      "stamp": 1798052400.0,
-      "page": "https://www.tvmaze.com/episodes/3859653/beyond-the-gates-2026-12-23-episode-436",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 4189,
-      "name": "General Hospital",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Medical"
-      ],
-      "network": "ABC",
-      "official": "",
-      "season": 2026,
-      "number": 249,
-      "day": "2026-12-23",
-      "stamp": 1798052400.0,
-      "page": "https://www.tvmaze.com/episodes/3860509/general-hospital-2026-12-23-ep-16114",
       "language": "English",
       "section": "New episodes"
     },
@@ -2300,23 +2561,6 @@
       "section": "Season premieres"
     },
     {
-      "show": 78966,
-      "name": "Here Come the Irish",
-      "type": "Documentary",
-      "genres": [
-        "Sports"
-      ],
-      "network": "Peacock",
-      "official": "https://www.peacocktv.com/watch-online/tv/here-come-the-irish/5149715014807649112",
-      "season": 3,
-      "number": 2,
-      "day": "2026-12-21",
-      "stamp": 1797872400.0,
-      "page": "https://www.tvmaze.com/episodes/3866070/here-come-the-irish-3x02-trust-beyond-knowing",
-      "language": "English",
-      "section": "Season premieres"
-    },
-    {
       "show": 90266,
       "name": "Kill Tony",
       "type": "Variety",
@@ -2330,23 +2574,6 @@
       "day": "2026-12-21",
       "stamp": 1797854400.0,
       "page": "https://www.tvmaze.com/episodes/3869715/kill-tony-2026-12-21-799-joe-rogan-joey-diaz",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 90999,
-      "name": "Tom Scott: England",
-      "type": "Documentary",
-      "genres": [
-        "Travel"
-      ],
-      "network": "Nebula",
-      "official": "",
-      "season": 1,
-      "number": 40,
-      "day": "2026-12-21",
-      "stamp": 1797854400.0,
-      "page": "https://www.tvmaze.com/episodes/3863014/tom-scott-england-1x40-in-20-years-these-forts-might-be-a-tourist-attraction",
       "language": "English",
       "section": "New episodes"
     },
@@ -2402,40 +2629,6 @@
       "section": "New episodes"
     },
     {
-      "show": 92484,
-      "name": "Late Night Law",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "A&E",
-      "official": "",
-      "season": 4,
-      "number": 4,
-      "day": "2026-12-20",
-      "stamp": 1797822000.0,
-      "page": "https://www.tvmaze.com/episodes/3811775/late-night-law-4x04-driver-disappears",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 1390,
-      "name": "Sister Wives",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "TLC",
-      "official": "",
-      "season": 21,
-      "number": 12,
-      "day": "2026-12-20",
-      "stamp": 1797822000.0,
-      "page": "https://www.tvmaze.com/episodes/3829155/sister-wives-21x12-am-i-too-old-to-have-a-boyfriend",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
       "show": 77778,
       "name": "The Institute",
       "type": "Scripted",
@@ -2451,24 +2644,6 @@
       "day": "2026-12-20",
       "stamp": 1797822000.0,
       "page": "https://www.tvmaze.com/episodes/3793972/the-institute-2x08-the-other-side",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 58638,
-      "name": "Grimsburg",
-      "type": "Animation",
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "network": "FOX",
-      "official": "https://www.fox.com/grimsburg/",
-      "season": 3,
-      "number": 12,
-      "day": "2026-12-20",
-      "stamp": 1797820200.0,
-      "page": "https://www.tvmaze.com/episodes/3829139/grimsburg-3x12-maternal-affairs",
       "language": "English",
       "section": "New episodes"
     },
@@ -2508,58 +2683,6 @@
       "section": "New episodes"
     },
     {
-      "show": 65072,
-      "name": "Universal Basic Guys",
-      "type": "Animation",
-      "genres": [
-        "Comedy"
-      ],
-      "network": "FOX",
-      "official": "https://www.fox.com/universal-basic-guys/",
-      "season": 3,
-      "number": 12,
-      "day": "2026-12-20",
-      "stamp": 1797818400.0,
-      "page": "https://www.tvmaze.com/episodes/3843186/universal-basic-guys-3x12-mother-christmas",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 63266,
-      "name": "Animal Control",
-      "type": "Scripted",
-      "genres": [
-        "Comedy"
-      ],
-      "network": "FOX",
-      "official": "https://www.fox.com/detail/series/SER002759ZZTO/animal-control",
-      "season": 5,
-      "number": 11,
-      "day": "2026-12-20",
-      "stamp": 1797816600.0,
-      "page": "https://www.tvmaze.com/episodes/3819147/animal-control-5x11-runaway-dogs-and-bullwhips",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 42175,
-      "name": "90 Day Fiancé: The Other Way",
-      "type": "Reality",
-      "genres": [
-        "Romance",
-        "Travel"
-      ],
-      "network": "TLC",
-      "official": "",
-      "season": 8,
-      "number": 12,
-      "day": "2026-12-20",
-      "stamp": 1797814800.0,
-      "page": "https://www.tvmaze.com/episodes/3829159/90-day-fiance-the-other-way-8x12-dude-wheres-my-phone",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
       "show": 96128,
       "name": "Aerial Thailand",
       "type": "Documentary",
@@ -2575,41 +2698,6 @@
       "day": "2026-12-20",
       "stamp": 1797814800.0,
       "page": "https://www.tvmaze.com/episodes/3855695/aerial-thailand-1x04-spiritual-heartland",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 31218,
-      "name": "American Pickers: Best Of",
-      "type": "Reality",
-      "genres": [
-        "Travel",
-        "History"
-      ],
-      "network": "History",
-      "official": "",
-      "season": 8,
-      "number": 15,
-      "day": "2026-12-20",
-      "stamp": 1797814800.0,
-      "page": "https://www.tvmaze.com/episodes/3849198/american-pickers-best-of-8x15-the-new-england-haul",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 88549,
-      "name": "Baddies USA",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "Zeus",
-      "official": "",
-      "season": 3,
-      "number": 8,
-      "day": "2026-12-20",
-      "stamp": 1797814800.0,
-      "page": "https://www.tvmaze.com/episodes/3839702/baddies-usa-3x08-episode-8",
       "language": "English",
       "section": "New episodes"
     },
@@ -2646,24 +2734,6 @@
       "day": "2026-12-20",
       "stamp": 1797814800.0,
       "page": "https://www.tvmaze.com/episodes/3837829/the-real-housewives-of-potomac-11x11-glitch-please",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 83,
-      "name": "The Simpsons",
-      "type": "Animation",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "network": "FOX",
-      "official": "",
-      "season": 38,
-      "number": 12,
-      "day": "2026-12-20",
-      "stamp": 1797814800.0,
-      "page": "https://www.tvmaze.com/episodes/3843184/the-simpsons-38x12-the-offendables",
       "language": "English",
       "section": "New episodes"
     },
@@ -3978,129 +4048,6 @@
       "page": "https://www.tvmaze.com/episodes/3868498/the-korean-war-2026-12-15-december-15-1952",
       "language": "English",
       "section": "New episodes"
-    },
-    {
-      "show": 5857,
-      "name": "SEC Storied",
-      "type": "Documentary",
-      "genres": [
-        "History",
-        "Sports"
-      ],
-      "network": "ESPN",
-      "official": "",
-      "season": 2026,
-      "number": 5,
-      "day": "2026-12-14",
-      "stamp": 1797303600.0,
-      "page": "https://www.tvmaze.com/episodes/3866207/sec-storied-2026-12-14-changing-of-the-guard",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 82211,
-      "name": "CIA",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "network": "CBS",
-      "official": "https://www.cbs.com/shows/cia/",
-      "season": 2,
-      "number": 10,
-      "day": "2026-12-14",
-      "stamp": 1797300060.0,
-      "page": "https://www.tvmaze.com/episodes/3797497/cia-2x10-mercy",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 95135,
-      "name": "New Wave",
-      "type": "Documentary",
-      "genres": [
-        "Music"
-      ],
-      "network": "MGM+",
-      "official": "",
-      "season": 1,
-      "number": 4,
-      "day": "2026-12-14",
-      "stamp": 1797300000.0,
-      "page": "https://www.tvmaze.com/episodes/3794836/new-wave-1x04-how-soon-is-now",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 70,
-      "name": "The Voice",
-      "type": "Reality",
-      "genres": [
-        "Music"
-      ],
-      "network": "NBC",
-      "official": "",
-      "season": 30,
-      "number": 17,
-      "day": "2026-12-14",
-      "stamp": 1797300000.0,
-      "page": "https://www.tvmaze.com/episodes/3701137/the-voice-30x17-live-finale-top-5",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 32158,
-      "name": "FBI",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "network": "CBS",
-      "official": "https://www.cbs.com/shows/fbi/",
-      "season": 9,
-      "number": 10,
-      "day": "2026-12-14",
-      "stamp": 1797296400.0,
-      "page": "https://www.tvmaze.com/episodes/3797494/fbi-9x10-albatross",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 79884,
-      "name": "Art Detectives",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "network": "Acorn TV",
-      "official": "",
-      "season": 2,
-      "number": 2,
-      "day": "2026-12-14",
-      "stamp": 1797249600.0,
-      "page": "https://www.tvmaze.com/episodes/3810387/art-detectives-2x02-the-greater-good-part-two",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 71580,
-      "name": "CoComelon Lane",
-      "type": "Animation",
-      "genres": [
-        "Children"
-      ],
-      "network": "Netflix",
-      "official": "https://www.netflix.com/title/81423472",
-      "season": 8,
-      "number": 9,
-      "day": "2026-12-14",
-      "stamp": 1797249600.0,
-      "page": "https://www.tvmaze.com/episodes/3866110/cocomelon-lane-8x09-babysitter-jj",
-      "language": "English",
-      "section": "Season premieres"
     }
   ]
 }

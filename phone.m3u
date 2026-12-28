@@ -39,8 +39,6 @@ https://183.giatvcdn.com/ssh101/ssh101/camutv/playlist.m3u8
 https://cdnfox.hostlagarto.com/canatvdigital/index.m3u8
 #EXTINF:-1 tvg-id="Canal4RD.do@SD" tvg-name="General · Canal 4 RD" tvg-country="DO" tvg-language="Spanish" group-title="Dominican Republic" tvg-genre="General" x-home="Dominican Republic",General · Canal 4 RD
 https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal70.do@HD" tvg-name="General · Canal 70" tvg-country="DO" tvg-language="Spanish" group-title="Dominican Republic" tvg-genre="General" x-home="Dominican Republic",General · Canal 70
-https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalCatorce.do@SD" tvg-name="General · Canal Catorce" tvg-country="DO" tvg-language="Spanish" group-title="Dominican Republic" tvg-genre="General" x-home="Dominican Republic" x-schedule="part-time",General · Canal Catorce
 https://stream.haislin.com/14tv/index.m3u8
 #EXTINF:-1 tvg-id="CanaldelSol.do@SD" tvg-name="General · Canal del Sol" tvg-country="DO" tvg-language="Spanish" group-title="Dominican Republic" tvg-genre="General" x-home="Dominican Republic",General · Canal del Sol
@@ -99,8 +97,6 @@ https://edge.essastream.com/informetv/tracks-v1a1/mono.m3u8
 https://edge.enhdtv.com/8206/index.m3u8
 #EXTINF:-1 tvg-id="LagunaTV.do@HD" tvg-name="General · Laguna TV" tvg-country="DO" tvg-language="Spanish" group-title="Dominican Republic" tvg-genre="General" x-home="Dominican Republic" x-schedule="part-time",General · Laguna TV
 https://cnn.hostlagarto.com/lagutv/playlist.m3u8
-#EXTINF:-1 tvg-id="LarivisionTV.do@HD" tvg-name="General · Larivision TV" tvg-country="DO" tvg-language="Spanish" group-title="Dominican Republic" tvg-genre="General" x-home="Dominican Republic",General · Larivision TV
-https://live.larivision.net/livelan/live.m3u8
 #EXTINF:-1 tvg-id="LatinaTVInternacional.do@SD" tvg-name="General · Latina TV Internacional" tvg-country="DO" tvg-language="Spanish" group-title="Dominican Republic" tvg-genre="General" x-home="Dominican Republic" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · Latina TV Internacional
 https://5790d294af2dc.streamlock.net/latinatv/latinatv/chunklist.m3u8
 #EXTINF:-1 tvg-id="LenaTV.do@SD" tvg-name="General · Lena TV" tvg-country="DO" tvg-language="Spanish" group-title="Dominican Republic" tvg-genre="General" x-home="Dominican Republic" x-schedule="part-time" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · Lena TV
@@ -135,8 +131,6 @@ https://cnn.hostlagarto.com/ondatv/index.m3u8
 https://edge.essastream.com/orbittv/index.m3u8
 #EXTINF:-1 tvg-id="PortalDigitalTV.do@HD" tvg-name="General · Portal Digital TV" tvg-country="DO" tvg-language="Spanish" group-title="Dominican Republic" tvg-genre="General" x-home="Dominican Republic" x-schedule="part-time",General · Portal Digital TV
 https://edge.essastream.com/portaldigital/index.m3u8
-#EXTINF:-1 tvg-id="PuntaCanaTV.do@SD" tvg-name="General · Punta Cana TV" tvg-country="DO" tvg-language="Spanish" group-title="Dominican Republic" tvg-genre="General" x-home="Dominican Republic" x-schedule="part-time",General · Punta Cana TV
-https://cdnfox.hostlagarto.com/puntacanatv/index.m3u8
 #EXTINF:-1 tvg-id="PuntoTV.do@SD" tvg-name="General · Punto TV" tvg-country="DO" tvg-language="Spanish" group-title="Dominican Republic" tvg-genre="General" x-home="Dominican Republic" x-schedule="part-time",General · Punto TV
 https://cdnfox.hostlagarto.com/puntotv/index.m3u8
 #EXTINF:-1 tvg-id="RTelevision.do" tvg-name="General · R Television" tvg-country="DO" tvg-language="Spanish" group-title="Dominican Republic" tvg-genre="General" x-home="Dominican Republic",General · R Television
@@ -329,8 +323,6 @@ https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8
 https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleQuindio.co" tvg-name="General · TeleQuindio" tvg-country="CO" tvg-language="Spanish" group-title="Colombia" tvg-genre="General" x-home="Colombia",General · TeleQuindio
 https://183.giatvcdn.com/ssh101/ssh101/telequindio/playlist.m3u8
-#EXTINF:-1 tvg-id="VeoTelevision.co@SD" tvg-name="General · Veo Television" tvg-country="CO" tvg-language="Spanish" group-title="Colombia" tvg-genre="General" x-home="Colombia",General · Veo Television
-https://movil.ejeserver.com/live/veotv.m3u8
 #EXTINF:-1 tvg-id="CanalCineDios.co@SD" tvg-name="Movies & series · Canal Cine Dios" tvg-country="CO" tvg-language="Spanish" group-title="Colombia" tvg-genre="Movies & series" x-home="Colombia",Movies & series · Canal Cine Dios
 https://canal.mediaserver.com.co/live/cinedios.m3u8
 #EXTINF:-1 tvg-id="MCITelevision.co@SD" tvg-name="Movies & series · MCI Television" tvg-country="CO" tvg-language="Spanish, English" group-title="Colombia" tvg-genre="Movies & series" x-home="Colombia",Movies & series · MCI Television
@@ -625,8 +617,6 @@ https://content.uplynk.com/channel/9c9e4e410b5a471391c116166d8c010e.m3u8
 https://video.tegnaone.com/wzdx/live/v1/master/f9c1bf9ffd6ac86b6173a7c169ff6e3f4efbd693/WZDX-Production/live/index.m3u8
 #EXTINF:-1 tvg-id="ABC.us@WZZM" tvg-name="Local news · WZZM News – Grand Rapids, MI" tvg-country="US" tvg-language="English" group-title="United States" tvg-genre="Local news" x-home="United States" x-region="Michigan",Local news · WZZM News – Grand Rapids, MI
 https://video.tegnaone.com/wzzm/live/v1/master/f9c1bf9ffd6ac86b6173a7c169ff6e3f4efbd693/WZZM-Production/live/index.m3u8
-#EXTINF:-1 tvg-id="AmericasVoice.us@SD" tvg-name="National news · America's Voice" tvg-country="US" tvg-language="English" group-title="United States" tvg-genre="National news" x-home="United States" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",National news · America's Voice
-https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8
 #EXTINF:-1 tvg-id="CBSNews247.us@SD" tvg-name="National news · CBS News 24/7" tvg-country="US" tvg-language="English" group-title="United States" tvg-genre="National news" x-home="United States",National news · CBS News 24/7
 https://news20e7hhcb.airspace-cdn.cbsivideo.com/index.m3u8
 #EXTINF:-1 tvg-id="Newsmax2.us@SD" tvg-name="National news · Newsmax 2" tvg-country="US" tvg-language="English" group-title="United States" tvg-genre="National news" x-home="United States" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",National news · Newsmax 2
@@ -1125,8 +1115,16 @@ https://livestream.telvue.com/yumaaz2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playl
 https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AlkarmaTVAustralia.us@SD" tvg-name="Faith · Alkarma TV Australia" tvg-country="US" tvg-language="Arabic" group-title="United States" tvg-genre="Faith" x-home="United States" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · Alkarma TV Australia
 https://5a8308add0b31.streamlock.net/alkarmatv.com/alkarmaau.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlkarmaTVFamily.us@SD" tvg-name="Faith · Alkarma TV Family" tvg-country="US" tvg-language="Arabic" group-title="United States" tvg-genre="Faith" x-home="United States" x-schedule="part-time" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · Alkarma TV Family
+https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmaNA2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlkarmaTVMiddleEast.us@SD" tvg-name="Faith · Alkarma TV Middle East" tvg-country="US" tvg-language="Arabic" group-title="United States" tvg-genre="Faith" x-home="United States" x-schedule="part-time" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · Alkarma TV Middle East
+https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlkarmaTVNorthAmericaCanada.us@SD" tvg-name="Faith · Alkarma TV North America & Canada" tvg-country="US" tvg-language="Arabic" group-title="United States" tvg-genre="Faith" x-home="United States" x-schedule="part-time" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · Alkarma TV North America & Canada
 https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmana1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlkarmaTVPraise.us@SD" tvg-name="Faith · Alkarma TV Praise" tvg-country="US" tvg-language="Arabic" group-title="United States" tvg-genre="Faith" x-home="United States" x-schedule="part-time" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · Alkarma TV Praise
+https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmapa.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlkarmaTVTalmazaDiscipleship.us@SD" tvg-name="Faith · Alkarma TV Talmaza Discipleship" tvg-country="US" tvg-language="Arabic" group-title="United States" tvg-genre="Faith" x-home="United States" x-schedule="part-time" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · Alkarma TV Talmaza Discipleship
+https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlkarmaTVYouthEnglish.us@SD" tvg-name="Faith · Alkarma TV Youth & English" tvg-country="US" tvg-language="Arabic" group-title="United States" tvg-genre="Faith" x-home="United States" x-schedule="part-time" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · Alkarma TV Youth & English
 https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmaus.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlmagdTVMiddleEast.us@SD" tvg-name="Faith · Almagd TV Middle East" tvg-country="US" tvg-language="Arabic, English" group-title="United States" tvg-genre="Faith" x-home="United States" x-schedule="part-time" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · Almagd TV Middle East
@@ -1195,8 +1193,6 @@ https://d16yptpbiuldtt.cloudfront.net/0b4ebb8be00f40ee83c024f661a85dcd/index.m3u
 https://5bf8041cb3fed.streamlock.net/Tevevida/Tevevida/.m3u8
 #EXTINF:-1 tvg-id="UncionTV.us@SD" tvg-name="Faith · Uncion TV" tvg-country="US" tvg-language="Spanish" group-title="United States" tvg-genre="Faith" x-home="United States",Faith · Uncion TV
 https://edge.enhdtv.com/unciontv/index.m3u8
-#EXTINF:-1 tvg-id="W14DKD141.us@HD" tvg-name="Faith · W14DK-D 14.1" tvg-country="US" tvg-language="English" group-title="United States" tvg-genre="Faith" x-home="United States",Faith · W14DK-D 14.1
-https://2-fss-2.streamhoster.com/pl_118/amlst:204972-1949480/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldHarvestTV.us@SD" tvg-name="Faith · World Harvest TV" tvg-country="US" tvg-language="English" group-title="United States" tvg-genre="Faith" x-home="United States" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · World Harvest TV
 https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="AtacamaNoticias.cl@SD" tvg-name="News · Atacama Noticias" tvg-country="CL" tvg-language="Spanish" group-title="Chile" tvg-genre="News" x-home="Chile" x-schedule="part-time",News · Atacama Noticias
@@ -1227,6 +1223,8 @@ https://v2.tustreaming.cl/canallocalcl/index.m3u8
 https://v2.tustreaming.cl/coyhaiquetv/index.m3u8
 #EXTINF:-1 tvg-id="DCHTV.cl@SD" tvg-name="General · DCH TV" tvg-country="CL" tvg-language="Spanish" group-title="Chile" tvg-genre="General" x-home="Chile",General · DCH TV
 https://v2.tustreaming.cl/dchtv/index.m3u8
+#EXTINF:-1 tvg-id="DecimaTV.cl@SD" tvg-name="General · Decima TV" tvg-country="CL" tvg-language="Spanish" group-title="Chile" tvg-genre="General" x-home="Chile",General · Decima TV
+https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="El3deConce.cl@SD" tvg-name="General · El 3 de Conce" tvg-country="CL" tvg-language="Spanish" group-title="Chile" tvg-genre="General" x-home="Chile" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · El 3 de Conce
 https://5ff3d9babae13.streamlock.net/xedkektnqj/xedkektnqj/playlist.m3u8
 #EXTINF:-1 tvg-id="Frecuencia7TV.cl@SD" tvg-name="General · Frecuencia 7 TV" tvg-country="CL" tvg-language="Spanish" group-title="Chile" tvg-genre="General" x-home="Chile",General · Frecuencia 7 TV
@@ -1383,8 +1381,6 @@ https://live.fieritv.com/hls/fieritv/index.m3u8
 https://albportal.net/albkanalemusic.m3u8
 #EXTINF:-1 tvg-id="AL24News.dz@SD" tvg-name="News · AL24 News" tvg-country="DZ" tvg-language="Arabic, French, English" group-title="Algeria" tvg-genre="News" x-home="Algeria",News · AL24 News
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
-#EXTINF:-1 tvg-id="AndorraTV.ad@SD" tvg-name="General · Andorra TV" tvg-country="AD" tvg-language="Catalan" group-title="Andorra" tvg-genre="General" x-home="Andorra",General · Andorra TV
-https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8
 #EXTINF:-1 tvg-id="MuzangalaTV.ao@SD" tvg-name="Music · Muzangala TV" tvg-country="AO" tvg-language="Portuguese" group-title="Angola" tvg-genre="Music" x-home="Angola" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Music · Muzangala TV
 https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
 #EXTINF:-1 tvg-id="KKTV.ao@SD" tvg-name="Faith · KK TV" tvg-country="AO" tvg-language="Portuguese" group-title="Angola" tvg-genre="Faith" x-home="Angola",Faith · KK TV
@@ -1429,10 +1425,6 @@ https://stmv6.voxtvhd.com.br/solivetv/solivetv/playlist.m3u8
 https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
 #EXTINF:-1 tvg-id="TVCanal72.ar@SD" tvg-name="General · TV Canal 72" tvg-country="AR" tvg-language="Spanish" group-title="Argentina" tvg-genre="General" x-home="Argentina",General · TV Canal 72
 https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalPulpoTV.ar@SD" tvg-name="Entertainment · Canal Pulpo TV" tvg-country="AR" tvg-language="Spanish" group-title="Argentina" tvg-genre="Entertainment" x-home="Argentina",Entertainment · Canal Pulpo TV
-https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
-#EXTINF:-1 tvg-id="CarasTV.ar@SD" tvg-name="Entertainment · Caras TV" tvg-country="AR" tvg-language="Spanish" group-title="Argentina" tvg-genre="Entertainment" x-home="Argentina",Entertainment · Caras TV
-https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="La100.ar@SD" tvg-name="Music · La 100" tvg-country="AR" tvg-language="Spanish" group-title="Argentina" tvg-genre="Music" x-home="Argentina" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Music · La 100
 https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 #EXTINF:-1 tvg-id="CanalUniversidad.ar@SD" tvg-name="Education · Canal Universidad" tvg-country="AR" tvg-language="Spanish" group-title="Argentina" tvg-genre="Education" x-home="Argentina",Education · Canal Universidad
@@ -1513,10 +1505,6 @@ https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8
 https://tv.daabaaru.bj/hls/live.m3u8
 #EXTINF:-1 tvg-id="DigitalChannel.bj@SD" tvg-name="General · Digital Channel" tvg-country="BJ" tvg-language="French" group-title="Benin" tvg-genre="General" x-home="Benin",General · Digital Channel
 https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8
-#EXTINF:-1 tvg-id="UMSATVULP.bo@SD" tvg-name="News · UMSA TVU LP" tvg-country="BO" tvg-language="Spanish" group-title="Bolivia" tvg-genre="News" x-home="Bolivia",News · UMSA TVU LP
-https://edge.enhdtv.com/8190/index.m3u8
-#EXTINF:-1 tvg-id="Unifranz.bo@HD" tvg-name="News · Unifranz" tvg-country="BO" tvg-language="Spanish" group-title="Bolivia" tvg-genre="News" x-home="Bolivia",News · Unifranz
-https://edge.enhdtv.com/8192/index.m3u8
 #EXTINF:-1 tvg-id="AYNITV.bo@SD" tvg-name="General · AYNI TV" tvg-country="BO" tvg-language="Spanish" group-title="Bolivia" tvg-genre="General" x-home="Bolivia",General · AYNI TV
 https://edge.enhdtv.com/aynitv/index.m3u8
 #EXTINF:-1 tvg-id="CTV.bo@SD" tvg-name="General · CTV" tvg-country="BO" tvg-language="Spanish" group-title="Bolivia" tvg-genre="General" x-home="Bolivia",General · CTV
@@ -1541,6 +1529,8 @@ https://stream2.nostvbonaire.com/hls/0/stream.m3u8
 https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8
 #EXTINF:-1 tvg-id="RTRSplus.ba@SD" tvg-name="General · RTRS plus" tvg-country="BA" tvg-language="Serbian" group-title="Bosnia and Herzegovina" tvg-genre="General" x-home="Bosnia and Herzegovina",General · RTRS plus
 https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVZenica.ba@SD" tvg-name="General · RTV Zenica" tvg-country="BA" tvg-language="Bosnian" group-title="Bosnia and Herzegovina" tvg-genre="General" x-home="Bosnia and Herzegovina",General · RTV Zenica
+https://stream.rtvze.ba/live/123/123.m3u8
 #EXTINF:-1 tvg-id="AratuOn.br@SD" tvg-name="News · Aratu On" tvg-country="BR" tvg-language="Portuguese" group-title="Brazil" tvg-genre="News" x-home="Brazil",News · Aratu On
 https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal38.br@SD" tvg-name="News · Canal 38" tvg-country="BR" tvg-language="Portuguese" group-title="Brazil" tvg-genre="News" x-home="Brazil",News · Canal 38
@@ -1589,8 +1579,6 @@ https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCultura.br@SD" tvg-name="General · TV Cultura" tvg-country="BR" tvg-language="Portuguese" group-title="Brazil" tvg-genre="General" x-home="Brazil",General · TV Cultura
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
-#EXTINF:-1 tvg-id="TVGuara.br@SD" tvg-name="General · TV Guara" tvg-country="BR" tvg-language="Portuguese" group-title="Brazil" tvg-genre="General" x-home="Brazil" x-schedule="part-time",General · TV Guara
-https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMaisMarica.br@SD" tvg-name="General · TV Mais Marica" tvg-country="BR" tvg-language="Portuguese" group-title="Brazil" tvg-genre="General" x-home="Brazil" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · TV Mais Marica
 https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPassoFundo.br@SD" tvg-name="General · TV Passo Fundo" tvg-country="BR" tvg-language="Portuguese" group-title="Brazil" tvg-genre="General" x-home="Brazil" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · TV Passo Fundo
@@ -1645,14 +1633,14 @@ https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8
 https://edge13.vedge.infomaniak.com/livecast/ik:rtb3-1/manifest.m3u8
 #EXTINF:-1 tvg-id="BujaTV.bi@SD" tvg-name="Entertainment · Buja TV" tvg-country="BI" tvg-language="Rundi" group-title="Burundi" tvg-genre="Entertainment" x-home="Burundi",Entertainment · Buja TV
 https://cfatunwadigital.streamguys1.com/brilatv/brilatv/playlist.m3u8
-#EXTINF:-1 tvg-id="RTNBDivertissement.bi@SD" tvg-name="Entertainment · RTNB Divertissement" tvg-country="BI" tvg-language="English, French, Swahili" group-title="Burundi" tvg-genre="Entertainment" x-home="Burundi",Entertainment · RTNB Divertissement
-https://tv2-stream.rtnb.bi/hls/master.m3u8
 #EXTINF:-1 tvg-id="MSJTV.kh@SD" tvg-name="General · MSJ TV" tvg-country="KH" tvg-language="Khmer" group-title="Cambodia" tvg-genre="General" x-home="Cambodia",General · MSJ TV
 https://live.msjtv.com/live/streams/playlist.m3u8
 #EXTINF:-1 tvg-id="EBCGeneralEducation.kh@SD" tvg-name="Education · EBC General Education" tvg-country="KH" tvg-language="Khmer" group-title="Cambodia" tvg-genre="Education" x-home="Cambodia",Education · EBC General Education
 https://iptv.ebc.edu.kh/iptv/channel/1.m3u8
 #EXTINF:-1 tvg-id="EBCLifelongLearning.kh@SD" tvg-name="Education · EBC Lifelong Learning" tvg-country="KH" tvg-language="Khmer" group-title="Cambodia" tvg-genre="Education" x-home="Cambodia",Education · EBC Lifelong Learning
 https://iptv.ebc.edu.kh/iptv/channel/2.m3u8
+#EXTINF:-1 tvg-id="LauraDaveMediaTV.cm@SD" tvg-name="General · Laura Dave Media TV" tvg-country="CM" tvg-language="French" group-title="Cameroon" tvg-genre="General" x-home="Cameroon",General · Laura Dave Media TV
+https://streaming.lauradavemedia.com/ldm/index.m3u8
 #EXTINF:-1 tvg-id="DreamChannel.cm@SD" tvg-name="Culture · Dream Channel" tvg-country="CM" tvg-language="French" group-title="Cameroon" tvg-genre="Culture" x-home="Cameroon",Culture · Dream Channel
 https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8
 #EXTINF:-1 tvg-id="CBCNewsNetwork.ca@SD" tvg-name="News · CBC News Network" tvg-country="CA" tvg-language="English" group-title="Canada" tvg-genre="News" x-home="Canada" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",News · CBC News Network
@@ -1719,8 +1707,6 @@ https://5790d294af2dc.streamlock.net/8124/8124/chunklist.m3u8
 https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleTchad.td@SD" tvg-name="General · Tele Tchad" tvg-country="TD" tvg-language="French, Arabic" group-title="Chad" tvg-genre="General" x-home="Chad",General · Tele Tchad
 https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8
-#EXTINF:-1 tvg-id="CCTVPlus1.cn@SD" tvg-name="News · CCTV+ 1" tvg-country="CN" tvg-language="Chinese" group-title="China" tvg-genre="News" x-home="China",News · CCTV+ 1
-https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTVPlus2.cn@SD" tvg-name="News · CCTV+ 2" tvg-country="CN" tvg-language="Chinese" group-title="China" tvg-genre="News" x-home="China",News · CCTV+ 2
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-name="News · CGTN" tvg-country="CN" tvg-language="English" group-title="China" tvg-genre="News" x-home="China",News · CGTN
@@ -1879,6 +1865,8 @@ https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
 https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-id="AlpedHuezTV.fr@SD" tvg-name="General · Alpe d'Huez TV" tvg-country="FR" tvg-language="French" group-title="France" tvg-genre="General" x-home="France" x-schedule="part-time",General · Alpe d'Huez TV
 https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8
+#EXTINF:-1 tvg-id="Canal32.fr@SD" tvg-name="General · Canal 32" tvg-country="FR" tvg-language="French" group-title="France" tvg-genre="General" x-home="France",General · Canal 32
+https://canal32-lineaire.b-cdn.net/master.m3u8
 #EXTINF:-1 tvg-id="LeFigaroTVIledeFrance.fr@SD" tvg-name="General · Le Figaro TV Ile-de-France" tvg-country="FR" tvg-language="French" group-title="France" tvg-genre="General" x-home="France",General · Le Figaro TV Ile-de-France
 https://static.lefigaro.fr/secom/tnt.m3u8
 #EXTINF:-1 tvg-id="RMCDecouverte.fr@SD" tvg-name="General · RMC Decouverte" tvg-country="FR" tvg-language="French" group-title="France" tvg-genre="General" x-home="France" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · RMC Decouverte
@@ -1961,8 +1949,6 @@ https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="EWTN.de@SD" tvg-name="Faith · EWTN" tvg-country="DE" tvg-language="German" group-title="Germany" tvg-genre="Faith" x-home="Germany" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · EWTN
 https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-id="AdinkraTV.gh@SD" tvg-name="General · Adinkra TV" tvg-country="GH" tvg-language="English" group-title="Ghana" tvg-genre="General" x-home="Ghana" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · Adinkra TV
-https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8
 #EXTINF:-1 tvg-id="LixdofTV.gh@SD" tvg-name="General · Lixdof TV" tvg-country="GH" tvg-language="English" group-title="Ghana" tvg-genre="General" x-home="Ghana",General · Lixdof TV
 https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="MegaNews.gr@HD" tvg-name="News · Mega News" tvg-country="GR" tvg-language="Greek" group-title="Greece" tvg-genre="News" x-home="Greece",News · Mega News
@@ -2001,14 +1987,10 @@ https://broadlio.com/hls/tv/kaback-tv.m3u8
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/8424fb7f-99a9-87ae-3861-f0620849d11c/source/index.m3u8
 #EXTINF:-1 tvg-id="MTVGuyana.gy@SD" tvg-name="General · MTV Guyana" tvg-country="GY" tvg-language="English" group-title="Guyana" tvg-genre="General" x-home="Guyana",General · MTV Guyana
 https://stream.mtvgy.com/mtvguyana/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="RadioTeleHit.ht@SD" tvg-name="Music · Radio Tele Hit" tvg-country="HT" tvg-language="French, Haitian" group-title="Haiti" tvg-genre="Music" x-home="Haiti" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Music · Radio Tele Hit
-https://59d39900ebfb8.streamlock.net/RadioTelehit/RadioTelehit/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleLouange.ht@SD" tvg-name="Faith · Tele Louange" tvg-country="HT" tvg-language="French, Haitian" group-title="Haiti" tvg-genre="Faith" x-home="Haiti" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · Tele Louange
 https://5790d294af2dc.streamlock.net/8124/8124/playlist.m3u8
 #EXTINF:-1 tvg-id="ICNDigital.hn@SD" tvg-name="News · ICN Digital" tvg-country="HN" tvg-language="Spanish" group-title="Honduras" tvg-genre="News" x-home="Honduras",News · ICN Digital
 https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8
-#EXTINF:-1 tvg-id="LencaTV.hn@SD" tvg-name="News · Lenca TV" tvg-country="HN" tvg-language="Spanish" group-title="Honduras" tvg-genre="News" x-home="Honduras",News · Lenca TV
-https://lencatelevision.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AztecaHonduras.hn@SD" tvg-name="General · Azteca Honduras" tvg-country="HN" tvg-language="Spanish" group-title="Honduras" tvg-genre="General" x-home="Honduras" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · Azteca Honduras
 https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8
 #EXTINF:-1 tvg-id="Canal5ElLider.hn@SD" tvg-name="General · Canal 5 El Lider" tvg-country="HN" tvg-language="Spanish" group-title="Honduras" tvg-genre="General" x-home="Honduras" x-schedule="part-time",General · Canal 5 El Lider
@@ -2025,12 +2007,6 @@ https://5e85d90130e77.streamlock.net/6014/6014/playlist.m3u8
 https://60417ddeaf0d9.streamlock.net/edntv/videoedntv/playlist.m3u8
 #EXTINF:-1 tvg-id="RSVHonduras.hn@SD" tvg-name="Entertainment · RSV Honduras" tvg-country="HN" tvg-language="Spanish" group-title="Honduras" tvg-genre="Entertainment" x-home="Honduras",Entertainment · RSV Honduras
 https://stmv2.srvif.com/rsvhonduras/rsvhonduras/playlist.m3u8
-#EXTINF:-1 tvg-id="ImagenFM1051.hn@SD" tvg-name="Music · Imagen FM 105.1" tvg-country="HN" tvg-language="Spanish" group-title="Honduras" tvg-genre="Music" x-home="Honduras",Music · Imagen FM 105.1
-https://streaming.imagenfm105-1.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="LaTop1029.hn@SD" tvg-name="Music · La Top 102.9" tvg-country="HN" tvg-language="Spanish" group-title="Honduras" tvg-genre="Music" x-home="Honduras" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Music · La Top 102.9
-https://59d39900ebfb8.streamlock.net/top102/top102/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioIdeal.hn@SD" tvg-name="Music · Radio Ideal" tvg-country="HN" tvg-language="Spanish" group-title="Honduras" tvg-genre="Music" x-home="Honduras",Music · Radio Ideal
-https://www.idealfm104-7.com/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="CampusTV.hn@SD" tvg-name="Education · Campus TV" tvg-country="HN" tvg-language="Spanish" group-title="Honduras" tvg-genre="Education" x-home="Honduras" x-schedule="part-time" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Education · Campus TV
 https://5e85d90130e77.streamlock.net/6052/6052/playlist.m3u8
 #EXTINF:-1 tvg-id="EbenezerTV.hn@SD" tvg-name="Faith · Ebenezer TV" tvg-country="HN" tvg-language="Spanish" group-title="Honduras" tvg-genre="Faith" x-home="Honduras" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · Ebenezer TV
@@ -2125,8 +2101,6 @@ https://mmtvnews1.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab
 https://d1msejlow1t3l4.cloudfront.net/fta/mantavya/playlist.m3u8
 #EXTINF:-1 tvg-id="MathrubhumiNews.in@SD" tvg-name="News · Mathrubhumi News" tvg-country="IN" tvg-language="Malayalam" group-title="India" tvg-genre="News" x-home="India" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",News · Mathrubhumi News
 https://dn5yap910rvbg.cloudfront.net/live/mbnews/master.m3u8
-#EXTINF:-1 tvg-id="Media9.in@SD" tvg-name="News · Media9" tvg-country="IN" tvg-language="Hindi" group-title="India" tvg-genre="News" x-home="India" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",News · Media9
-https://media9news.akamaized.net/media9/hls/media9tv.m3u8
 #EXTINF:-1 tvg-id="NDTV.in@SD" tvg-name="News · NDTV" tvg-country="IN" tvg-language="English" group-title="India" tvg-genre="News" x-home="India" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",News · NDTV
 https://yupprestreamliveus.akamaized.net/v1/vglive-sk-401405/0194a671d8dd1ebd416a3e0a8a4524/0194a67abb941ebd47043cd206ba4f/main.m3u8
 #EXTINF:-1 tvg-id="NDTV24x7.in@SD" tvg-name="News · NDTV 24x7" tvg-country="IN" tvg-language="English" group-title="India" tvg-genre="News" x-home="India",News · NDTV 24x7
@@ -2203,8 +2177,6 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/bbbd0954bad143e783c4bd3ab6ed05bc/in
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 #EXTINF:-1 tvg-id="Zee24Ghanta.in@SD" tvg-name="News · Zee 24 Ghanta" tvg-country="IN" tvg-language="Bengali" group-title="India" tvg-genre="News" x-home="India" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",News · Zee 24 Ghanta
 https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8
-#EXTINF:-1 tvg-id="Zee24Kalak.in@SD" tvg-name="News · Zee 24 Kalak" tvg-country="IN" tvg-language="Gujarati" group-title="India" tvg-genre="News" x-home="India" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",News · Zee 24 Kalak
-https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8
 #EXTINF:-1 tvg-id="Zee24Taas.in@SD" tvg-name="News · Zee 24 Taas" tvg-country="IN" tvg-language="Marathi" group-title="India" tvg-genre="News" x-home="India" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",News · Zee 24 Taas
 https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8
 #EXTINF:-1 tvg-id="ZeeBharat.in@SD" tvg-name="News · Zee Bharat" tvg-country="IN" tvg-language="Hindi" group-title="India" tvg-genre="News" x-home="India" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",News · Zee Bharat
@@ -2215,8 +2187,6 @@ https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeebiharjharkhand/v1/master/61
 https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8
 #EXTINF:-1 tvg-id="ZeeKannadaNews.in@SD" tvg-name="News · Zee Kannada News" tvg-country="IN" tvg-language="Kannada" group-title="India" tvg-genre="News" x-home="India" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",News · Zee Kannada News
 https://d3vzwoqcbpfm8p.cloudfront.net/index_4.m3u8
-#EXTINF:-1 tvg-id="ZeeMadhyaPradeshChhattisgarh.in@SD" tvg-name="News · Zee Madhya Pradesh Chhattisgarh" tvg-country="IN" tvg-language="Hindi" group-title="India" tvg-genre="News" x-home="India" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",News · Zee Madhya Pradesh Chhattisgarh
-https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8
 #EXTINF:-1 tvg-id="ZeeNews.in@SD" tvg-name="News · Zee News" tvg-country="IN" tvg-language="Hindi" group-title="India" tvg-genre="News" x-home="India" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",News · Zee News
 https://dt3lrqnyx3dks.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-id="ZeePunjabHaryanaHimachal.in@SD" tvg-name="News · Zee Punjab Haryana Himachal" tvg-country="IN" tvg-language="Panjabi" group-title="India" tvg-genre="News" x-home="India" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",News · Zee Punjab Haryana Himachal
@@ -2349,8 +2319,6 @@ https://account20.livebox.co.in/charleshls/live.m3u8
 https://5dd3981940faa.streamlock.net/mercytv/mercytv/playlist.m3u8
 #EXTINF:-1 tvg-id="NambikkaiTV.in@SD" tvg-name="Faith · Nambikkai TV" tvg-country="IN" tvg-language="Tamil" group-title="India" tvg-genre="Faith" x-home="India" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · Nambikkai TV
 https://d1msejlow1t3l4.cloudfront.net/fta/nambikkaitv/playlist.m3u8
-#EXTINF:-1 tvg-id="NamdhariTV.in@SD" tvg-name="Faith · Namdhari TV" tvg-country="IN" tvg-language="Panjabi" group-title="India" tvg-genre="Faith" x-home="India" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · Namdhari TV
-https://namdhari.tv/live/sbs1.m3u8
 #EXTINF:-1 tvg-id="PTCSimran.in@SD" tvg-name="Faith · PTC Simran" tvg-country="IN" tvg-language="Panjabi" group-title="India" tvg-genre="Faith" x-home="India" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · PTC Simran
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3bc92ffb55814535801f929a1ac96c57/index.m3u8
 #EXTINF:-1 tvg-id="Sadhna.in@SD" tvg-name="Faith · Sadhna" tvg-country="IN" tvg-language="Hindi" group-title="India" tvg-genre="Faith" x-home="India",Faith · Sadhna
@@ -2539,6 +2507,8 @@ https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8
 https://64b16f23efbee.streamlock.net/reitv/reitv/playlist.m3u8
 #EXTINF:-1 tvg-id="Rete8.it@SD" tvg-name="General · Rete 8" tvg-country="IT" tvg-language="Italian" group-title="Italy" tvg-genre="General" x-home="Italy",General · Rete 8
 https://64b16f23efbee.streamlock.net/rete8/rete8/playlist.m3u8
+#EXTINF:-1 tvg-id="ReteOro.it@SD" tvg-name="General · Rete Oro" tvg-country="IT" tvg-language="Italian" group-title="Italy" tvg-genre="General" x-home="Italy" x-schedule="part-time" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · Rete Oro
+https://5926fc9c7c5b2.streamlock.net/9094/9094/playlist.m3u8
 #EXTINF:-1 tvg-id="ReteTVItalia.it@SD" tvg-name="General · Rete TV Italia" tvg-country="IT" tvg-language="Italian" group-title="Italy" tvg-genre="General" x-home="Italy" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · Rete TV Italia
 https://57068da1deb21.streamlock.net/retetvitalia/retetvitalia/playlist.m3u8
 #EXTINF:-1 tvg-id="RomanticaTV.it@SD" tvg-name="General · Romantica TV" tvg-country="IT" tvg-language="Italian" group-title="Italy" tvg-genre="General" x-home="Italy",General · Romantica TV
@@ -2579,6 +2549,8 @@ https://59d7d6f47d7fc.streamlock.net/rs2/rs2/playlist.m3u8
 https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8
 #EXTINF:-1 tvg-id="TVQuiModena.it@SD" tvg-name="General · TV Qui Modena" tvg-country="IT" tvg-language="Italian" group-title="Italy" tvg-genre="General" x-home="Italy" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · TV Qui Modena
 https://59d7d6f47d7fc.streamlock.net/tvqui/tvqui/playlist.m3u8
+#EXTINF:-1 tvg-id="nx.tv2000" tvg-name="General · TV2000" tvg-country="IT" tvg-language="Italian" group-title="Italy" tvg-genre="General" x-home="Italy",General · TV2000
+https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
 #EXTINF:-1 tvg-id="UniNettunoUniversityTV.it@SD" tvg-name="General · UniNettuno University TV" tvg-country="IT" tvg-language="Italian" group-title="Italy" tvg-genre="General" x-home="Italy" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · UniNettuno University TV
 https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
 #EXTINF:-1 tvg-id="Value24TV.it@SD" tvg-name="General · Value 24 TV" tvg-country="IT" tvg-language="Italian" group-title="Italy" tvg-genre="General" x-home="Italy" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · Value 24 TV
@@ -2791,8 +2763,6 @@ https://5ca9af4645e15.streamlock.net/tvmarvallarta/videotvmarvallarta/playlist.m
 https://5ca3e84a76d30.streamlock.net/gpacifico1/smil:gpculiacan.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPMazatlan.mx@SD" tvg-name="General · TVP Mazatlan" tvg-country="MX" tvg-language="Spanish" group-title="Mexico" tvg-genre="General" x-home="Mexico" x-schedule="part-time" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · TVP Mazatlan
 https://5ca3e84a76d30.streamlock.net/gpacifico4/smil:mazatlan.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVPObregon.mx@SD" tvg-name="General · TVP Obregon" tvg-country="MX" tvg-language="Spanish" group-title="Mexico" tvg-genre="General" x-home="Mexico" x-schedule="part-time" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · TVP Obregon
-https://5ca3e84a76d30.streamlock.net/gpacifico3/obregon.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="UltraTVPuebla.mx@SD" tvg-name="General · Ultra TV Puebla" tvg-country="MX" tvg-language="Spanish" group-title="Mexico" tvg-genre="General" x-home="Mexico" x-schedule="part-time" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · Ultra TV Puebla
 https://5e50264bd6766.streamlock.net/telemetrika2/smil:telemetrika2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="UMTV.mx@SD" tvg-name="General · UMTV" tvg-country="MX" tvg-language="Spanish" group-title="Mexico" tvg-genre="General" x-home="Mexico" x-schedule="part-time" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · UMTV
@@ -2803,10 +2773,10 @@ https://5ca9af4645e15.streamlock.net/rtv/videortv/playlist.m3u8
 https://5e50264bd6766.streamlock.net/canal44/videocanal44/playlist.m3u8
 #EXTINF:-1 tvg-id="LoboTV.mx@SD" tvg-name="Music · Lobo TV" tvg-country="MX" tvg-language="Spanish" group-title="Mexico" tvg-genre="Music" x-home="Mexico" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Music · Lobo TV
 https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalOnce.mx@HD" tvg-name="Culture · Canal Once" tvg-country="MX" tvg-language="Spanish" group-title="Mexico" tvg-genre="Culture" x-home="Mexico",Culture · Canal Once
-https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 #EXTINF:-1 tvg-id="PresumiendoMexico.mx@SD" tvg-name="Culture · Presumiendo Mexico" tvg-country="MX" tvg-language="Spanish" group-title="Mexico" tvg-genre="Culture" x-home="Mexico" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Culture · Presumiendo Mexico
 https://60417ddeaf0d9.streamlock.net/telemetrika/smil:telemetrika.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalOnce.mx@HD" tvg-name="Education · Canal Once" tvg-country="MX" tvg-language="Spanish" group-title="Mexico" tvg-genre="Education" x-home="Mexico",Education · Canal Once
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 #EXTINF:-1 tvg-id="TVUG.mx@SD" tvg-name="Education · TV UG" tvg-country="MX" tvg-language="Spanish" group-title="Mexico" tvg-genre="Education" x-home="Mexico" x-schedule="part-time" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Education · TV UG
 https://5ca3e84a76d30.streamlock.net/universidadgto/videouniversidadgto/playlist.m3u8
 #EXTINF:-1 tvg-id="UAATV.mx@SD" tvg-name="Education · UAA TV" tvg-country="MX" tvg-language="Spanish" group-title="Mexico" tvg-genre="Education" x-home="Mexico" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Education · UAA TV
@@ -3007,6 +2977,8 @@ https://205444.global.ssl.fastly.net/64ee8a084b935f9f8a6f8825/live_ab333a6093bc1
 https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8
 #EXTINF:-1 tvg-id="ParaguayTV.py@SD" tvg-name="General · Paraguay TV" tvg-country="PY" tvg-language="Spanish" group-title="Paraguay" tvg-genre="General" x-home="Paraguay",General · Paraguay TV
 https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8
+#EXTINF:-1 tvg-id="FarraPlay.py@SD" tvg-name="Music · Farra Play" tvg-country="PY" tvg-language="Spanish" group-title="Paraguay" tvg-genre="Music" x-home="Paraguay",Music · Farra Play
+https://stream.farra.com.py/live/farra_low.m3u8
 #EXTINF:-1 tvg-id="LosAngelesTVRadio.py@SD" tvg-name="Music · Los Angeles TV Radio" tvg-country="PY" tvg-language="Spanish" group-title="Paraguay" tvg-genre="Music" x-home="Paraguay",Music · Los Angeles TV Radio
 https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8
 #EXTINF:-1 tvg-id="ECOTelevision.pe@SD" tvg-name="General · ECO Television" tvg-country="PE" tvg-language="Spanish" group-title="Peru" tvg-genre="General" x-home="Peru",General · ECO Television
@@ -3019,6 +2991,8 @@ https://video2.lhdserver.es/cableperu/live.m3u8
 https://iptv.latremenda.pe/LaTremendaTv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="MilenialTV.pe@SD" tvg-name="General · Milenial TV" tvg-country="PE" tvg-language="Spanish" group-title="Peru" tvg-genre="General" x-home="Peru",General · Milenial TV
 https://www.milenial.news/salida/milenial.m3u8
+#EXTINF:-1 tvg-id="ONDADIGITAL.pe@SD" tvg-name="General · ONDA DIGITAL" tvg-country="PE" tvg-language="Spanish" group-title="Peru" tvg-genre="General" x-home="Peru",General · ONDA DIGITAL
+https://tv.ondadigital.pe/ondadigital/index.m3u8
 #EXTINF:-1 tvg-id="SiscomTV.pe@SD" tvg-name="General · Siscom TV" tvg-country="PE" tvg-language="Spanish" group-title="Peru" tvg-genre="General" x-home="Peru",General · Siscom TV
 https://video2.lhdserver.es/siscomtv/live.m3u8
 #EXTINF:-1 tvg-id="SolTV.pe@SD" tvg-name="General · SolTV" tvg-country="PE" tvg-language="Spanish" group-title="Peru" tvg-genre="General" x-home="Peru" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · SolTV
@@ -3113,6 +3087,8 @@ https://live-hls-web-ajm.getaj.net/AJM/index.m3u8
 https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8
 #EXTINF:-1 tvg-id="QatarTelevision2.qa" tvg-name="General · Qatar Television 2" tvg-country="QA" tvg-language="Arabic" group-title="Qatar" tvg-genre="General" x-home="Qatar",General · Qatar Television 2
 https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8
+#EXTINF:-1 tvg-id="nx.qatar-tv-holy-quran" tvg-name="Culture · Qatar Television The Holy Quran" tvg-country="QA" tvg-language="Arabic" group-title="Qatar" tvg-genre="Culture" x-home="Qatar",Culture · Qatar Television The Holy Quran
+https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8
 #EXTINF:-1 tvg-id="QatarTVTheHolyQuran.qa@HD" tvg-name="Faith · Qatar TV The Holy Quran" tvg-country="QA" tvg-language="Arabic" group-title="Qatar" tvg-genre="Faith" x-home="Qatar" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · Qatar TV The Holy Quran
 https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
 #EXTINF:-1 tvg-id="Esaie45Tele.cg@SD" tvg-name="Faith · Esaie 45 Tele" tvg-country="CG" tvg-language="French" group-title="Republic of the Congo" tvg-genre="Faith" x-home="Republic of the Congo",Faith · Esaie 45 Tele
@@ -3375,8 +3351,6 @@ https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8
 https://interalmeria.tv/directo/live.m3u8
 #EXTINF:-1 tvg-id="IntercomarcalTVAlicante.es@SD" tvg-name="General · Intercomarcal TV Alicante" tvg-country="ES" tvg-language="Spanish" group-title="Spain" tvg-genre="General" x-home="Spain" x-schedule="part-time",General · Intercomarcal TV Alicante
 https://streamingtvi.gestec-video.com/hls/tvixa.m3u8
-#EXTINF:-1 tvg-id="La8Mediterraneo.es@SD" tvg-name="General · La 8 Mediterraneo" tvg-country="ES" tvg-language="Spanish" group-title="Spain" tvg-genre="General" x-home="Spain",General · La 8 Mediterraneo
-https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
 #EXTINF:-1 tvg-id="Mijas340TV.es@SD" tvg-name="General · Mijas 3.40TV" tvg-country="ES" tvg-language="Spanish" group-title="Spain" tvg-genre="General" x-home="Spain",General · Mijas 3.40TV
 https://streaming004.gestec-video.com/hls/MIJAS.m3u8
 #EXTINF:-1 tvg-id="RNEparatodos.es@SD" tvg-name="General · RNE para todos" tvg-country="ES" tvg-language="Spanish" group-title="Spain" tvg-genre="General" x-home="Spain",General · RNE para todos
@@ -3643,8 +3617,6 @@ https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 https://hls.4utv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="EdessaTV.tr@SD" tvg-name="Entertainment · Edessa TV" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye" tvg-genre="Entertainment" x-home="Turkiye",Entertainment · Edessa TV
 https://canli.edessatv.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="TRTCocuk.tr@SD" tvg-name="Kids & family · TRT Çocuk" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye" tvg-genre="Kids & family" x-home="Turkiye",Kids & family · TRT Çocuk
-https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="Number1Ask.tr@SD" tvg-name="Music · Number 1 Ask" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye" tvg-genre="Music" x-home="Turkiye",Music · Number 1 Ask
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
 #EXTINF:-1 tvg-id="Number1Damar.tr@SD" tvg-name="Music · Number 1 Damar" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye" tvg-genre="Music" x-home="Turkiye",Music · Number 1 Damar
@@ -3683,6 +3655,8 @@ https://stream.kingdommediaug.com/ktv/video.m3u8
 https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8
 #EXTINF:-1 tvg-id="TelekanalRAI.ua@SD" tvg-name="General · Telekanal RAI" tvg-country="UA" tvg-language="Ukrainian" group-title="Ukraine" tvg-genre="General" x-home="Ukraine",General · Telekanal RAI
 https://stream.rai.ua/rai/stream.m3u8
+#EXTINF:-1 tvg-id="EWTNUkraine.ua@SD" tvg-name="Faith · EWTN Ukraine" tvg-country="UA" tvg-language="Ukrainian" group-title="Ukraine" tvg-genre="Faith" x-home="Ukraine" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",Faith · EWTN Ukraine
+https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Alarabiya.ae@SD" tvg-name="News · Al Arabiya" tvg-country="AE" tvg-language="Arabic" group-title="United Arab Emirates" tvg-genre="News" x-home="United Arab Emirates",News · Al Arabiya
 https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlArabiyaPrograms.ae@SD" tvg-name="News · Al Arabiya Programs" tvg-country="AE" tvg-language="Arabic" group-title="United Arab Emirates" tvg-genre="News" x-home="United Arab Emirates",News · Al Arabiya Programs
@@ -3749,8 +3723,8 @@ https://stream.universal.org.uy/hls/0/stream.m3u8
 https://streaming.canal-i.com/canal-i/live/master.m3u8
 #EXTINF:-1 tvg-id="AnzoateguiTV.ve@SD" tvg-name="General · Anzoategui TV" tvg-country="VE" tvg-language="Spanish" group-title="Venezuela" tvg-genre="General" x-home="Venezuela" x-schedule="part-time",General · Anzoategui TV
 https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8
-#EXTINF:-1 tvg-id="Globovision.ve@SD" tvg-name="General · Globovision" tvg-country="VE" tvg-language="Spanish" group-title="Venezuela" tvg-genre="General" x-home="Venezuela" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · Globovision
-https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
+#EXTINF:-1 tvg-id="IslaTV.ve@SD" tvg-name="General · Isla TV" tvg-country="VE" tvg-language="Spanish" group-title="Venezuela" tvg-genre="General" x-home="Venezuela" x-credit="Doubo Public Channel Directory https://github.com/streamline-iptv/iptv-playlists CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ adapted",General · Isla TV
+https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8
 #EXTINF:-1 tvg-id="PromarTV.ve@SD" tvg-name="General · PromarTV" tvg-country="VE" tvg-language="Spanish" group-title="Venezuela" tvg-genre="General" x-home="Venezuela",General · PromarTV
 https://vcp.myplaytv.com/promar/promar/playlist.m3u8
 #EXTINF:-1 tvg-id="TAMTV.ve@SD" tvg-name="General · TAM TV" tvg-country="VE" tvg-language="Spanish" group-title="Venezuela" tvg-genre="General" x-home="Venezuela",General · TAM TV
@@ -4175,6 +4149,8 @@ https://archive.org/download/Ellery_Queen_DuMont/Ellery_Queen_DuMont.mp4
 https://archive.org/download/TheBat1960/TheBat1960.mp4
 #EXTINF:2959 tvg-id="ia.Bonanza-TheAbductionEp2x08" tvg-name="Bonanza S02E08 - The Abduction" group-title="TV Shows · Western · Bonanza" tvg-genre="Western" x-format="episode" x-show="Bonanza" x-season="2" x-episode="8" x-date="1960-10-29" x-credit="TVmaze · CC BY-SA 4.0 · adapted episode data · https://www.tvmaze.com/episodes/285962/bonanza-2x08-the-abduction" tvg-type="series",Bonanza S02E08 - The Abduction
 https://archive.org/download/Bonanza-TheAbductionEp2x08/Bonanza-TheAbductionEp2x08.mp4
+#EXTINF:3540 tvg-id="dn.2026-12-28" tvg-name="Democracy Now! - 2026-12-28" tvg-language="English" group-title="TV Shows · News · Democracy Now!" tvg-genre="News" x-format="program" x-show="Democracy Now!" x-date="2026-12-28" tvg-type="series",Democracy Now! - 2026-12-28
+https://dts.podtrac.com/redirect.mp4/democracynow.cachefly.net/democracynow/video-podcast/dn2026-1228.mp4
 #EXTINF:3540 tvg-id="dn.2026-12-25" tvg-name="Democracy Now! - 2026-12-25" tvg-language="English" group-title="TV Shows · News · Democracy Now!" tvg-genre="News" x-format="program" x-show="Democracy Now!" x-date="2026-12-25" tvg-type="series",Democracy Now! - 2026-12-25
 https://dts.podtrac.com/redirect.mp4/democracynow.cachefly.net/democracynow/video-podcast/dn2026-1225.mp4
 #EXTINF:3540 tvg-id="dn.2026-12-24" tvg-name="Democracy Now! - 2026-12-24" tvg-language="English" group-title="TV Shows · News · Democracy Now!" tvg-genre="News" x-format="program" x-show="Democracy Now!" x-date="2026-12-24" tvg-type="series",Democracy Now! - 2026-12-24
