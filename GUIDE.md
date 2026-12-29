@@ -1,6 +1,6 @@
 # WEPA · Channel guide
 
-**Live channels:** 1940 · **Countries and territories:** 156 · **Sports:** 32 · **On demand:** 194
+**Live channels:** 1937 · **Countries and territories:** 156 · **Sports:** 32 · **On demand:** 193
 
 [New releases](WATCH.md) · [More films](CINEMA.md) · [Pick a team](TEAMS.md) · [Game board](GAMES.md) · [Setup and sources](README.md) · [Open the M3U](https://raw.githubusercontent.com/pimentelaj/canal-mix/main/tv.m3u)
 
@@ -465,7 +465,7 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Schwab Network](https://schwabnetwork.com/) | United States | Doubo Public Channel Directory (CC BY 4.0) |
 | [Yahoo! Finance](https://pluto.tv/en/live-tv/yahoo-finance) | United States | Doubo Public Channel Directory (CC BY 4.0) |
 
-## United States · General (67)
+## United States · General (65)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -500,8 +500,6 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Midpen Media Center Channel 26](https://midpenmedia.org/local-tv/) | United States | Doubo Public Channel Directory (CC BY 4.0) |
 | [MRVTV Channel 44](https://mrvtv.com/live-broadcasts/live-stream/) | United States | Doubo Public Channel Directory (CC BY 4.0) |
 | [MRVTV Channel 45](https://mrvtv.com/live-broadcasts/live-stream/) | United States | Doubo Public Channel Directory (CC BY 4.0) |
-| [NCTV79](https://nctv79.org/) | United States | Doubo Public Channel Directory (CC BY 4.0) |
-| [NTD TV](https://www.ntdtv.com/) | United States | Nexonic |
 | [NTD TV Asia-Pacific](http://www.ntdtv.com.tw/) | United States | Nexonic |
 | [NTD TV Canada](http://ca.ntdtv.com/) | United States | Nexonic |
 | [NTD TV China](https://www.ntdtv.com/) | United States | Nexonic |
@@ -896,7 +894,7 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Radio Armonia TV](https://www.armonia.cl/) | Chile | Local broadcast · iptv-org / Nexonic |
 | [TNE](https://www.tnetv.cl/) | Chile | Local broadcast · iptv-org / Nexonic |
 
-## Ecuador · General (11)
+## Ecuador · General (10)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -909,7 +907,6 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Radio America Estereo Quito](https://www.americaestereo.com/) | Ecuador | Local broadcast · iptv-org / Nexonic |
 | [RTRTV](https://rtrtv.ec/) | Ecuador | Broadcaster · iptv-org |
 | [Sono Onda TV](https://sonoonda.com/tv-online/) | Ecuador | Broadcaster · iptv-org |
-| [Sonovision](https://miasonovision.ec/) | Ecuador | Broadcaster · iptv-org |
 | [Telerama](https://telerama.ec/) | Ecuador | Broadcaster · iptv-org |
 
 ## Ecuador · Entertainment (2)
@@ -1353,12 +1350,6 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [Hope Channel Bulgaria](https://hopetv.bg/%d0%b3%d0%bb%d0%b5%d0%b4%d0%b0%d0%b9/) | Bulgaria | Broadcaster · iptv-org |
-
-## Burkina Faso · News (1)
-
-| Title | Origin / runtime | Source |
-|---|---|---|
-| [Filinfo TV](https://filinfos.net/) | Burkina Faso | Doubo Public Channel Directory (CC BY 4.0) |
 
 ## Burkina Faso · Culture (1)
 
@@ -1855,10 +1846,11 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [EWTN](https://www.ewtn.de/) | Germany | Doubo Public Channel Directory (CC BY 4.0) |
 
-## Ghana · General (1)
+## Ghana · General (2)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
+| [Adinkra TV](https://github.com/iptv-org/iptv/blob/master/streams/gh.m3u) | Ghana | Doubo Public Channel Directory (CC BY 4.0) |
 | [Lixdof TV](https://lixdofmultimedia.com/tv) | Ghana | Local broadcast · iptv-org / Nexonic |
 
 ## Greece · News (2)
@@ -1944,6 +1936,12 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [HGPTV](https://hgptv.com/) | Guyana | Local broadcast · iptv-org / Nexonic |
 | [MTV Guyana](https://www.mtvgy.com/live) | Guyana | Nexonic |
 
+## Haiti · Music (1)
+
+| Title | Origin / runtime | Source |
+|---|---|---|
+| [Radio Tele Hit](https://github.com/iptv-org/iptv/blob/master/streams/ht.m3u) | Haiti | Doubo Public Channel Directory (CC BY 4.0) |
+
 ## Haiti · Faith (1)
 
 | Title | Origin / runtime | Source |
@@ -1973,6 +1971,12 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [EDN TV](https://edntvhn.com/) | Honduras | Local broadcast · iptv-org / Nexonic |
 | [RSV Honduras](https://www.rsvhonduras.com/) | Honduras | Local broadcast · iptv-org / Nexonic |
+
+## Honduras · Music (1)
+
+| Title | Origin / runtime | Source |
+|---|---|---|
+| [La Top 102.9](https://www.latop.hn/) | Honduras | Doubo Public Channel Directory (CC BY 4.0) |
 
 ## Honduras · Education (1)
 
@@ -2013,7 +2017,7 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [K100](https://k100.mbl.is/) | Iceland | Nexonic |
 
-## India · News (86)
+## India · News (89)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -2055,6 +2059,7 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Manorama News](https://www.manoramanews.com) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Mantavya News](https://mantavyanews.com/livetv/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Mathrubhumi News](https://tv.mathrubhumi.com/) | India | Doubo Public Channel Directory (CC BY 4.0) |
+| [Media9](https://github.com/iptv-org/iptv/blob/master/streams/in.m3u) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [NDTV](https://github.com/iptv-org/iptv/blob/master/streams/in.m3u) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [NDTV 24x7](https://www.ndtv.com/video/live/channel/ndtv24x7) | India | Nexonic |
 | [NDTV India](https://ndtv.in/) | India | Doubo Public Channel Directory (CC BY 4.0) |
@@ -2093,11 +2098,13 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [VTV News](https://www.vtvgujarati.com/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [WION](https://www.wionews.com/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Zee 24 Ghanta](https://zeenews.india.com/bengali/) | India | Doubo Public Channel Directory (CC BY 4.0) |
+| [Zee 24 Kalak](https://zeenews.india.com/gujarati) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Zee 24 Taas](https://github.com/iptv-org/iptv/blob/master/streams/in.m3u) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Zee Bharat](https://www.zee5.com/channels/details/zee-hindustan/0-9-zeehindustan) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Zee Bihar Jharkhand](https://zeenews.india.com/hindi/india/bihar-jharkhand) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Zee Delhi NCR Haryana](https://www.zee5.com/global/live-tv/zee-delhi-ncr-haryana/0-9-zeekalinganews) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Zee Kannada News](https://zeenews.india.com/kannada/) | India | Doubo Public Channel Directory (CC BY 4.0) |
+| [Zee Madhya Pradesh Chhattisgarh](https://zeenews.india.com/hindi/india/madhya-pradesh-chhattisgarh) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Zee News](https://zeenews.india.com/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Zee Punjab Haryana Himachal](https://zeenews.india.com/hindi/zeephh) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Zee Rajasthan](https://zeenews.india.com/hindi/india/rajasthan) | India | Doubo Public Channel Directory (CC BY 4.0) |
@@ -2177,7 +2184,7 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Kite Victers](https://victers.kite.kerala.gov.in/) | India | Local broadcast · iptv-org / Nexonic |
 | [Vyas Channel](https://cec.nic.in/cec/vyas) | India | Broadcaster · iptv-org |
 
-## India · Faith (34)
+## India · Faith (31)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -2202,7 +2209,6 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Harvest TV Keralam](https://www.harvesttvkeralam.live/) | India | Local broadcast · iptv-org / Nexonic |
 | [Harvest USA](https://harvesttv.in/harvest-usa-2/) | India | Local broadcast · iptv-org / Nexonic |
 | [Hebron TV](https://hebrontv.in/) | India | Local broadcast · iptv-org / Nexonic |
-| [Mercy TV](https://mercytv.tv/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Nambikkai TV](https://nambikkaitv.com/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [PTC Simran](https://www.ptcnetwork.com/channel/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Sadhna](http://www.sadhna.com/) | India | Local broadcast · iptv-org / Nexonic |
@@ -2211,8 +2217,6 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Sanskar USA](https://app.sanskargroup.in/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Satsang TV](https://app.sanskargroup.in/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Shalom](https://shalomtv.tv/) | India | Doubo Public Channel Directory (CC BY 4.0) |
-| [Shri Shyam TV](https://github.com/iptv-org/iptv/blob/master/streams/in.m3u) | India | Doubo Public Channel Directory (CC BY 4.0) |
-| [Total Bhakti](https://app.sanskargroup.in/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Vedic](https://www.aasthatv.tv/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [ZB Bhakti](https://www.zillarbarta.com/) | India | Broadcaster · iptv-org |
 
@@ -2734,7 +2738,6 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [8NTV](https://www.ntv.com.mx/envivo/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
-| [Canal 10 Durango](https://canal10.com.mx/sitio/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
 | [Canal 26](https://ryta.com.mx/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
 | [Canal 44](https://canal44.com/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
 | [CB TV Michoacan](https://cbtelevision.com.mx/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
@@ -2751,6 +2754,7 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [TV Mar Puerto Vallarta](https://tvmar.tv/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
 | [TVP Culiacan](https://tvpacifico.mx/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
 | [TVP Mazatlan](https://tvpacifico.mx/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
+| [TVP Obregon](https://tvpacifico.mx/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
 | [Ultra TV Puebla](https://puebla.ultralaradio.mx/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
 | [UMTV](https://github.com/iptv-org/iptv/blob/master/streams/mx.m3u) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
 | [XHGV-TDT](https://github.com/iptv-org/iptv/blob/master/streams/mx.m3u) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
@@ -3122,12 +3126,11 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Euronews](https://pl.euronews.com/) | Poland | Nexonic |
 | [TVK Stella](https://tvkstella.pl) | Poland | Nexonic |
 
-## Poland · General (5)
+## Poland · General (4)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [BTB](https://btb.j00r.us/) | Poland | Broadcaster · iptv-org |
-| [dlaCiebie.tv](https://github.com/iptv-org/iptv/blob/master/streams/pl.m3u) | Poland | Doubo Public Channel Directory (CC BY 4.0) |
 | [Telewizja Imperium](https://imperiummedia.pl/) | Poland | Nexonic |
 | [Telewizja iTTV](https://github.com/iptv-org/iptv/blob/master/streams/pl.m3u) | Poland | Doubo Public Channel Directory (CC BY 4.0) |
 | [TV ASTA](https://tvasta.pl/) | Poland | Doubo Public Channel Directory (CC BY 4.0) |
@@ -4021,12 +4024,11 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [Canal I](http://canal-i.com/) | Venezuela | Nexonic |
 
-## Venezuela · General (7)
+## Venezuela · General (6)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [Anzoategui TV](https://anzoategui.tv/) | Venezuela | Local broadcast · iptv-org / Nexonic |
-| [Isla TV](https://islatv.tv/) | Venezuela | Doubo Public Channel Directory (CC BY 4.0) |
 | [PromarTV](https://www.promar.tv/) | Venezuela | Local broadcast · iptv-org / Nexonic |
 | [TAM TV](https://tamtv.com.ve/) | Venezuela | Nexonic |
 | [TVS](http://www.lorini.net/tvs/) | Venezuela | Local broadcast · iptv-org / Nexonic |
@@ -4444,6 +4446,7 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 
 | Title | Origin / runtime | Source |
 |---|---|---|
+| [Democracy Now! - 2026-12-29](https://www.democracynow.org/shows/2026/12/29) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
 | [Democracy Now! - 2026-12-28](https://www.democracynow.org/shows/2026/12/28) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
 | [Democracy Now! - 2026-12-25](https://www.democracynow.org/shows/2026/12/25) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
 | [Democracy Now! - 2026-12-24](https://www.democracynow.org/shows/2026/12/24) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
@@ -4454,7 +4457,6 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Democracy Now! - 2026-12-17](https://www.democracynow.org/shows/2026/12/17) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
 | [Democracy Now! - 2026-12-16](https://www.democracynow.org/shows/2026/12/16) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
 | [Democracy Now! - 2026-12-15](https://www.democracynow.org/shows/2026/12/15) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
-| [Democracy Now! - 2026-12-14](https://www.democracynow.org/shows/2026/12/14) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
 
 ## TV Shows · Science & nature · What's Up: Skywatching Tips from NASA (8)
 
@@ -4498,7 +4500,7 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Intelligent Machines #898 - We Hardly Missed You - Jensen Huang's Return, Anthropic's IPO, and the Vatican's AI (2026-11-25)](https://twit.tv/shows/intelligent-machines/episodes/898) | 165:52 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Intelligent Machines #897 - I Like Money Bro - Global Chip Games (2026-11-18)](https://twit.tv/shows/intelligent-machines/episodes/897) | 161:07 | TWiT.tv · CC BY-NC-ND 4.0 |
 
-## TV Shows · Technology · MacBreak Weekly (6)
+## TV Shows · Technology · MacBreak Weekly (5)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -4507,7 +4509,6 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [MacBreak Weekly #1054 - Flash Palazzo - A HomeView With a Robotic Arm? (2026-12-08)](https://twit.tv/shows/macbreak-weekly/episodes/1054) | 155:11 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [MacBreak Weekly #1053 - A Touch of Red - Apple Debuts New Product(RED) Collection! (2026-12-01)](https://twit.tv/shows/macbreak-weekly/episodes/1053) | 135:36 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [MacBreak Weekly #1052 - I'm Not Going to Review a Color - Will Apple Develop Its Own AI Agent? (2026-11-24)](https://twit.tv/shows/macbreak-weekly/episodes/1052) | 147:46 | TWiT.tv · CC BY-NC-ND 4.0 |
-| [MacBreak Weekly #1051 - Trouseraloons - Potential in the Apple HomeView (2026-11-17)](https://twit.tv/shows/macbreak-weekly/episodes/1051) | 155:29 | TWiT.tv · CC BY-NC-ND 4.0 |
 
 ## TV Shows · Technology · Tech News Weekly (4)
 

@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-28",
+  "asof": "2026-12-29",
   "movies": [
     {
       "name": "Spin Wars",
@@ -16,14 +16,6 @@
         "Documentary"
       ],
       "page": "https://itunes.apple.com/us/movie/santacon/id6830539359?uo=2"
-    },
-    {
-      "name": "The Watcher",
-      "day": "2026-12-18",
-      "genres": [
-        "Thriller"
-      ],
-      "page": "https://itunes.apple.com/us/movie/the-watcher/id6833563613?uo=2"
     },
     {
       "name": "Killing Castro",
@@ -58,14 +50,6 @@
       "page": "https://itunes.apple.com/us/movie/de-gaulle-part-ii-liberty/id6830412128?uo=2"
     },
     {
-      "name": "The Vile",
-      "day": "2026-12-01",
-      "genres": [
-        "Horror"
-      ],
-      "page": "https://itunes.apple.com/us/movie/the-vile/id6836523653?uo=2"
-    },
-    {
       "name": "Twinkle All The Way",
       "day": "2026-12-01",
       "genres": [
@@ -80,6 +64,14 @@
         "Romance"
       ],
       "page": "https://itunes.apple.com/us/movie/drummer-boy/id6817068146?uo=2"
+    },
+    {
+      "name": "Focker In-Law",
+      "day": "2026-11-25",
+      "genres": [
+        "Comedy"
+      ],
+      "page": "https://itunes.apple.com/us/movie/focker-in-law/id6833736107?uo=2"
     },
     {
       "name": "Hershey",
@@ -114,12 +106,20 @@
       "page": "https://itunes.apple.com/us/movie/the-hunger-games-sunrise-on-the-reaping/id6833116258?uo=2"
     },
     {
-      "name": "The Last Temptation of Becky",
-      "day": "2026-11-20",
+      "name": "Ever After",
+      "day": "2026-11-17",
       "genres": [
-        "Action & Adventure"
+        "Documentary"
       ],
-      "page": "https://itunes.apple.com/us/movie/the-last-temptation-of-becky/id6828743254?uo=2"
+      "page": "https://itunes.apple.com/us/movie/ever-after/id6813619254?uo=2"
+    },
+    {
+      "name": "Ebenezer",
+      "day": "2026-11-13",
+      "genres": [
+        "Foreign"
+      ],
+      "page": "https://itunes.apple.com/us/movie/ebenezer/id6818671497?uo=2"
     },
     {
       "name": "God With Us",
@@ -346,6 +346,14 @@
       "page": "https://itunes.apple.com/us/movie/crawlers/id6818678657?uo=2"
     },
     {
+      "name": "Dreamquil",
+      "day": "2026-10-16",
+      "genres": [
+        "Sci-Fi & Fantasy"
+      ],
+      "page": "https://itunes.apple.com/us/movie/dreamquil/id6808044641?uo=2"
+    },
+    {
       "name": "Sense and Sensibility (2026)",
       "day": "2026-10-16",
       "genres": [
@@ -458,6 +466,14 @@
       "page": "https://itunes.apple.com/us/movie/beware-boi%C3%BAna/id6812862855?uo=2"
     },
     {
+      "name": "Digger",
+      "day": "2026-10-02",
+      "genres": [
+        "Comedy"
+      ],
+      "page": "https://itunes.apple.com/us/movie/digger/id6834037085?uo=2"
+    },
+    {
       "name": "Rolling Loud: The Movie",
       "day": "2026-10-02",
       "genres": [
@@ -512,14 +528,6 @@
         "Comedy"
       ],
       "page": "https://itunes.apple.com/us/movie/the-incomer/id6814549351?uo=2"
-    },
-    {
-      "name": "Peaking: Psychedelics and the Pursuit of Happiness",
-      "day": "2026-09-24",
-      "genres": [
-        "Documentary"
-      ],
-      "page": "https://itunes.apple.com/us/movie/peaking-psychedelics-and-the-pursuit-of-happiness/id6837302933?uo=2"
     },
     {
       "name": "Your Mother Your Mother Your Mother",
@@ -592,6 +600,14 @@
         "Documentary"
       ],
       "page": "https://itunes.apple.com/us/movie/you-had-to-be-there/id6805961912?uo=2"
+    },
+    {
+      "name": "Black Zombie",
+      "day": "2026-09-11",
+      "genres": [
+        "Documentary"
+      ],
+      "page": "https://itunes.apple.com/us/movie/black-zombie/id6801629053?uo=2"
     },
     {
       "name": "Practical Magic 2",
@@ -706,6 +722,14 @@
       "page": "https://itunes.apple.com/us/movie/finding-emily/id6803243325?uo=2"
     },
     {
+      "name": "Hanging by a Wire",
+      "day": "2026-08-28",
+      "genres": [
+        "Documentary"
+      ],
+      "page": "https://itunes.apple.com/us/movie/hanging-by-a-wire/id6822091697?uo=2"
+    },
+    {
       "name": "The Cycle of Love",
       "day": "2026-08-28",
       "genres": [
@@ -794,14 +818,6 @@
       "page": "https://itunes.apple.com/us/movie/the-rivals-of-amziah-king/id6801665221?uo=2"
     },
     {
-      "name": "Cookie Queens",
-      "day": "2026-08-07",
-      "genres": [
-        "Documentary"
-      ],
-      "page": "https://itunes.apple.com/us/movie/cookie-queens/id6790555697?uo=2"
-    },
-    {
       "name": "Ice Cream Man",
       "day": "2026-08-07",
       "genres": [
@@ -888,9 +904,307 @@
         "Western"
       ],
       "page": "https://itunes.apple.com/us/movie/the-isolate-thief/id6785937506?uo=2"
+    },
+    {
+      "name": "Mary Oliver: Saved by the Beauty of the World",
+      "day": "2026-07-03",
+      "genres": [
+        "Documentary"
+      ],
+      "page": "https://itunes.apple.com/us/movie/mary-oliver-saved-by-the-beauty-of-the-world/id1896866392?uo=2"
+    },
+    {
+      "name": "Sherman's March",
+      "day": "2026-07-03",
+      "genres": [
+        "Documentary"
+      ],
+      "page": "https://itunes.apple.com/us/movie/shermans-march/id6798403721?uo=2"
     }
   ],
   "shows": [
+    {
+      "show": 4344,
+      "name": "The Young and the Restless",
+      "type": "Scripted",
+      "genres": [
+        "Drama",
+        "Family",
+        "Romance"
+      ],
+      "network": "CBS",
+      "official": "",
+      "season": 2026,
+      "number": 253,
+      "day": "2026-12-29",
+      "stamp": 1798565400.0,
+      "page": "https://www.tvmaze.com/episodes/3867201/the-young-and-the-restless-2026-12-29-ep-13535",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 40862,
+      "name": "Comedy Central Stand-Up Featuring",
+      "type": "Variety",
+      "genres": [
+        "Comedy"
+      ],
+      "network": "CC: Studios",
+      "official": "",
+      "season": 16,
+      "number": 11,
+      "day": "2026-12-29",
+      "stamp": 1798563600.0,
+      "page": "https://www.tvmaze.com/episodes/3830307/comedy-central-stand-up-featuring-16x11-jessie-jetski-johnson",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 812,
+      "name": "Days of Our Lives",
+      "type": "Scripted",
+      "genres": [
+        "Drama",
+        "Family",
+        "Romance"
+      ],
+      "network": "Peacock",
+      "official": "https://www.peacocktv.com/stream-tv/days-of-our-lives",
+      "season": 2026,
+      "number": 259,
+      "day": "2026-12-29",
+      "stamp": 1798563600.0,
+      "page": "https://www.tvmaze.com/episodes/3840790/days-of-our-lives-2026-12-29-ep-15541",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 48830,
+      "name": "Only Murders in the Building",
+      "type": "Scripted",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "network": "Hulu",
+      "official": "https://www.hulu.com/series/only-murders-in-the-building",
+      "season": 6,
+      "number": 6,
+      "day": "2026-12-29",
+      "stamp": 1798563600.0,
+      "page": "https://www.tvmaze.com/episodes/3714480/only-murders-in-the-building-6x06-london-bridges",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 33234,
+      "name": "The Boulet Brothers' Dragula",
+      "type": "Reality",
+      "genres": [
+        "Reality"
+      ],
+      "network": "Shudder",
+      "official": "",
+      "season": 7,
+      "number": 10,
+      "day": "2026-12-29",
+      "stamp": 1798563600.0,
+      "page": "https://www.tvmaze.com/episodes/3838314/the-boulet-brothers-dragula-7x10-the-grand-finale",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 94966,
+      "name": "Celebrity Scares",
+      "type": "Reality",
+      "genres": [
+        "Reality"
+      ],
+      "network": "YouTube",
+      "official": "",
+      "season": 1,
+      "number": 2,
+      "day": "2026-12-29",
+      "stamp": 1798545600.0,
+      "page": "https://www.tvmaze.com/episodes/3855671/celebrity-scares-1x02-ken-foree",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 96460,
+      "name": "Quitters",
+      "type": "Scripted",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "network": "Angel Studios",
+      "official": "",
+      "season": 1,
+      "number": 2,
+      "day": "2026-12-29",
+      "stamp": 1798545600.0,
+      "page": "https://www.tvmaze.com/episodes/3856826/quitters-1x02-the-rules",
+      "language": "English",
+      "section": "Series premieres"
+    },
+    {
+      "show": 46668,
+      "name": "Tyler Perry's Ruthless",
+      "type": "Scripted",
+      "genres": [
+        "Drama"
+      ],
+      "network": "Paramount+",
+      "official": "https://www.paramountplus.com/shows/tyler-perrys-ruthless/",
+      "season": 6,
+      "number": 16,
+      "day": "2026-12-29",
+      "stamp": 1798545600.0,
+      "page": "https://www.tvmaze.com/episodes/3870339/tyler-perrys-ruthless-6x16-episode-16",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 87566,
+      "name": "Harlan Coben's Final Twist",
+      "type": "Documentary",
+      "genres": [
+        "Crime"
+      ],
+      "network": "CBS",
+      "official": "https://www.cbs.com/shows/harlan-cobens-final-twist/",
+      "season": 2,
+      "number": 12,
+      "day": "2026-12-28",
+      "stamp": 1798513200.0,
+      "page": "https://www.tvmaze.com/episodes/3824944/harlan-cobens-final-twist-2x12-a-voice-silenced",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 84295,
+      "name": "Hunt for Love: Between the Sheets",
+      "type": "Reality",
+      "genres": [
+        "Reality"
+      ],
+      "network": "TLC",
+      "official": "",
+      "season": 2,
+      "number": 13,
+      "day": "2026-12-28",
+      "stamp": 1798513200.0,
+      "page": "https://www.tvmaze.com/episodes/3873831/hunt-for-love-between-the-sheets-2x13-the-girl-who-came-knocking",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 23972,
+      "name": "Maine Cabin Masters",
+      "type": "Reality",
+      "genres": [
+        "DIY"
+      ],
+      "network": "Magnolia Network",
+      "official": "",
+      "season": 14,
+      "number": 1,
+      "day": "2026-12-28",
+      "stamp": 1798509600.0,
+      "page": "https://www.tvmaze.com/episodes/3844086/maine-cabin-masters-14x01-building-a-house-from-the-inside",
+      "language": "English",
+      "section": "Season premieres"
+    },
+    {
+      "show": 95607,
+      "name": "Rescue 911",
+      "type": "Reality",
+      "genres": [
+        "Reality"
+      ],
+      "network": "Discovery",
+      "official": "",
+      "season": 1,
+      "number": 1,
+      "day": "2026-12-28",
+      "stamp": 1798509600.0,
+      "page": "https://www.tvmaze.com/episodes/3833975/rescue-911-1x01-suspended-semi",
+      "language": "English",
+      "section": "Series premieres"
+    },
+    {
+      "show": 20920,
+      "name": "Sin Senos Sí Hay Paraíso",
+      "type": "Scripted",
+      "genres": [
+        "Drama",
+        "Action",
+        "Crime"
+      ],
+      "network": "Telemundo",
+      "official": "https://www.telemundo.com/shows/sin-senos-si-hay-paraiso",
+      "season": 4,
+      "number": 26,
+      "day": "2026-12-28",
+      "stamp": 1798509600.0,
+      "page": "https://www.tvmaze.com/episodes/3873027/sin-senos-si-hay-paraiso-4x26-revelaciones",
+      "language": "Spanish",
+      "section": "New episodes"
+    },
+    {
+      "show": 84289,
+      "name": "90 Day: Hunt for Love",
+      "type": "Reality",
+      "genres": [
+        "Romance"
+      ],
+      "network": "TLC",
+      "official": "https://www.tlc.com/shows/90-day-hunt-for-love",
+      "season": 2,
+      "number": 13,
+      "day": "2026-12-28",
+      "stamp": 1798506000.0,
+      "page": "https://www.tvmaze.com/episodes/3855042/90-day-hunt-for-love-2x13-the-girl-who-came-knocking",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 2900,
+      "name": "Below Deck",
+      "type": "Reality",
+      "genres": [
+        "Drama",
+        "Travel"
+      ],
+      "network": "Bravo",
+      "official": "",
+      "season": 13,
+      "number": 12,
+      "day": "2026-12-28",
+      "stamp": 1798506000.0,
+      "page": "https://www.tvmaze.com/episodes/3860525/below-deck-13x12-baddies-on-deck",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 69072,
+      "name": "Contraband: Seized at the Border",
+      "type": "Reality",
+      "genres": [
+        "Crime"
+      ],
+      "network": "Discovery",
+      "official": "",
+      "season": 10,
+      "number": 1,
+      "day": "2026-12-28",
+      "stamp": 1798506000.0,
+      "page": "https://www.tvmaze.com/episodes/3873018/contraband-seized-at-the-border-10x01-lets-do-takeout",
+      "language": "English",
+      "section": "Season premieres"
+    },
     {
       "show": 75194,
       "name": "Beyond the Gates",
@@ -947,44 +1261,6 @@
       "section": "New episodes"
     },
     {
-      "show": 4344,
-      "name": "The Young and the Restless",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Family",
-        "Romance"
-      ],
-      "network": "CBS",
-      "official": "",
-      "season": 2026,
-      "number": 252,
-      "day": "2026-12-28",
-      "stamp": 1798479000.0,
-      "page": "https://www.tvmaze.com/episodes/3867200/the-young-and-the-restless-2026-12-28-ep-13534",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 812,
-      "name": "Days of Our Lives",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Family",
-        "Romance"
-      ],
-      "network": "Peacock",
-      "official": "https://www.peacocktv.com/stream-tv/days-of-our-lives",
-      "season": 2026,
-      "number": 258,
-      "day": "2026-12-28",
-      "stamp": 1798477200.0,
-      "page": "https://www.tvmaze.com/episodes/3840789/days-of-our-lives-2026-12-28-ep-15540",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
       "show": 78966,
       "name": "Here Come the Irish",
       "type": "Documentary",
@@ -998,6 +1274,23 @@
       "day": "2026-12-28",
       "stamp": 1798477200.0,
       "page": "https://www.tvmaze.com/episodes/3866071/here-come-the-irish-3x03-irish-go-west",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 90266,
+      "name": "Kill Tony",
+      "type": "Variety",
+      "genres": [
+        "Comedy"
+      ],
+      "network": "YouTube",
+      "official": "",
+      "season": 2026,
+      "number": 50,
+      "day": "2026-12-28",
+      "stamp": 1798459200.0,
+      "page": "https://www.tvmaze.com/episodes/3874184/kill-tony-2026-12-28-800-jesus-trejo-ehsan-ahmad",
       "language": "English",
       "section": "New episodes"
     },
@@ -1205,7 +1498,7 @@
       "number": 9,
       "day": "2026-12-27",
       "stamp": 1798419600.0,
-      "page": "https://www.tvmaze.com/episodes/3839703/baddies-usa-3x09-episode-9",
+      "page": "https://www.tvmaze.com/episodes/3839703/baddies-usa-3x09-detroit-we-outside",
       "language": "English",
       "section": "New episodes"
     },
@@ -1553,7 +1846,7 @@
       "stamp": 1798218000.0,
       "page": "https://www.tvmaze.com/episodes/3850195/inside-the-college-football-playoff-8x02-every-decision-matters",
       "language": "English",
-      "section": "Season premieres"
+      "section": "New episodes"
     },
     {
       "show": 92081,
@@ -1718,6 +2011,23 @@
       "section": "New episodes"
     },
     {
+      "show": 82453,
+      "name": "Takedown with Chris Hansen",
+      "type": "Reality",
+      "genres": [
+        "Reality"
+      ],
+      "network": "TruBlu",
+      "official": "",
+      "season": 22,
+      "number": 1,
+      "day": "2026-12-24",
+      "stamp": 1798131600.0,
+      "page": "https://www.tvmaze.com/episodes/3874901/takedown-with-chris-hansen-22x01-chris-hansen-vs-david-and-big-micky",
+      "language": "English",
+      "section": "Season premieres"
+    },
+    {
       "show": 96697,
       "name": "Astartes",
       "type": "Animation",
@@ -1856,25 +2166,6 @@
       "stamp": 1798077600.0,
       "page": "https://www.tvmaze.com/episodes/3811887/alaska-state-troopers-9x08-memorial-day-mayhem",
       "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 20920,
-      "name": "Sin Senos Sí Hay Paraíso",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Action",
-        "Crime"
-      ],
-      "network": "Telemundo",
-      "official": "https://www.telemundo.com/shows/sin-senos-si-hay-paraiso",
-      "season": 4,
-      "number": 25,
-      "day": "2026-12-23",
-      "stamp": 1798077600.0,
-      "page": "https://www.tvmaze.com/episodes/3873026/sin-senos-si-hay-paraiso-4x25-el-bando-del-miedo",
-      "language": "Spanish",
       "section": "New episodes"
     },
     {
@@ -2280,72 +2571,19 @@
       "section": "New episodes"
     },
     {
-      "show": 40862,
-      "name": "Comedy Central Stand-Up Featuring",
-      "type": "Variety",
+      "show": 13392,
+      "name": "Honest Trailers",
+      "type": "Scripted",
       "genres": [
         "Comedy"
       ],
-      "network": "CC: Studios",
+      "network": "YouTube",
       "official": "",
-      "season": 16,
-      "number": 10,
-      "day": "2026-12-22",
-      "stamp": 1797958800.0,
-      "page": "https://www.tvmaze.com/episodes/3830308/comedy-central-stand-up-featuring-16x10-jeremiah-watkins",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 48830,
-      "name": "Only Murders in the Building",
-      "type": "Scripted",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Mystery"
-      ],
-      "network": "Hulu",
-      "official": "https://www.hulu.com/series/only-murders-in-the-building",
-      "season": 6,
-      "number": 5,
-      "day": "2026-12-22",
-      "stamp": 1797958800.0,
-      "page": "https://www.tvmaze.com/episodes/3714473/only-murders-in-the-building-6x05-forced-perspective",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 33234,
-      "name": "The Boulet Brothers' Dragula",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "Shudder",
-      "official": "",
-      "season": 7,
-      "number": 9,
-      "day": "2026-12-22",
-      "stamp": 1797958800.0,
-      "page": "https://www.tvmaze.com/episodes/3838313/the-boulet-brothers-dragula-7x09-the-boulet-brothers-fairytales-of-horror",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 46668,
-      "name": "Tyler Perry's Ruthless",
-      "type": "Scripted",
-      "genres": [
-        "Drama"
-      ],
-      "network": "Paramount+",
-      "official": "https://www.paramountplus.com/shows/tyler-perrys-ruthless/",
-      "season": 6,
-      "number": 15,
+      "season": 2026,
+      "number": 49,
       "day": "2026-12-22",
       "stamp": 1797940800.0,
-      "page": "https://www.tvmaze.com/episodes/3869985/tyler-perrys-ruthless-6x15-prisoner-of-lust",
+      "page": "https://www.tvmaze.com/episodes/3874118/honest-trailers-2026-12-22-little-shop-of-horrors",
       "language": "English",
       "section": "New episodes"
     },
@@ -2387,40 +2625,6 @@
       "section": "New episodes"
     },
     {
-      "show": 87566,
-      "name": "Harlan Coben's Final Twist",
-      "type": "Documentary",
-      "genres": [
-        "Crime"
-      ],
-      "network": "CBS",
-      "official": "https://www.cbs.com/shows/harlan-cobens-final-twist/",
-      "season": 2,
-      "number": 11,
-      "day": "2026-12-21",
-      "stamp": 1797908400.0,
-      "page": "https://www.tvmaze.com/episodes/3824943/harlan-cobens-final-twist-2x11-a-family-erased",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 84295,
-      "name": "Hunt for Love: Between the Sheets",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "TLC",
-      "official": "",
-      "season": 2,
-      "number": 12,
-      "day": "2026-12-21",
-      "stamp": 1797908400.0,
-      "page": "https://www.tvmaze.com/episodes/3867279/hunt-for-love-between-the-sheets-2x12-the-boy-who-took-the-plunge",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
       "show": 95206,
       "name": "America's Funniest People",
       "type": "Reality",
@@ -2451,41 +2655,6 @@
       "day": "2026-12-21",
       "stamp": 1797903000.0,
       "page": "https://www.tvmaze.com/episodes/3656891/the-fall-and-rise-of-reggie-dinkins-2x07-a-spaceship-full-of-gold",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 84289,
-      "name": "90 Day: Hunt for Love",
-      "type": "Reality",
-      "genres": [
-        "Romance"
-      ],
-      "network": "TLC",
-      "official": "https://www.tlc.com/shows/90-day-hunt-for-love",
-      "season": 2,
-      "number": 12,
-      "day": "2026-12-21",
-      "stamp": 1797901200.0,
-      "page": "https://www.tvmaze.com/episodes/3829169/90-day-hunt-for-love-2x12-the-boy-who-took-the-plunge",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 2900,
-      "name": "Below Deck",
-      "type": "Reality",
-      "genres": [
-        "Drama",
-        "Travel"
-      ],
-      "network": "Bravo",
-      "official": "",
-      "season": 13,
-      "number": 11,
-      "day": "2026-12-21",
-      "stamp": 1797901200.0,
-      "page": "https://www.tvmaze.com/episodes/3848579/below-deck-13x11-new-sheriff-on-deck",
       "language": "English",
       "section": "New episodes"
     },
@@ -2561,19 +2730,19 @@
       "section": "Season premieres"
     },
     {
-      "show": 90266,
-      "name": "Kill Tony",
+      "show": 18971,
+      "name": "Atop the Fourth Wall",
       "type": "Variety",
       "genres": [
-        "Comedy"
+        "Variety"
       ],
       "network": "YouTube",
       "official": "",
-      "season": 2026,
-      "number": 49,
+      "season": 18,
+      "number": 33,
       "day": "2026-12-21",
       "stamp": 1797854400.0,
-      "page": "https://www.tvmaze.com/episodes/3869715/kill-tony-2026-12-21-799-joe-rogan-joey-diaz",
+      "page": "https://www.tvmaze.com/episodes/3874951/atop-the-fourth-wall-18x33-jla-60",
       "language": "English",
       "section": "New episodes"
     },
@@ -3527,23 +3696,6 @@
       "section": "New episodes"
     },
     {
-      "show": 82453,
-      "name": "Takedown with Chris Hansen",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "TruBlu",
-      "official": "",
-      "season": 21,
-      "number": 10,
-      "day": "2026-12-17",
-      "stamp": 1797526800.0,
-      "page": "https://www.tvmaze.com/episodes/3870981/takedown-with-chris-hansen-21x10-collins-diaper-problem",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
       "show": 84576,
       "name": "Ted: The Animated Series",
       "type": "Animation",
@@ -3854,198 +4006,6 @@
       "day": "2026-12-16",
       "stamp": 1797422400.0,
       "page": "https://www.tvmaze.com/episodes/3873073/real-life-lore-2026-12-16-the-african-dictator-iceberg-begins",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 65006,
-      "name": "Customer Wars",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "A&E",
-      "official": "https://www.aetv.com/shows/customer-wars",
-      "season": 9,
-      "number": 18,
-      "day": "2026-12-15",
-      "stamp": 1797391920.0,
-      "page": "https://www.tvmaze.com/episodes/3811825/customer-wars-9x18-class-act",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 94987,
-      "name": "Big Bargain Holiday Showdown",
-      "type": "Reality",
-      "genres": [
-        "DIY"
-      ],
-      "network": "HGTV",
-      "official": "",
-      "season": 1,
-      "number": 6,
-      "day": "2026-12-15",
-      "stamp": 1797386400.0,
-      "page": "https://www.tvmaze.com/episodes/3834304/big-bargain-holiday-showdown-1x06-on-the-twelfth-day-of-christmas",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 62943,
-      "name": "Road Wars",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "A&E",
-      "official": "https://www.aetv.com/shows/road-wars",
-      "season": 8,
-      "number": 16,
-      "day": "2026-12-15",
-      "stamp": 1797386400.0,
-      "page": "https://www.tvmaze.com/episodes/3811826/road-wars-8x16-dont-touch-my-car",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 91677,
-      "name": "Love & Hip Hop: The Final Chapter",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "VH1",
-      "official": "",
-      "season": 1,
-      "number": 6,
-      "day": "2026-12-15",
-      "stamp": 1797382800.0,
-      "page": "https://www.tvmaze.com/episodes/3823055/love-hip-hop-the-final-chapter-1x06-the-final-chapter",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 524,
-      "name": "Moonshiners",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "Discovery",
-      "official": "",
-      "season": 16,
-      "number": 11,
-      "day": "2026-12-15",
-      "stamp": 1797382800.0,
-      "page": "https://www.tvmaze.com/episodes/3841235/moonshiners-16x11-presidential-proof",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 84294,
-      "name": "Deep Look",
-      "type": "Documentary",
-      "genres": [
-        "Nature"
-      ],
-      "network": "YouTube",
-      "official": "",
-      "season": 2026,
-      "number": 15,
-      "day": "2026-12-15",
-      "stamp": 1797336000.0,
-      "page": "https://www.tvmaze.com/episodes/3867314/deep-look-2026-12-15-the-crabs-that-talk-with-their-claws",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 81698,
-      "name": "Homestead: The Series",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Action",
-        "Adventure"
-      ],
-      "network": "Angel Studios",
-      "official": "",
-      "season": 2,
-      "number": 8,
-      "day": "2026-12-15",
-      "stamp": 1797336000.0,
-      "page": "https://www.tvmaze.com/episodes/3804434/homestead-the-series-2x08-a-heart-of-peace",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 13392,
-      "name": "Honest Trailers",
-      "type": "Scripted",
-      "genres": [
-        "Comedy"
-      ],
-      "network": "YouTube",
-      "official": "",
-      "season": 2026,
-      "number": 48,
-      "day": "2026-12-15",
-      "stamp": 1797336000.0,
-      "page": "https://www.tvmaze.com/episodes/3867778/honest-trailers-2026-12-15-clayface",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 21491,
-      "name": "Kurzgesagt – In a Nutshell",
-      "type": "Documentary",
-      "genres": [
-        "Documentary"
-      ],
-      "network": "YouTube",
-      "official": "",
-      "season": 2026,
-      "number": 18,
-      "day": "2026-12-15",
-      "stamp": 1797336000.0,
-      "page": "https://www.tvmaze.com/episodes/3867857/kurzgesagt-in-a-nutshell-2026-12-15-the-most-terrifying-virus-on-earth",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 93570,
-      "name": "Sunshine Girls",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Family",
-        "Romance"
-      ],
-      "network": "Netflix",
-      "official": "https://www.netflix.com/title/82010399",
-      "season": 1,
-      "number": 10,
-      "day": "2026-12-15",
-      "stamp": 1797336000.0,
-      "page": "https://www.tvmaze.com/episodes/3866098/sunshine-girls-1x10-chemistry-test",
-      "language": "English",
-      "section": "Series premieres"
-    },
-    {
-      "show": 78062,
-      "name": "The Korean War",
-      "type": "Documentary",
-      "genres": [
-        "War",
-        "History"
-      ],
-      "network": "YouTube",
-      "official": "",
-      "season": 2026,
-      "number": 50,
-      "day": "2026-12-15",
-      "stamp": 1797336000.0,
-      "page": "https://www.tvmaze.com/episodes/3868498/the-korean-war-2026-12-15-december-15-1952",
       "language": "English",
       "section": "New episodes"
     }

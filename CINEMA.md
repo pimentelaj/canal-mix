@@ -1,6 +1,6 @@
 # WEPA · Recent movies
 
-**111 titles · U.S. charts · 2026-07-02 to 2026-12-28**
+**115 titles · U.S. charts · 2026-07-03 to 2026-12-29**
 
 [Recent series](WATCH.md) · [Playable in Lit](GUIDE.md) · [Setup](README.md)
 
@@ -12,19 +12,19 @@ For more no-cost options, browse [Tubi recently added](https://tubitv.com/catego
 |---|---|---|
 | 2026-12-22 | [Spin Wars](https://itunes.apple.com/us/movie/spin-wars/id6831740731?uo=2) | Documentary |
 | 2026-12-18 | [Santacon](https://itunes.apple.com/us/movie/santacon/id6830539359?uo=2) | Documentary |
-| 2026-12-18 | [The Watcher](https://itunes.apple.com/us/movie/the-watcher/id6833563613?uo=2) | Thriller |
 | 2026-12-11 | [Killing Castro](https://itunes.apple.com/us/movie/killing-castro/id6842096476?uo=2) | Drama |
 | 2026-12-07 | [Dune: The Real Story](https://itunes.apple.com/us/movie/dune-the-real-story/id6823661992?uo=2) | Documentary |
 | 2026-12-04 | [Club Kid](https://itunes.apple.com/us/movie/club-kid/id6837065686?uo=2) | Drama |
 | 2026-12-04 | [De Gaulle Part II: Liberty](https://itunes.apple.com/us/movie/de-gaulle-part-ii-liberty/id6830412128?uo=2) | Thriller |
-| 2026-12-01 | [The Vile](https://itunes.apple.com/us/movie/the-vile/id6836523653?uo=2) | Horror |
 | 2026-12-01 | [Twinkle All The Way](https://itunes.apple.com/us/movie/twinkle-all-the-way/id6835957448?uo=2) | Holiday |
 | 2026-11-25 | [Drummer Boy](https://itunes.apple.com/us/movie/drummer-boy/id6817068146?uo=2) | Romance |
+| 2026-11-25 | [Focker In-Law](https://itunes.apple.com/us/movie/focker-in-law/id6833736107?uo=2) | Comedy |
 | 2026-11-25 | [Hershey](https://itunes.apple.com/us/movie/hershey/id6815389959?uo=2) | Drama |
 | 2026-11-23 | [Making Marie Antoinette](https://itunes.apple.com/us/movie/making-marie-antoinette/id6834368677?uo=2) | Documentary |
 | 2026-11-20 | [Oh Season](https://itunes.apple.com/us/movie/oh-season/id6830287222?uo=2) | Holiday |
 | 2026-11-20 | [The Hunger Games: Sunrise on the Reaping](https://itunes.apple.com/us/movie/the-hunger-games-sunrise-on-the-reaping/id6833116258?uo=2) | Action &amp; Adventure |
-| 2026-11-20 | [The Last Temptation of Becky](https://itunes.apple.com/us/movie/the-last-temptation-of-becky/id6828743254?uo=2) | Action &amp; Adventure |
+| 2026-11-17 | [Ever After](https://itunes.apple.com/us/movie/ever-after/id6813619254?uo=2) | Documentary |
+| 2026-11-13 | [Ebenezer](https://itunes.apple.com/us/movie/ebenezer/id6818671497?uo=2) | Foreign |
 | 2026-11-13 | [God With Us](https://itunes.apple.com/us/movie/god-with-us/id6817846025?uo=2) | Holiday |
 | 2026-11-13 | [How to Rob a Bank](https://itunes.apple.com/us/movie/how-to-rob-a-bank/id6824968363?uo=2) | Action &amp; Adventure |
 | 2026-11-13 | [Paper Tiger](https://itunes.apple.com/us/movie/paper-tiger/id6822472796?uo=2) | Thriller |
@@ -53,6 +53,7 @@ For more no-cost options, browse [Tubi recently added](https://tubitv.com/catego
 | 2026-10-23 | [Wildwood](https://itunes.apple.com/us/movie/wildwood/id6819998893?uo=2) | Action &amp; Adventure |
 | 2026-10-22 | [The Man Who Saves the World?](https://itunes.apple.com/us/movie/the-man-who-saves-the-world/id6797754513?uo=2) | Documentary |
 | 2026-10-16 | [Crawlers](https://itunes.apple.com/us/movie/crawlers/id6818678657?uo=2) | Horror |
+| 2026-10-16 | [Dreamquil](https://itunes.apple.com/us/movie/dreamquil/id6808044641?uo=2) | Sci-Fi &amp; Fantasy |
 | 2026-10-16 | [Sense and Sensibility (2026)](https://itunes.apple.com/us/movie/sense-and-sensibility-2026/id6825120884?uo=2) | Drama |
 | 2026-10-16 | [Street Fighter](https://itunes.apple.com/us/movie/street-fighter/id6818669720?uo=2) | Action &amp; Adventure |
 | 2026-10-16 | [You Can See Everything](https://itunes.apple.com/us/movie/you-can-see-everything/id6829126960?uo=2) | Documentary |
@@ -67,6 +68,7 @@ For more no-cost options, browse [Tubi recently added](https://tubitv.com/catego
 | 2026-10-09 | [The Beast](https://itunes.apple.com/us/movie/the-beast/id6830390267?uo=2) | Thriller |
 | 2026-10-09 | [The Social Reckoning](https://itunes.apple.com/us/movie/the-social-reckoning/id6817542115?uo=2) | Drama |
 | 2026-10-02 | [Beware Boiúna](https://itunes.apple.com/us/movie/beware-boi%C3%BAna/id6812862855?uo=2) | Horror |
+| 2026-10-02 | [Digger](https://itunes.apple.com/us/movie/digger/id6834037085?uo=2) | Comedy |
 | 2026-10-02 | [Rolling Loud: The Movie](https://itunes.apple.com/us/movie/rolling-loud-the-movie/id6829034602?uo=2) | Comedy |
 | 2026-10-02 | [Verity](https://itunes.apple.com/us/movie/verity/id6808034868?uo=2) | Thriller |
 | 2026-09-25 | [Forgotten Island](https://itunes.apple.com/us/movie/forgotten-island/id6811252847?uo=2) | Kids &amp; Family |
@@ -74,7 +76,6 @@ For more no-cost options, browse [Tubi recently added](https://tubitv.com/catego
 | 2026-09-25 | [Never After Dark](https://itunes.apple.com/us/movie/never-after-dark/id6815076553?uo=2) | Horror |
 | 2026-09-25 | [Primetime](https://itunes.apple.com/us/movie/primetime/id6817876384?uo=2) | Thriller |
 | 2026-09-25 | [The Incomer](https://itunes.apple.com/us/movie/the-incomer/id6814549351?uo=2) | Comedy |
-| 2026-09-24 | [Peaking: Psychedelics and the Pursuit of Happiness](https://itunes.apple.com/us/movie/peaking-psychedelics-and-the-pursuit-of-happiness/id6837302933?uo=2) | Documentary |
 | 2026-09-24 | [Your Mother Your Mother Your Mother](https://itunes.apple.com/us/movie/your-mother-your-mother-your-mother/id6816251186?uo=2) | Action &amp; Adventure |
 | 2026-09-22 | [Boorman and the Devil](https://itunes.apple.com/us/movie/boorman-and-the-devil/id6805276164?uo=2) | Documentary |
 | 2026-09-19 | [Actually, It Is Rocket Science](https://itunes.apple.com/us/movie/actually-it-is-rocket-science/id6831478435?uo=2) | Documentary |
@@ -84,6 +85,7 @@ For more no-cost options, browse [Tubi recently added](https://tubitv.com/catego
 | 2026-09-18 | [The History of Concrete](https://itunes.apple.com/us/movie/the-history-of-concrete/id6812502198?uo=2) | Documentary |
 | 2026-09-18 | [The Weight](https://itunes.apple.com/us/movie/the-weight/id6785562001?uo=2) | Thriller |
 | 2026-09-18 | [You Had to Be There](https://itunes.apple.com/us/movie/you-had-to-be-there/id6805961912?uo=2) | Documentary |
+| 2026-09-11 | [Black Zombie](https://itunes.apple.com/us/movie/black-zombie/id6801629053?uo=2) | Documentary |
 | 2026-09-11 | [Practical Magic 2](https://itunes.apple.com/us/movie/practical-magic-2/id6803706922?uo=2) | Comedy |
 | 2026-09-11 | [The Uprising](https://itunes.apple.com/us/movie/the-uprising/id6812661487?uo=2) | Drama |
 | 2026-09-09 | [Hope](https://itunes.apple.com/us/movie/hope/id6799248851?uo=2) | Action &amp; Adventure |
@@ -98,6 +100,7 @@ For more no-cost options, browse [Tubi recently added](https://tubitv.com/catego
 | 2026-08-28 | [Colony](https://itunes.apple.com/us/movie/colony/id6805023470?uo=2) | Horror |
 | 2026-08-28 | [Coyote vs. Acme](https://itunes.apple.com/us/movie/coyote-vs-acme/id6805025142?uo=2) | Comedy |
 | 2026-08-28 | [Finding Emily](https://itunes.apple.com/us/movie/finding-emily/id6803243325?uo=2) | Romance |
+| 2026-08-28 | [Hanging by a Wire](https://itunes.apple.com/us/movie/hanging-by-a-wire/id6822091697?uo=2) | Documentary |
 | 2026-08-28 | [The Cycle of Love](https://itunes.apple.com/us/movie/the-cycle-of-love/id6815644633?uo=2) | Documentary |
 | 2026-08-28 | [The Sun Never Sets](https://itunes.apple.com/us/movie/the-sun-never-sets/id6803960465?uo=2) | Romance |
 | 2026-08-26 | [The Dog Stars](https://itunes.apple.com/us/movie/the-dog-stars/id6812633424?uo=2) | Thriller |
@@ -109,7 +112,6 @@ For more no-cost options, browse [Tubi recently added](https://tubitv.com/catego
 | 2026-08-14 | [American Doctor](https://itunes.apple.com/us/movie/american-doctor/id6820652271?uo=2) | Documentary |
 | 2026-08-14 | [The End of Oak Street](https://itunes.apple.com/us/movie/the-end-of-oak-street/id6788867495?uo=2) | Thriller |
 | 2026-08-14 | [The Rivals of Amziah King](https://itunes.apple.com/us/movie/the-rivals-of-amziah-king/id6801665221?uo=2) | Thriller |
-| 2026-08-07 | [Cookie Queens](https://itunes.apple.com/us/movie/cookie-queens/id6790555697?uo=2) | Documentary |
 | 2026-08-07 | [Ice Cream Man](https://itunes.apple.com/us/movie/ice-cream-man/id6802353829?uo=2) | Horror |
 | 2026-08-07 | [One Night Only (2026)](https://itunes.apple.com/us/movie/one-night-only-2026/id6794437146?uo=2) | Romance |
 | 2026-08-07 | [Teenage Sex and Death at Camp Miasma](https://itunes.apple.com/us/movie/teenage-sex-and-death-at-camp-miasma/id6795283436?uo=2) | Horror |
@@ -121,6 +123,8 @@ For more no-cost options, browse [Tubi recently added](https://tubitv.com/catego
 | 2026-07-10 | [Remake](https://itunes.apple.com/us/movie/remake/id6796061286?uo=2) | Documentary |
 | 2026-07-10 | [The Invite](https://itunes.apple.com/us/movie/the-invite/id6786801261?uo=2) | Comedy |
 | 2026-07-10 | [The Isolate Thief](https://itunes.apple.com/us/movie/the-isolate-thief/id6785937506?uo=2) | Western |
+| 2026-07-03 | [Mary Oliver: Saved by the Beauty of the World](https://itunes.apple.com/us/movie/mary-oliver-saved-by-the-beauty-of-the-world/id1896866392?uo=2) | Documentary |
+| 2026-07-03 | [Sherman's March](https://itunes.apple.com/us/movie/shermans-march/id6798403721?uo=2) | Documentary |
 
 ---
 

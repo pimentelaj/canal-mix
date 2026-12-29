@@ -1,6 +1,6 @@
 # WEPA · Recent series
 
-**180 shows · 2026-12-15 to 2026-12-28 · Eastern time**
+**176 shows · 2026-12-16 to 2026-12-29 · Eastern time**
 
 [Recent films](CINEMA.md) · [Playable in Lit](GUIDE.md) · [Setup](README.md)
 
@@ -14,6 +14,8 @@ English and Spanish selections from U.S. and international web schedules. One ro
 
 | Air date | Show | Latest | Network or service | Type |
 |---|---|---|---|---|
+| 2026-12-29 | [Quitters](https://www.tvmaze.com/episodes/3856826/quitters-1x02-the-rules) | S01E02 | Angel Studios | Scripted · English |
+| 2026-12-28 | [Rescue 911](https://www.tvmaze.com/episodes/3833975/rescue-911-1x01-suspended-semi) | S01E01 | Discovery | Reality · English |
 | 2026-12-27 | [Fixer Upper: Chip Bought a Mansion](https://www.tvmaze.com/episodes/3794671/fixer-upper-chip-bought-a-mansion-1x02-lakefront-living) | S01E02 | Magnolia Network | Reality · English |
 | 2026-12-26 | [Animal Oddballs](https://www.tvmaze.com/episodes/3867722/animal-oddballs-1x03-scrappy-eaters) | S01E03 | National Geographic | Documentary · English |
 | 2026-12-26 | [Bad Girls Club: Unfinished Business](https://www.tvmaze.com/episodes/3844130/bad-girls-club-unfinished-business-1x01-tba) | S01E01 | Fandango | Reality · English |
@@ -27,17 +29,18 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-18 | [Raising the Cannons](https://www.tvmaze.com/episodes/3868176/raising-the-cannons-1x08-valentines-day) | S01E08 | [Netflix](https://www.netflix.com/title/82096356) | Reality · English |
 | 2026-12-17 | [Ted: The Animated Series](https://www.tvmaze.com/episodes/3776983/ted-the-animated-series-1x08-beary-christmas) | S01E08 | [Peacock](https://www.peacocktv.com/watch/asset/tv/ted-the-animated-series/8129773551972087112) | Animation · English |
 | 2026-12-17 | [Unaccustomed Earth](https://www.tvmaze.com/episodes/3773141/unaccustomed-earth-1x08-unaccustomed-earth) | S01E08 | [Netflix](https://www.netflix.com/title/81594947) | Scripted · English |
-| 2026-12-15 | [Sunshine Girls](https://www.tvmaze.com/episodes/3866098/sunshine-girls-1x10-chemistry-test) | S01E10 | [Netflix](https://www.netflix.com/title/82010399) | Scripted · English |
 
 ## Season premieres
 
 | Air date | Show | Latest | Network or service | Type |
 |---|---|---|---|---|
+| 2026-12-28 | [Maine Cabin Masters](https://www.tvmaze.com/episodes/3844086/maine-cabin-masters-14x01-building-a-house-from-the-inside) | S14E01 | Magnolia Network | Reality · English |
+| 2026-12-28 | [Contraband: Seized at the Border](https://www.tvmaze.com/episodes/3873018/contraband-seized-at-the-border-10x01-lets-do-takeout) | S10E01 | Discovery | Reality · English |
 | 2026-12-28 | [One Night in Idaho: The College Murders](https://www.tvmaze.com/episodes/3873888/one-night-in-idaho-the-college-murders-2x03-episode-3) | S02E03 | Prime Video | Documentary · English |
 | 2026-12-27 | [Kennedy Center Honors](https://www.tvmaze.com/episodes/3824826/kennedy-center-honors-2026-12-27-the-49th-annual-kennedy-center-honors) | S2026E01 | CBS | Variety · English |
 | 2026-12-27 | [Home Town](https://www.tvmaze.com/episodes/3823918/home-town-11x01-house-full-of-memories) | S11E01 | HGTV | Reality · English |
-| 2026-12-25 | [Inside the College Football Playoff](https://www.tvmaze.com/episodes/3850195/inside-the-college-football-playoff-8x02-every-decision-matters) | S08E02 | [ESPN+](https://www.espn.com/watch/catalog/590dc3f9-139f-4adf-9954-6d4380e4138f/inside-the-college-football-playoff) | Documentary · English |
 | 2026-12-25 | [Disney Parks Magical Christmas Day Parade](https://www.tvmaze.com/episodes/3797473/disney-parks-magical-christmas-day-parade-2026-12-25-disney-parks-magical-christmas-day-parade) | S2026E01 | [ABC](https://abc.com/news/f8bcc114-c2b6-440f-9609-60aee1a9450f/category/1138628) | Variety · English |
+| 2026-12-24 | [Takedown with Chris Hansen](https://www.tvmaze.com/episodes/3874901/takedown-with-chris-hansen-22x01-chris-hansen-vs-david-and-big-micky) | S22E01 | TruBlu | Reality · English |
 | 2026-12-24 | [Astartes](https://www.tvmaze.com/episodes/3870281/astartes-2x02-episode-2) | S02E02 | Warhammer+ | Animation · English |
 | 2026-12-24 | [Emily in Paris](https://www.tvmaze.com/episodes/3871585/emily-in-paris-6x10-fin) | S06E10 | [Netflix](https://www.netflix.com/title/81037371) | Scripted · English |
 | 2026-12-23 | [Beast Games](https://www.tvmaze.com/episodes/3824420/beast-games-3x05-worlds-collide) | S03E05 | Prime Video | Reality · English |
@@ -52,12 +55,23 @@ English and Spanish selections from U.S. and international web schedules. One ro
 
 | Air date | Show | Latest | Network or service | Type |
 |---|---|---|---|---|
+| 2026-12-29 | [The Young and the Restless](https://www.tvmaze.com/episodes/3867201/the-young-and-the-restless-2026-12-29-ep-13535) | S2026E253 | CBS | Scripted · English |
+| 2026-12-29 | [Comedy Central Stand-Up Featuring](https://www.tvmaze.com/episodes/3830307/comedy-central-stand-up-featuring-16x11-jessie-jetski-johnson) | S16E11 | CC: Studios | Variety · English |
+| 2026-12-29 | [Days of Our Lives](https://www.tvmaze.com/episodes/3840790/days-of-our-lives-2026-12-29-ep-15541) | S2026E259 | [Peacock](https://www.peacocktv.com/stream-tv/days-of-our-lives) | Scripted · English |
+| 2026-12-29 | [Only Murders in the Building](https://www.tvmaze.com/episodes/3714480/only-murders-in-the-building-6x06-london-bridges) | S06E06 | [Hulu](https://www.hulu.com/series/only-murders-in-the-building) | Scripted · English |
+| 2026-12-29 | [The Boulet Brothers' Dragula](https://www.tvmaze.com/episodes/3838314/the-boulet-brothers-dragula-7x10-the-grand-finale) | S07E10 | Shudder | Reality · English |
+| 2026-12-29 | [Celebrity Scares](https://www.tvmaze.com/episodes/3855671/celebrity-scares-1x02-ken-foree) | S01E02 | YouTube | Reality · English |
+| 2026-12-29 | [Tyler Perry's Ruthless](https://www.tvmaze.com/episodes/3870339/tyler-perrys-ruthless-6x16-episode-16) | S06E16 | [Paramount+](https://www.paramountplus.com/shows/tyler-perrys-ruthless/) | Scripted · English |
+| 2026-12-28 | [Harlan Coben's Final Twist](https://www.tvmaze.com/episodes/3824944/harlan-cobens-final-twist-2x12-a-voice-silenced) | S02E12 | [CBS](https://www.cbs.com/shows/harlan-cobens-final-twist/) | Documentary · English |
+| 2026-12-28 | [Hunt for Love: Between the Sheets](https://www.tvmaze.com/episodes/3873831/hunt-for-love-between-the-sheets-2x13-the-girl-who-came-knocking) | S02E13 | TLC | Reality · English |
+| 2026-12-28 | [Sin Senos Sí Hay Paraíso](https://www.tvmaze.com/episodes/3873027/sin-senos-si-hay-paraiso-4x26-revelaciones) | S04E26 | [Telemundo](https://www.telemundo.com/shows/sin-senos-si-hay-paraiso) | Scripted · Spanish |
+| 2026-12-28 | [90 Day: Hunt for Love](https://www.tvmaze.com/episodes/3855042/90-day-hunt-for-love-2x13-the-girl-who-came-knocking) | S02E13 | [TLC](https://www.tlc.com/shows/90-day-hunt-for-love) | Reality · English |
+| 2026-12-28 | [Below Deck](https://www.tvmaze.com/episodes/3860525/below-deck-13x12-baddies-on-deck) | S13E12 | Bravo | Reality · English |
 | 2026-12-28 | [Beyond the Gates](https://www.tvmaze.com/episodes/3859656/beyond-the-gates-2026-12-28-episode-437) | S2026E238 | [CBS](https://www.cbs.com/shows/beyond-the-gates/) | Scripted · English |
 | 2026-12-28 | [General Hospital](https://www.tvmaze.com/episodes/3860510/general-hospital-2026-12-28-ep-16115) | S2026E250 | ABC | Scripted · English |
 | 2026-12-28 | [The Bold and the Beautiful](https://www.tvmaze.com/episodes/3867207/the-bold-and-the-beautiful-2026-12-28-ep-9936) | S2026E252 | [CBS](https://www.cbs.com/shows/the_bold_and_the_beautiful/) | Scripted · English |
-| 2026-12-28 | [The Young and the Restless](https://www.tvmaze.com/episodes/3867200/the-young-and-the-restless-2026-12-28-ep-13534) | S2026E252 | CBS | Scripted · English |
-| 2026-12-28 | [Days of Our Lives](https://www.tvmaze.com/episodes/3840789/days-of-our-lives-2026-12-28-ep-15540) | S2026E258 | [Peacock](https://www.peacocktv.com/stream-tv/days-of-our-lives) | Scripted · English |
 | 2026-12-28 | [Here Come the Irish](https://www.tvmaze.com/episodes/3866071/here-come-the-irish-3x03-irish-go-west) | S03E03 | [Peacock](https://www.peacocktv.com/watch-online/tv/here-come-the-irish/5149715014807649112) | Documentary · English |
+| 2026-12-28 | [Kill Tony](https://www.tvmaze.com/episodes/3874184/kill-tony-2026-12-28-800-jesus-trejo-ehsan-ahmad) | S2026E50 | YouTube | Variety · English |
 | 2026-12-28 | [Tom Scott: England](https://www.tvmaze.com/episodes/3869506/tom-scott-england-1x41-pulling-out-all-the-stops-makes-it-sound-worse) | S01E41 | Nebula | Documentary · English |
 | 2026-12-27 | [Late Night Law](https://www.tvmaze.com/episodes/3811777/late-night-law-4x06-violent-threats) | S04E06 | A&amp;E | Reality · English |
 | 2026-12-27 | [Sister Wives](https://www.tvmaze.com/episodes/3855050/sister-wives-21x13-all-i-want-is-honesty) | S21E13 | TLC | Reality · English |
@@ -66,7 +80,7 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-27 | [Animal Control](https://www.tvmaze.com/episodes/3819148/animal-control-5x12-coyotes-and-chicken-bones) | S05E12 | [FOX](https://www.fox.com/detail/series/SER002759ZZTO/animal-control) | Scripted · English |
 | 2026-12-27 | [90 Day Fiancé: The Other Way](https://www.tvmaze.com/episodes/3855046/90-day-fiance-the-other-way-8x13-nonsense-instability) | S08E13 | TLC | Reality · English |
 | 2026-12-27 | [American Pickers: Best Of](https://www.tvmaze.com/episodes/3868843/american-pickers-best-of-8x16-bright-lights-big-picks) | S08E16 | History | Reality · English |
-| 2026-12-27 | [Baddies USA](https://www.tvmaze.com/episodes/3839703/baddies-usa-3x09-episode-9) | S03E09 | Zeus | Reality · English |
+| 2026-12-27 | [Baddies USA](https://www.tvmaze.com/episodes/3839703/baddies-usa-3x09-detroit-we-outside) | S03E09 | Zeus | Reality · English |
 | 2026-12-27 | [The Simpsons](https://www.tvmaze.com/episodes/3848577/the-simpsons-38x13-lock-stock-and-one-stupid-narrator) | S38E13 | FOX | Animation · English |
 | 2026-12-27 | [Batman Exordium](https://www.tvmaze.com/episodes/3842893/batman-exordium-1x02-ch2-ashes-to-empiricism) | S01E02 | YouTube | Animation · English |
 | 2026-12-27 | [Good Morning America: Weekend Edition](https://www.tvmaze.com/episodes/3865991/good-morning-america-weekend-edition-2026-12-27-dec-27-2026) | S2026E104 | [ABC](https://abc.com/shows/good-morning-america) | Variety · English |
@@ -83,6 +97,7 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-26 | [Live to Farm](https://www.tvmaze.com/episodes/3860077/live-to-farm-3x13-putt-ing-it-to-the-test) | S03E13 | Discovery | Reality · English |
 | 2026-12-25 | [It's Florida, Man](https://www.tvmaze.com/episodes/3810508/its-florida-man-3x04-rockstar) | S03E04 | [HBO](https://www.max.com/shows/its-florida-man/4c174782-6a46-4ee1-ba43-ed853194116b) | Scripted · English |
 | 2026-12-25 | [P-Valley](https://www.tvmaze.com/episodes/3844229/p-valley-3x05-eclipse) | S03E05 | [STARZ](https://www.starz.com/us/en/series/p-valley/46156) | Scripted · English |
+| 2026-12-25 | [Inside the College Football Playoff](https://www.tvmaze.com/episodes/3850195/inside-the-college-football-playoff-8x02-every-decision-matters) | S08E02 | [ESPN+](https://www.espn.com/watch/catalog/590dc3f9-139f-4adf-9954-6d4380e4138f/inside-the-college-football-playoff) | Documentary · English |
 | 2026-12-25 | [Ancient Civilizations](https://www.tvmaze.com/episodes/3872717/ancient-civilizations-8x05-dating-of-ancient-events) | S08E05 | Gaia | Documentary · English |
 | 2026-12-25 | [Dexter: Resurrection](https://www.tvmaze.com/episodes/3791170/dexter-resurrection-2x09-credit-where-credit-is-due) | S02E09 | [Paramount+](https://www.paramountplus.com/shows/dexter-resurrection/) | Scripted · English |
 | 2026-12-25 | [Yellowjackets](https://www.tvmaze.com/episodes/3817393/yellowjackets-4x06-other-ty) | S04E06 | Paramount+ | Scripted · English |
@@ -94,7 +109,6 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-23 | [Monsters Inside Me](https://www.tvmaze.com/episodes/3860833/monsters-inside-me-9x07-where-the-wild-things-hide) | S09E07 | Discovery | Documentary · English |
 | 2026-12-23 | [Ozark Law](https://www.tvmaze.com/episodes/3811772/ozark-law-3x08-curfew-crackdown-close-pursuit) | S03E08 | [A&amp;E](https://www.aetv.com/shows/ozark-law) | Reality · English |
 | 2026-12-23 | [Alaska State Troopers](https://www.tvmaze.com/episodes/3811887/alaska-state-troopers-9x08-memorial-day-mayhem) | S09E08 | [A&amp;E](https://www.aetv.com/shows/alaska-state-troopers) | Reality · English |
-| 2026-12-23 | [Sin Senos Sí Hay Paraíso](https://www.tvmaze.com/episodes/3873026/sin-senos-si-hay-paraiso-4x25-el-bando-del-miedo) | S04E25 | [Telemundo](https://www.telemundo.com/shows/sin-senos-si-hay-paraiso) | Scripted · Spanish |
 | 2026-12-23 | [Sweet Homes](https://www.tvmaze.com/episodes/3803004/sweet-homes-1x06-now-were-cookin) | S01E06 | Destination America | Reality · English |
 | 2026-12-23 | [The Real Housewives of Salt Lake City](https://www.tvmaze.com/episodes/3838302/the-real-housewives-of-salt-lake-city-7x15-your-energy-is-tragic-tragic) | S07E15 | [Bravo](https://www.bravotv.com/the-real-housewives-of-salt-lake-city) | Reality · English |
 | 2026-12-23 | [12 12 12](https://www.tvmaze.com/episodes/3716174/12-12-12-1x08-the-banks-must-pay) | S01E08 | [Apple TV](https://tv.apple.com/us/show/12-12-12/umc.cmc.2xeasogpeiwbaegczytrdg1uh) | Scripted · English |
@@ -117,21 +131,14 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-22 | [The Curse of Oak Island](https://www.tvmaze.com/episodes/3811831/the-curse-of-oak-island-14x07-on-the-button) | S14E07 | [History](https://www.history.com/shows/the-curse-of-oak-island) | Reality · English |
 | 2026-12-22 | [Beat Bobby Flay: Holiday Throwdown](https://www.tvmaze.com/episodes/3809676/beat-bobby-flay-holiday-throwdown-5x06-bahhh-humbug) | S05E06 | [Food Network](https://www.foodnetwork.com/shows/beat-bobby-flay-holiday-throwdown) | Reality · English |
 | 2026-12-22 | [The Real Housewives of New York City](https://www.tvmaze.com/episodes/3842400/the-real-housewives-of-new-york-city-16x15-alpaca-your-bags) | S16E15 | Bravo | Reality · English |
-| 2026-12-22 | [Comedy Central Stand-Up Featuring](https://www.tvmaze.com/episodes/3830308/comedy-central-stand-up-featuring-16x10-jeremiah-watkins) | S16E10 | CC: Studios | Variety · English |
-| 2026-12-22 | [Only Murders in the Building](https://www.tvmaze.com/episodes/3714473/only-murders-in-the-building-6x05-forced-perspective) | S06E05 | [Hulu](https://www.hulu.com/series/only-murders-in-the-building) | Scripted · English |
-| 2026-12-22 | [The Boulet Brothers' Dragula](https://www.tvmaze.com/episodes/3838313/the-boulet-brothers-dragula-7x09-the-boulet-brothers-fairytales-of-horror) | S07E09 | Shudder | Reality · English |
-| 2026-12-22 | [Tyler Perry's Ruthless](https://www.tvmaze.com/episodes/3869985/tyler-perrys-ruthless-6x15-prisoner-of-lust) | S06E15 | [Paramount+](https://www.paramountplus.com/shows/tyler-perrys-ruthless/) | Scripted · English |
+| 2026-12-22 | [Honest Trailers](https://www.tvmaze.com/episodes/3874118/honest-trailers-2026-12-22-little-shop-of-horrors) | S2026E49 | YouTube | Scripted · English |
 | 2026-12-21 | [Whiskin' It All with Ms. Pat](https://www.tvmaze.com/episodes/3867237/whiskin-it-all-with-ms-pat-1x06-thou-shalt-eat) | S01E06 | VH1 | Reality · English |
 | 2026-12-21 | [Fatal Attraction](https://www.tvmaze.com/episodes/3858336/fatal-attraction-17x24-when-rumors-run-wild) | S17E24 | TV One | Documentary · English |
-| 2026-12-21 | [Harlan Coben's Final Twist](https://www.tvmaze.com/episodes/3824943/harlan-cobens-final-twist-2x11-a-family-erased) | S02E11 | [CBS](https://www.cbs.com/shows/harlan-cobens-final-twist/) | Documentary · English |
-| 2026-12-21 | [Hunt for Love: Between the Sheets](https://www.tvmaze.com/episodes/3867279/hunt-for-love-between-the-sheets-2x12-the-boy-who-took-the-plunge) | S02E12 | TLC | Reality · English |
 | 2026-12-21 | [America's Funniest People](https://www.tvmaze.com/episodes/3833123/americas-funniest-people-1x12-whose-child-is-this) | S01E12 | VH1 | Reality · English |
 | 2026-12-21 | [The Fall and Rise of Reggie Dinkins](https://www.tvmaze.com/episodes/3656891/the-fall-and-rise-of-reggie-dinkins-2x07-a-spaceship-full-of-gold) | S02E07 | [NBC](https://www.nbc.com/the-fall-and-rise-of-reggie-dinkins) | Scripted · English |
-| 2026-12-21 | [90 Day: Hunt for Love](https://www.tvmaze.com/episodes/3829169/90-day-hunt-for-love-2x12-the-boy-who-took-the-plunge) | S02E12 | [TLC](https://www.tlc.com/shows/90-day-hunt-for-love) | Reality · English |
-| 2026-12-21 | [Below Deck](https://www.tvmaze.com/episodes/3848579/below-deck-13x11-new-sheriff-on-deck) | S13E11 | Bravo | Reality · English |
 | 2026-12-21 | [Holiday Baking Championship](https://www.tvmaze.com/episodes/3809669/holiday-baking-championship-13x08-santas-big-launch) | S13E08 | Food Network | Reality · English |
 | 2026-12-21 | [St. Denis Medical](https://www.tvmaze.com/episodes/3834014/st-denis-medical-3x07-santa-wouldve-been-perfect-for-this-party) | S03E07 | [NBC](https://www.nbc.com/st-denis-medical) | Scripted · English |
-| 2026-12-21 | [Kill Tony](https://www.tvmaze.com/episodes/3869715/kill-tony-2026-12-21-799-joe-rogan-joey-diaz) | S2026E49 | YouTube | Variety · English |
+| 2026-12-21 | [Atop the Fourth Wall](https://www.tvmaze.com/episodes/3874951/atop-the-fourth-wall-18x33-jla-60) | S18E33 | YouTube | Variety · English |
 | 2026-12-20 | [Oobah: Scams for a Better Tomorrow](https://www.tvmaze.com/episodes/3840438/oobah-scams-for-a-better-tomorrow-1x05-royalty) | S01E05 | [HBO](https://www.hbomax.com/show/0e421961-d020-419c-9385-8842f3e4413c) | Documentary · English |
 | 2026-12-20 | [Catfish Murders](https://www.tvmaze.com/episodes/3855711/catfish-murders-1x10-the-girl-at-the-end-of-the-road) | S01E10 | Oxygen True Crime | Documentary · English |
 | 2026-12-20 | [The Institute](https://www.tvmaze.com/episodes/3793972/the-institute-2x08-the-other-side) | S02E08 | MGM+ | Scripted · English |
@@ -177,7 +184,6 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-17 | [Southern Charm](https://www.tvmaze.com/episodes/3837828/southern-charm-12x06-draggin-a-wagon) | S12E06 | Bravo | Reality · English |
 | 2026-12-17 | [Be Smart](https://www.tvmaze.com/episodes/3870970/be-smart-2026-12-17-your-cells-dont-look-like-this) | S2026E24 | [PBS](https://www.pbs.org/show/its-okay-be-smart/) | Documentary · English |
 | 2026-12-17 | [Chris Harrison's the Vow](https://www.tvmaze.com/episodes/3866054/chris-harrisons-the-vow-1x07-reunion) | S01E07 | Fox Nation | Reality · English |
-| 2026-12-17 | [Takedown with Chris Hansen](https://www.tvmaze.com/episodes/3870981/takedown-with-chris-hansen-21x10-collins-diaper-problem) | S21E10 | TruBlu | Reality · English |
 | 2026-12-17 | [All 4 Adventure](https://www.tvmaze.com/episodes/3868061/all-4-adventure-18x08-rocky-headlands-a-breakdown-untouched-rivers) | S18E08 | YouTube | Documentary · English |
 | 2026-12-17 | [Aussie Shore](https://www.tvmaze.com/episodes/3795801/aussie-shore-3x10-hottest-man-alive) | S03E10 | [Paramount+](https://www.paramountplus.com/au/shows/aussie-shore/) | Reality · English |
 | 2026-12-17 | [Mystery Files](https://www.tvmaze.com/episodes/3866149/mystery-files-5x14-the-mystery-of-amelia-earharts-final-flight) | S05E14 | YouTube | Documentary · English |
@@ -194,16 +200,6 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-16 | [Weather Hunters](https://www.tvmaze.com/episodes/3861796/weather-hunters-1x24-the-hunter-family-trees) | S01E24 | PBS Kids | Animation · English |
 | 2026-12-16 | [Not Just Bikes](https://www.tvmaze.com/episodes/3868833/not-just-bikes-2026-12-16-the-amazing-bike-network-that-nobody-uses) | S2026E17 | Nebula | Scripted · English |
 | 2026-12-16 | [Real Life Lore](https://www.tvmaze.com/episodes/3873073/real-life-lore-2026-12-16-the-african-dictator-iceberg-begins) | S2026E36 | Nebula | Documentary · English |
-| 2026-12-15 | [Customer Wars](https://www.tvmaze.com/episodes/3811825/customer-wars-9x18-class-act) | S09E18 | [A&amp;E](https://www.aetv.com/shows/customer-wars) | Reality · English |
-| 2026-12-15 | [Big Bargain Holiday Showdown](https://www.tvmaze.com/episodes/3834304/big-bargain-holiday-showdown-1x06-on-the-twelfth-day-of-christmas) | S01E06 | HGTV | Reality · English |
-| 2026-12-15 | [Road Wars](https://www.tvmaze.com/episodes/3811826/road-wars-8x16-dont-touch-my-car) | S08E16 | [A&amp;E](https://www.aetv.com/shows/road-wars) | Reality · English |
-| 2026-12-15 | [Love &amp; Hip Hop: The Final Chapter](https://www.tvmaze.com/episodes/3823055/love-hip-hop-the-final-chapter-1x06-the-final-chapter) | S01E06 | VH1 | Reality · English |
-| 2026-12-15 | [Moonshiners](https://www.tvmaze.com/episodes/3841235/moonshiners-16x11-presidential-proof) | S16E11 | Discovery | Reality · English |
-| 2026-12-15 | [Deep Look](https://www.tvmaze.com/episodes/3867314/deep-look-2026-12-15-the-crabs-that-talk-with-their-claws) | S2026E15 | YouTube | Documentary · English |
-| 2026-12-15 | [Homestead: The Series](https://www.tvmaze.com/episodes/3804434/homestead-the-series-2x08-a-heart-of-peace) | S02E08 | Angel Studios | Scripted · English |
-| 2026-12-15 | [Honest Trailers](https://www.tvmaze.com/episodes/3867778/honest-trailers-2026-12-15-clayface) | S2026E48 | YouTube | Scripted · English |
-| 2026-12-15 | [Kurzgesagt – In a Nutshell](https://www.tvmaze.com/episodes/3867857/kurzgesagt-in-a-nutshell-2026-12-15-the-most-terrifying-virus-on-earth) | S2026E18 | YouTube | Documentary · English |
-| 2026-12-15 | [The Korean War](https://www.tvmaze.com/episodes/3868498/the-korean-war-2026-12-15-december-15-1952) | S2026E50 | YouTube | Documentary · English |
 
 ---
 

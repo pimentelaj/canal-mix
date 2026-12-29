@@ -1,66 +1,20 @@
 {
-  "first": "20261228",
-  "last": "20261230",
+  "first": "20261229",
+  "last": "20261231",
   "games": {
     "football/nfl": [
       {
-        "id": "401873155",
-        "start": "2026-12-29T01:15Z",
+        "id": "401873156",
+        "start": "2027-01-01T01:15Z",
         "timed": true,
-        "home": "8",
-        "away": "19",
+        "home": "4",
+        "away": "33",
         "nets": [
-          "ESPN",
-          "ABC"
+          "Prime Video"
         ]
       }
     ],
     "basketball/nba": [
-      {
-        "id": "401910207",
-        "start": "2026-12-29T00:30Z",
-        "timed": true,
-        "home": "28",
-        "away": "3",
-        "nets": [
-          "GCSEN",
-          "Pelicans.com"
-        ]
-      },
-      {
-        "id": "401910208",
-        "start": "2026-12-29T01:00Z",
-        "timed": true,
-        "home": "2",
-        "away": "5",
-        "nets": [
-          "NBC"
-        ]
-      },
-      {
-        "id": "401910209",
-        "start": "2026-12-29T02:00Z",
-        "timed": true,
-        "home": "21",
-        "away": "9",
-        "nets": [
-          "Arizona's Family CBS5",
-          "Suns Live",
-          "KPHE",
-          "KPHO"
-        ]
-      },
-      {
-        "id": "401910210",
-        "start": "2026-12-29T03:30Z",
-        "timed": true,
-        "home": "7",
-        "away": "16",
-        "nets": [
-          "NBC",
-          "DAZN MIN"
-        ]
-      },
       {
         "id": "401910211",
         "start": "2026-12-30T00:00Z",
@@ -215,91 +169,108 @@
         "nets": [
           "NBA TV"
         ]
+      },
+      {
+        "id": "401910226",
+        "start": "2026-12-31T18:00Z",
+        "timed": true,
+        "home": "30",
+        "away": "24",
+        "nets": [
+          "NBA TV",
+          "DAZN SAS"
+        ]
+      },
+      {
+        "id": "401910227",
+        "start": "2026-12-31T20:00Z",
+        "timed": true,
+        "home": "1",
+        "away": "15",
+        "nets": [
+          "MyMi",
+          "Bucks App"
+        ]
+      },
+      {
+        "id": "401910228",
+        "start": "2026-12-31T20:00Z",
+        "timed": true,
+        "home": "5",
+        "away": "12",
+        "nets": [
+          "DAZN CLE",
+          "ClipperVision"
+        ]
+      },
+      {
+        "id": "401910229",
+        "start": "2026-12-31T20:00Z",
+        "timed": true,
+        "home": "11",
+        "away": "19",
+        "nets": []
+      },
+      {
+        "id": "401910230",
+        "start": "2026-12-31T21:00Z",
+        "timed": true,
+        "home": "16",
+        "away": "7",
+        "nets": [
+          "Prime Video"
+        ]
+      },
+      {
+        "id": "401910231",
+        "start": "2026-12-31T23:00Z",
+        "timed": true,
+        "home": "23",
+        "away": "17",
+        "nets": [
+          "DAZN (YES)"
+        ]
+      },
+      {
+        "id": "401910232",
+        "start": "2027-01-01T01:00Z",
+        "timed": true,
+        "home": "3",
+        "away": "13",
+        "nets": [
+          "Spectrum Sports Net",
+          "Spectrum Sports Net +",
+          "GCSEN",
+          "Pelicans.com"
+        ]
+      },
+      {
+        "id": "401910233",
+        "start": "2027-01-01T01:00Z",
+        "timed": true,
+        "home": "25",
+        "away": "14",
+        "nets": [
+          "KSBI",
+          "Thunder App"
+        ]
+      },
+      {
+        "id": "401910234",
+        "start": "2027-01-01T02:00Z",
+        "timed": true,
+        "home": "21",
+        "away": "18",
+        "nets": [
+          "NBA TV",
+          "Arizona's Family 3TV",
+          "Suns Live"
+        ]
       }
     ],
     "basketball/wnba": [],
     "baseball/mlb": [],
     "hockey/nhl": [
-      {
-        "id": "401893012",
-        "start": "2026-12-28T19:00Z",
-        "timed": true,
-        "home": "30",
-        "away": "37",
-        "nets": [
-          "ESPN+",
-          "Scripps Sports",
-          "MINNHL"
-        ]
-      },
-      {
-        "id": "401893013",
-        "start": "2026-12-29T00:00Z",
-        "timed": true,
-        "home": "2",
-        "away": "5",
-        "nets": [
-          "ESPN+",
-          "MSGB",
-          "DSN"
-        ]
-      },
-      {
-        "id": "401893014",
-        "start": "2026-12-29T00:00Z",
-        "timed": true,
-        "home": "26",
-        "away": "27",
-        "nets": [
-          "ESPN+",
-          "Scripps Sports"
-        ]
-      },
-      {
-        "id": "401893015",
-        "start": "2026-12-29T00:00Z",
-        "timed": true,
-        "home": "23",
-        "away": "6",
-        "nets": [
-          "ESPN+",
-          "MNMT"
-        ]
-      },
-      {
-        "id": "401893016",
-        "start": "2026-12-29T00:00Z",
-        "timed": true,
-        "home": "7",
-        "away": "20",
-        "nets": [
-          "ESPN+",
-          "The Spot - MTN",
-          "CARNHL"
-        ]
-      },
-      {
-        "id": "401893017",
-        "start": "2026-12-29T01:00Z",
-        "timed": true,
-        "home": "28",
-        "away": "18",
-        "nets": [
-          "ESPN+",
-          "NBC Sports BA"
-        ]
-      },
-      {
-        "id": "401893018",
-        "start": "2026-12-29T02:30Z",
-        "timed": true,
-        "home": "22",
-        "away": "8",
-        "nets": [
-          "ESPN+",
-          "ABTV"
-        ]
-      },
       {
         "id": "401893019",
         "start": "2026-12-30T00:00Z",
@@ -489,6 +460,99 @@
         "nets": [
           "ESPN+",
           "ABTV"
+        ]
+      },
+      {
+        "id": "401893035",
+        "start": "2026-12-31T19:00Z",
+        "timed": true,
+        "home": "14",
+        "away": "16",
+        "nets": [
+          "ESPN+"
+        ]
+      },
+      {
+        "id": "401893036",
+        "start": "2026-12-31T19:00Z",
+        "timed": true,
+        "home": "5",
+        "away": "7",
+        "nets": [
+          "ESPN+",
+          "CARNHL",
+          "DSN"
+        ]
+      },
+      {
+        "id": "401893037",
+        "start": "2026-12-31T19:00Z",
+        "timed": true,
+        "home": "20",
+        "away": "10",
+        "nets": [
+          "ESPN+",
+          "The Spot - MTN"
+        ]
+      },
+      {
+        "id": "401893038",
+        "start": "2026-12-31T19:00Z",
+        "timed": true,
+        "home": "29",
+        "away": "23",
+        "nets": [
+          "ESPN+",
+          "CBJNHL",
+          "MNMT"
+        ]
+      },
+      {
+        "id": "401893039",
+        "start": "2026-12-31T20:00Z",
+        "timed": true,
+        "home": "37",
+        "away": "19",
+        "nets": [
+          "ESPN+",
+          "Blues App",
+          "Scripps Sports",
+          "BN+",
+          "ABC32"
+        ]
+      },
+      {
+        "id": "401891812",
+        "start": "2026-12-31T23:00Z",
+        "timed": true,
+        "home": "129764",
+        "away": "17",
+        "nets": [
+          "TNT",
+          "truTV"
+        ]
+      },
+      {
+        "id": "401893040",
+        "start": "2027-01-01T01:00Z",
+        "timed": true,
+        "home": "3",
+        "away": "28",
+        "nets": [
+          "ESPN+"
+        ]
+      },
+      {
+        "id": "401893041",
+        "start": "2027-01-01T02:00Z",
+        "timed": true,
+        "home": "9",
+        "away": "13",
+        "nets": [
+          "ESPN+",
+          "MSGSN",
+          "KDFI",
+          "Prime Video (Local)"
         ]
       }
     ],
@@ -707,30 +771,6 @@
     "soccer/arg.1": [],
     "soccer/bra.1": [],
     "soccer/por.1": [
-      {
-        "id": "401885354",
-        "start": "2026-12-28T18:00Z",
-        "timed": true,
-        "home": "552",
-        "away": "2994",
-        "nets": []
-      },
-      {
-        "id": "401885355",
-        "start": "2026-12-28T18:45Z",
-        "timed": true,
-        "home": "3699",
-        "away": "15784",
-        "nets": []
-      },
-      {
-        "id": "401885352",
-        "start": "2026-12-28T20:45Z",
-        "timed": true,
-        "home": "437",
-        "away": "3472",
-        "nets": []
-      },
       {
         "id": "401885357",
         "start": "2026-12-29T18:45Z",
