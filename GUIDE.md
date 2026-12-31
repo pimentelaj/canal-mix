@@ -1,6 +1,6 @@
 # WEPA · Channel guide
 
-**Live channels:** 1937 · **Countries and territories:** 156 · **Sports:** 32 · **On demand:** 193
+**Live channels:** 1937 · **Countries and territories:** 157 · **Sports:** 31 · **On demand:** 193
 
 [New releases](WATCH.md) · [More films](CINEMA.md) · [Pick a team](TEAMS.md) · [Game board](GAMES.md) · [Setup and sources](README.md) · [Open the M3U](https://raw.githubusercontent.com/pimentelaj/canal-mix/main/tv.m3u)
 
@@ -23,7 +23,7 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Telenews TV](https://github.com/iptv-org/iptv/blob/master/streams/do.m3u) | Dominican Republic | Local broadcast · iptv-org / Nexonic |
 | [Television del Este](https://televisiondeleste.net/) | Dominican Republic | Local broadcast · iptv-org / Nexonic |
 
-## Dominican Republic · General (94)
+## Dominican Republic · General (93)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -91,7 +91,6 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Reportero TV](https://github.com/iptv-org/iptv/blob/master/streams/do.m3u) | Dominican Republic | Local broadcast · iptv-org / Nexonic |
 | [Retro vision TV](https://retrovisionmia.com/) | Dominican Republic | Doubo Public Channel Directory (CC BY 4.0) |
 | [Romana TV Canal 42](https://romanatv42.com/) | Dominican Republic | Broadcaster |
-| [San Isidro TV](https://github.com/iptv-org/iptv/blob/master/streams/do.m3u) | Dominican Republic | Doubo Public Channel Directory (CC BY 4.0) |
 | [Santa Cruz TV](https://santacruztv8.com/) | Dominican Republic | Local broadcast · iptv-org / Nexonic |
 | [Santiago TV](https://github.com/iptv-org/iptv/blob/master/streams/do.m3u) | Dominican Republic | Local broadcast · iptv-org / Nexonic |
 | [Simavision Canal 18](https://simavision.tv/) | Dominican Republic | Regional broadcaster · iptv-org |
@@ -973,6 +972,12 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [AL24 News](https://al24news.com/) | Algeria | Local broadcast · iptv-org / Nexonic |
 
+## Andorra · General (1)
+
+| Title | Origin / runtime | Source |
+|---|---|---|
+| [Andorra TV](https://www.andorradifusio.ad/) | Andorra | Local broadcast · iptv-org / Nexonic |
+
 ## Angola · Music (1)
 
 | Title | Origin / runtime | Source |
@@ -1019,6 +1024,12 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Solive TV](https://solivetv.net/) | Argentina | Local broadcast · iptv-org / Nexonic |
 | [T5 Satelital](https://t5satelital.com/) | Argentina | Nexonic |
 | [TV Canal 72](https://tvcanal72.com.ar/) | Argentina | Local broadcast · iptv-org / Nexonic |
+
+## Argentina · Entertainment (1)
+
+| Title | Origin / runtime | Source |
+|---|---|---|
+| [Canal Pulpo TV](https://new.opencaster.com/player?user=canalpulpotv) | Argentina | Nexonic |
 
 ## Argentina · Music (1)
 
@@ -1169,6 +1180,12 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [ACTV](https://www.antennecentre.tv/) | Belgium | Local broadcast · iptv-org / Nexonic |
 | [Matele](http://www.matele.be/) | Belgium | Nexonic |
 
+## Belgium · Music (1)
+
+| Title | Origin / runtime | Source |
+|---|---|---|
+| [Fun Vision](https://www.funradio.be/funvision/) | Belgium | Nexonic |
+
 ## Belgium · Culture (1)
 
 | Title | Origin / runtime | Source |
@@ -1181,12 +1198,11 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [Guadalupe Media](https://www.guadalupemedia.com/) | Belize | Broadcaster · iptv-org |
 
-## Benin · News (2)
+## Benin · News (1)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [Benin Web TV](https://beninwebtv.com/) | Benin | Nexonic |
-| [ICONE TV](https://iconetv.bj/) | Benin | Nexonic |
 
 ## Benin · General (2)
 
@@ -1312,11 +1328,10 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Canal Gov](https://agenciagov.ebc.com.br/) | Brazil | Nexonic |
 | [TV Câmara](https://www.camara.leg.br/tv) | Brazil | Nexonic |
 
-## Brazil · Faith (3)
+## Brazil · Faith (2)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
-| [Fonte TV](https://fontetv.redefonte.com/) | Brazil | Doubo Public Channel Directory (CC BY 4.0) |
 | [Gospel Movie TV](https://ipgotv.net.br/tv/gmovies/) | Brazil | Local broadcast · iptv-org / Nexonic |
 | [TV Padre Cicero](https://www.tvpadrecicero.com.br/) | Brazil | Local broadcast · iptv-org / Nexonic |
 
@@ -1338,10 +1353,11 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [TV Spravedliva Bulgariya](https://tvsb.bg/) | Bulgaria | Nexonic |
 
-## Bulgaria · Music (2)
+## Bulgaria · Music (3)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
+| [City TV](https://www.city.bg/) | Bulgaria | Nexonic |
 | [Magic TV](https://www.magic.bg/) | Bulgaria | Local broadcast · iptv-org / Nexonic |
 | [The Voice](https://thevoice.bg/) | Bulgaria | Local broadcast · iptv-org / Nexonic |
 
@@ -1351,17 +1367,24 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [Hope Channel Bulgaria](https://hopetv.bg/%d0%b3%d0%bb%d0%b5%d0%b4%d0%b0%d0%b9/) | Bulgaria | Broadcaster · iptv-org |
 
+## Burkina Faso · News (1)
+
+| Title | Origin / runtime | Source |
+|---|---|---|
+| [Filinfo TV](https://filinfos.net/) | Burkina Faso | Doubo Public Channel Directory (CC BY 4.0) |
+
 ## Burkina Faso · Culture (1)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [RTB 3](https://www.rtb.bf/) | Burkina Faso | Local broadcast · iptv-org / Nexonic |
 
-## Burundi · Entertainment (1)
+## Burundi · Entertainment (2)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [Buja TV](https://bujamedia.com/) | Burundi | Local broadcast · iptv-org / Nexonic |
+| [RTNB Divertissement](https://www.rtnb.bi/) | Burundi | Nexonic |
 
 ## Cambodia · General (1)
 
@@ -1475,10 +1498,11 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [Tele Tchad](https://onama.td/) | Chad | Regional broadcaster · iptv-org |
 
-## China · News (7)
+## China · News (8)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
+| [CCTV+ 1](https://www.cctvplus.com/) | China | Nexonic |
 | [CCTV+ 2](https://www.cctvplus.com/) | China | Nexonic |
 | [CGTN](https://www.cgtn.com/tv) | China | Nexonic |
 | [CGTN Arabic](https://arabic.cgtn.com/) | China | Nexonic |
@@ -1502,12 +1526,11 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [CGTN Documentary](https://www.cgtn.com/channel/documentary) | China | Nexonic |
 
-## Costa Rica · General (5)
+## Costa Rica · General (4)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [Canal 8](https://www.telediario.cr/television) | Costa Rica | Doubo Public Channel Directory (CC BY 4.0) |
-| [Guatuso TV](https://www.grupodgrajal.com/guatuso.html) | Costa Rica | Doubo Public Channel Directory (CC BY 4.0) |
 | [NicoyaTV](https://www.nicoyatv.com/) | Costa Rica | Doubo Public Channel Directory (CC BY 4.0) |
 | [TDtv](https://cloudvideo.servers10.com/public/8230) | Costa Rica | Broadcaster · iptv-org |
 | [TicaVision](https://ticavisiontv.com/) | Costa Rica | Doubo Public Channel Directory (CC BY 4.0) |
@@ -1552,12 +1575,6 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [Shift TV](https://shift.tv/) | Croatia | Nexonic |
-
-## Curacao · Entertainment (1)
-
-| Title | Origin / runtime | Source |
-|---|---|---|
-| [Bonce TV](https://www.bonce.tv/) | Curacao | Nexonic |
 
 ## Curacao · Music (1)
 
@@ -1750,13 +1767,14 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [RMC Life](https://www.rmcbfmplay.com/chaine/rmc-life) | France | Doubo Public Channel Directory (CC BY 4.0) |
 
-## France · Music (3)
+## France · Music (4)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [4 Music](https://4music.persiana.live/) | France | Nexonic |
 | [4Kurd](https://4kurd.persiana.live/) | France | Nexonic |
 | [Air Connect TV](https://airconnectradio.com/tv) | France | Nexonic |
+| [ZikaTV](https://tv.zikamansle.fr) | France | Nexonic |
 
 ## France · Faith (1)
 
@@ -1929,18 +1947,11 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [Kaback TV](https://kabacktv.com/) | Guinea | Local broadcast · iptv-org / Nexonic |
 
-## Guyana · General (2)
+## Guyana · General (1)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [HGPTV](https://hgptv.com/) | Guyana | Local broadcast · iptv-org / Nexonic |
-| [MTV Guyana](https://www.mtvgy.com/live) | Guyana | Nexonic |
-
-## Haiti · Music (1)
-
-| Title | Origin / runtime | Source |
-|---|---|---|
-| [Radio Tele Hit](https://github.com/iptv-org/iptv/blob/master/streams/ht.m3u) | Haiti | Doubo Public Channel Directory (CC BY 4.0) |
 
 ## Haiti · Faith (1)
 
@@ -1948,11 +1959,12 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [Tele Louange](https://telelouange.com/) | Haiti | Doubo Public Channel Directory (CC BY 4.0) |
 
-## Honduras · News (1)
+## Honduras · News (2)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [ICN Digital](https://icndigital.com/) | Honduras | Nexonic |
+| [Lenca TV](http://www.lencatelevision.com/) | Honduras | Nexonic |
 
 ## Honduras · General (6)
 
@@ -1972,11 +1984,13 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [EDN TV](https://edntvhn.com/) | Honduras | Local broadcast · iptv-org / Nexonic |
 | [RSV Honduras](https://www.rsvhonduras.com/) | Honduras | Local broadcast · iptv-org / Nexonic |
 
-## Honduras · Music (1)
+## Honduras · Music (3)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
+| [Imagen FM 105.1](https://www.imagenfm105-1.com/) | Honduras | Nexonic |
 | [La Top 102.9](https://www.latop.hn/) | Honduras | Doubo Public Channel Directory (CC BY 4.0) |
+| [Radio Ideal](http://www.idealfm104-7.com/) | Honduras | Nexonic |
 
 ## Honduras · Education (1)
 
@@ -2184,7 +2198,7 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Kite Victers](https://victers.kite.kerala.gov.in/) | India | Local broadcast · iptv-org / Nexonic |
 | [Vyas Channel](https://cec.nic.in/cec/vyas) | India | Broadcaster · iptv-org |
 
-## India · Faith (31)
+## India · Faith (34)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -2209,6 +2223,7 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Harvest TV Keralam](https://www.harvesttvkeralam.live/) | India | Local broadcast · iptv-org / Nexonic |
 | [Harvest USA](https://harvesttv.in/harvest-usa-2/) | India | Local broadcast · iptv-org / Nexonic |
 | [Hebron TV](https://hebrontv.in/) | India | Local broadcast · iptv-org / Nexonic |
+| [Mercy TV](https://mercytv.tv/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Nambikkai TV](https://nambikkaitv.com/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [PTC Simran](https://www.ptcnetwork.com/channel/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Sadhna](http://www.sadhna.com/) | India | Local broadcast · iptv-org / Nexonic |
@@ -2217,6 +2232,8 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Sanskar USA](https://app.sanskargroup.in/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Satsang TV](https://app.sanskargroup.in/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Shalom](https://shalomtv.tv/) | India | Doubo Public Channel Directory (CC BY 4.0) |
+| [Shri Shyam TV](https://github.com/iptv-org/iptv/blob/master/streams/in.m3u) | India | Doubo Public Channel Directory (CC BY 4.0) |
+| [Total Bhakti](https://app.sanskargroup.in/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [Vedic](https://www.aasthatv.tv/) | India | Doubo Public Channel Directory (CC BY 4.0) |
 | [ZB Bhakti](https://www.zillarbarta.com/) | India | Broadcaster · iptv-org |
 
@@ -2562,11 +2579,10 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [Abai TV](https://abaitv.kz/kz/live) | Kazakhstan | Nexonic |
 
-## Kenya · General (2)
+## Kenya · General (1)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
-| [Kameme TV](https://www.kamemetv.co.ke/) | Kenya | Nexonic |
 | [PPP TV](https://www.pppfan.com/tv) | Kenya | Nexonic |
 
 ## Kosovo · News (2)
@@ -2733,14 +2749,13 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [AMX Noticias](https://radioytvmexiquense.mx/index.php/noticias/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
 | [Canal 33 Tijuana](https://canal66.tv/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
 
-## Mexico · General (22)
+## Mexico · General (21)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [8NTV](https://www.ntv.com.mx/envivo/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
 | [Canal 26](https://ryta.com.mx/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
 | [Canal 44](https://canal44.com/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
-| [CB TV Michoacan](https://cbtelevision.com.mx/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
 | [Mexiquense TV](https://radioytvmexiquense.mx/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
 | [Nueve TV](https://www.ntvslp.com/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
 | [RTQ Queretaro](https://github.com/iptv-org/iptv/blob/master/streams/mx.m3u) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
@@ -2765,12 +2780,6 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [Lobo TV](https://www.lobotv.com.mx/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
-
-## Mexico · Culture (1)
-
-| Title | Origin / runtime | Source |
-|---|---|---|
-| [Presumiendo Mexico](https://www.presumiendomexico.com.mx/) | Mexico | Doubo Public Channel Directory (CC BY 4.0) |
 
 ## Mexico · Education (3)
 
@@ -2886,7 +2895,7 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [RTV Noord](https://www.rtvnoord.nl/tv/tv-noord/live) | Netherlands | Nexonic |
 
-## Netherlands · General (34)
+## Netherlands · General (33)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -2920,7 +2929,6 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [RTV Utrecht](https://github.com/iptv-org/iptv/blob/master/streams/nl.m3u) | Netherlands | Doubo Public Channel Directory (CC BY 4.0) |
 | [RTV Veluwezoom TV](https://github.com/iptv-org/iptv/blob/master/streams/nl.m3u) | Netherlands | Doubo Public Channel Directory (CC BY 4.0) |
 | [Schie TV](https://github.com/iptv-org/iptv/blob/master/streams/nl.m3u) | Netherlands | Doubo Public Channel Directory (CC BY 4.0) |
-| [Sleutelstad TV](https://sleutelstad.nl/tv/) | Netherlands | Local broadcast · iptv-org / Nexonic |
 | [Streekstad Central](https://streekstadcentraal.nl/) | Netherlands | Nexonic |
 | [Studio040 TV](https://studio040.nl/televisie/live) | Netherlands | Doubo Public Channel Directory (CC BY 4.0) |
 | [UStad](https://www.ustad.nl/) | Netherlands | Doubo Public Channel Directory (CC BY 4.0) |
@@ -2964,11 +2972,10 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [Canal 10](https://github.com/iptv-org/iptv/blob/master/streams/ni.m3u) | Nicaragua | Doubo Public Channel Directory (CC BY 4.0) |
 
-## Nigeria · General (2)
+## Nigeria · General (1)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
-| [Fortis TV](https://fortistv.com/) | Nigeria | Nexonic |
 | [Waffi TV](https://waffitv.com/) | Nigeria | Local broadcast · iptv-org / Nexonic |
 
 ## Nigeria · Faith (3)
@@ -3071,6 +3078,12 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [NBC TV](https://www.nbc.com.pg/) | Papua New Guinea | Local broadcast · iptv-org / Nexonic |
 
+## Paraguay · News (1)
+
+| Title | Origin / runtime | Source |
+|---|---|---|
+| [Nanduti](https://nanduti.com.py/nanduti-tv/) | Paraguay | Nexonic |
+
 ## Paraguay · General (2)
 
 | Title | Origin / runtime | Source |
@@ -3126,11 +3139,12 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Euronews](https://pl.euronews.com/) | Poland | Nexonic |
 | [TVK Stella](https://tvkstella.pl) | Poland | Nexonic |
 
-## Poland · General (4)
+## Poland · General (5)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [BTB](https://btb.j00r.us/) | Poland | Broadcaster · iptv-org |
+| [dlaCiebie.tv](https://github.com/iptv-org/iptv/blob/master/streams/pl.m3u) | Poland | Doubo Public Channel Directory (CC BY 4.0) |
 | [Telewizja Imperium](https://imperiummedia.pl/) | Poland | Nexonic |
 | [Telewizja iTTV](https://github.com/iptv-org/iptv/blob/master/streams/pl.m3u) | Poland | Doubo Public Channel Directory (CC BY 4.0) |
 | [TV ASTA](https://tvasta.pl/) | Poland | Doubo Public Channel Directory (CC BY 4.0) |
@@ -3305,7 +3319,7 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Istoki](https://istoki.tv/) | Russia | Nexonic |
 | [NTM](https://ntm13.ru/) | Russia | Local broadcast · iptv-org / Nexonic |
 | [Prima](https://www.prima-tv.ru/) | Russia | Local broadcast · iptv-org / Nexonic |
-| [S1](https://sitv.ru/efir/c1/) | Russia | Broadcaster · iptv-org |
+| [S1](https://sitv.ru/efir/c1/) | Russia | Nexonic |
 | [Samara-GIS](https://samaragis.ru/efir/) | Russia | Nexonic |
 | [Telekanal Krasnodar](https://tvkrasnodar.ru/) | Russia | Local broadcast · iptv-org / Nexonic |
 | [Ugra-TV](https://ugra-tv.ru/) | Russia | Local broadcast · iptv-org / Nexonic |
@@ -3362,12 +3376,11 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [DBS TV](https://dbstvstlucia.com/) | Saint Lucia | Nexonic |
 
-## Saudi Arabia · Business (2)
+## Saudi Arabia · Business (1)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [Asharq News](https://asharq.com/) | Saudi Arabia | Nexonic |
-| [Asharq Radio](https://asharqbusiness.com/radio/) | Saudi Arabia | Local broadcast · iptv-org / Nexonic |
 
 ## Saudi Arabia · Kids & family (1)
 
@@ -3381,13 +3394,6 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [Panorama FM](https://www.mbc.net/ar/privacy-policy) | Saudi Arabia | Doubo Public Channel Directory (CC BY 4.0) |
 
-## Saudi Arabia · Science & nature (2)
-
-| Title | Origin / runtime | Source |
-|---|---|---|
-| [Asharq Discovery](https://asharqdiscovery.com) | Saudi Arabia | Local broadcast · iptv-org / Nexonic |
-| [Asharq Documentary](https://now.asharq.com/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D9%88%D8%AB%D8%A7%D8%A6%D9%82%D9%8A%D8%A9) | Saudi Arabia | Local broadcast · iptv-org / Nexonic |
-
 ## Saudi Arabia · Faith (1)
 
 | Title | Origin / runtime | Source |
@@ -3400,7 +3406,7 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [Ahlou Sunnah TV](https://sunnahmediagroupe.com) | Senegal | Broadcaster · iptv-org |
 
-## Serbia · General (5)
+## Serbia · General (4)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
@@ -3408,7 +3414,6 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [RTV 21 Sat](https://rtv21.tv/) | Serbia | Broadcaster · iptv-org |
 | [RTV Novi Pazar](https://rtvnp.rs/) | Serbia | Nexonic |
 | [TV Jefimija](https://www.jefimija.tv/) | Serbia | Nexonic |
-| [TV Pi Kanal](https://www.pikanal.rs/) | Serbia | Nexonic |
 
 ## Serbia · Music (2)
 
@@ -3629,12 +3634,11 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [Canal Parlamento](https://www.congreso.es/web/guest/actualidad/canal-parlamento) | Spain | Nexonic |
 
-## Spain · Faith (3)
+## Spain · Faith (2)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [EWTN Espana](https://ewtn.es/) | Spain | Local broadcast · iptv-org / Nexonic |
-| [Taroteame](https://github.com/iptv-org/iptv/blob/master/streams/es.m3u) | Spain | Doubo Public Channel Directory (CC BY 4.0) |
 | [TBN Espana](https://xn--tbnespaa-j3a.es/) | Spain | Broadcaster · iptv-org |
 
 ## Sri Lanka · General (1)
@@ -3882,6 +3886,12 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [4U TV](https://4utv.tv/en/) | Turkiye | Nexonic |
 | [Edessa TV](http://www.edessatv.com/) | Turkiye | Nexonic |
 
+## Turkiye · Kids & family (1)
+
+| Title | Origin / runtime | Source |
+|---|---|---|
+| [TRT Çocuk](https://www.tabii.com/tr/live-tv) | Turkiye | Nexonic |
+
 ## Turkiye · Music (10)
 
 | Title | Origin / runtime | Source |
@@ -3919,11 +3929,12 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [BBS TV](https://www.bbstv.ug/) | Uganda | Nexonic |
 | [KTV](https://kingdommediaug.com/) | Uganda | Nexonic |
 
-## Ukraine · General (2)
+## Ukraine · General (3)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [IRT](https://www.irt.ua/) | Ukraine | Nexonic |
+| [NTK TV](https://www.ntktv.ua/) | Ukraine | Nexonic |
 | [Telekanal RAI](https://rai.ua/) | Ukraine | Nexonic |
 
 ## Ukraine · Faith (1)
@@ -3996,7 +4007,7 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [Al Hiwar TV](https://www.alhiwar.tv/) | United Kingdom | Local broadcast · iptv-org / Nexonic |
-| [Master Chefs Academy TV](https://platform-iuoamc.uk/tv) | United Kingdom | Broadcaster · iptv-org |
+| [Master Chefs Academy TV](https://platform-iuoamc.uk/tv) | United Kingdom | Nexonic |
 
 ## United Kingdom · Faith (7)
 
@@ -4030,7 +4041,7 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 |---|---|---|
 | [Anzoategui TV](https://anzoategui.tv/) | Venezuela | Local broadcast · iptv-org / Nexonic |
 | [PromarTV](https://www.promar.tv/) | Venezuela | Local broadcast · iptv-org / Nexonic |
-| [TAM TV](https://tamtv.com.ve/) | Venezuela | Nexonic |
+| [TAM TV](https://tamtv.com.ve/) | Venezuela | Broadcaster · iptv-org |
 | [TVS](http://www.lorini.net/tvs/) | Venezuela | Local broadcast · iptv-org / Nexonic |
 | [UniTV](https://lorini.net/unitv/) | Venezuela | Local broadcast · iptv-org / Nexonic |
 | [Vale TV](http://valetv.info/) | Venezuela | Local broadcast · iptv-org / Nexonic |
@@ -4142,14 +4153,13 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [SportsLine Live](https://www.cbssports.com/watch/sportsline) | United States | Broadcaster |
 | [VSiN](https://www.vsin.com/livestream/) | United States | Local broadcast · iptv-org / Nexonic |
 
-## Sports · Mixed events (14)
+## Sports · Mixed events (13)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [AHSAA TV Network](https://www.wotm.tv/ahsaa-live/) | United States | Broadcaster |
 | [Astrahan.Ru Sport](https://sport.astrakhan.ru/) | Russia | Nexonic |
 | [CRTV](https://crtvchile.cl/senal-en-vivo/) | Chile | Broadcaster · iptv-org |
-| [DT Play](https://deportetotal.com.bo/dtplay/) | Bolivia | Nexonic |
 | [LTV7](https://replay.lsm.lv/lv/skaties/tiesraide/ltv7) | Latvia | Nexonic |
 | [MNB Sport](http://www.mnb.mn/) | Mongolia | Nexonic |
 | [SportsTVplus](https://30a-tv.com/m3u8-channels) | United States | Broadcaster |
@@ -4446,6 +4456,8 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 
 | Title | Origin / runtime | Source |
 |---|---|---|
+| [Democracy Now! - 2026-12-31](https://www.democracynow.org/shows/2026/12/31) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
+| [Democracy Now! - 2026-12-30](https://www.democracynow.org/shows/2026/12/30) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
 | [Democracy Now! - 2026-12-29](https://www.democracynow.org/shows/2026/12/29) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
 | [Democracy Now! - 2026-12-28](https://www.democracynow.org/shows/2026/12/28) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
 | [Democracy Now! - 2026-12-25](https://www.democracynow.org/shows/2026/12/25) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
@@ -4455,8 +4467,6 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [Democracy Now! - 2026-12-21](https://www.democracynow.org/shows/2026/12/21) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
 | [Democracy Now! - 2026-12-18](https://www.democracynow.org/shows/2026/12/18) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
 | [Democracy Now! - 2026-12-17](https://www.democracynow.org/shows/2026/12/17) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
-| [Democracy Now! - 2026-12-16](https://www.democracynow.org/shows/2026/12/16) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
-| [Democracy Now! - 2026-12-15](https://www.democracynow.org/shows/2026/12/15) | 59:00 | Democracy Now! · CC BY-NC-ND 3.0 US |
 
 ## TV Shows · Science & nature · What's Up: Skywatching Tips from NASA (8)
 
@@ -4471,39 +4481,38 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 | [What's Up: Skywatching Tips from NASA - April 2026](https://images.nasa.gov/details/JPL-20260326-WHATSUf-0001-Whats_Up_April_2026) | 2:18 | NASA · Courtesy NASA/JPL-Caltech · unmodified |
 | [What's Up: Skywatching Tips from NASA - February 2026](https://images.nasa.gov/details/JPL-20260127-WHATSUf-0001-Whats_Up_February_2026) | 2:27 | NASA · Courtesy NASA/JPL-Caltech · unmodified |
 
-## TV Shows · Technology · Hands-On AI (4)
+## TV Shows · Technology · Hands-On AI (3)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [Hands-On AI #11 - Why Did I Hit My Limit So Fast? - What Uses Up Your AI Chatbot Allowance (2026-12-17)](https://twit.tv/shows/hands-on-ai/episodes/11) | 32:45 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Hands-On AI #10 - Can a Hidden Line in an Email Trick Your AI? - What Prompt Injection Looks Like (2026-12-10)](https://twit.tv/shows/hands-on-ai/episodes/10) | 38:58 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Hands-On AI #9 - How Much Computer Do You Need for Local AI? - What Decides Which AI Models Your Mac Can Run, and How Fast, With a Fan-Free Ma (2026-12-03)](https://twit.tv/shows/hands-on-ai/episodes/9) | 36:34 | TWiT.tv · CC BY-NC-ND 4.0 |
-| [Hands-On AI #8 - Ask Your Appliance Manuals Anything - Turn Your Appliance Manuals Into a Notebook That Answers Questions &amp; Cites Its Sources. (2026-11-19)](https://twit.tv/shows/hands-on-ai/episodes/8) | 41:48 | TWiT.tv · CC BY-NC-ND 4.0 |
 
-## TV Shows · Technology · Hands-On Windows (4)
+## TV Shows · Technology · Hands-On Windows (3)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
 | [Hands-On Windows #219 - Speed, Security, and Control - Exploring Windows 11's Most Useful Changes (2026-12-17)](https://twit.tv/shows/hands-on-windows/episodes/219) | 20:24 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Hands-On Windows #218 - Windows 11's Next Wave - Early Access Features You'll Want to Try (2026-12-10)](https://twit.tv/shows/hands-on-windows/episodes/218) | 19:48 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Hands-On Windows #217 - Local AI Photo Upscaling - Windows Upscaling Solutions for Every PC User (2026-12-03)](https://twit.tv/shows/hands-on-windows/episodes/217) | 17:50 | TWiT.tv · CC BY-NC-ND 4.0 |
-| [Hands-On Windows #216 - Can a Local AI Laptop Really Replace the Cloud? - Inside the Power of RTX Spark for AI Enthusiasts (2026-11-19)](https://twit.tv/shows/hands-on-windows/episodes/216) | 29:24 | TWiT.tv · CC BY-NC-ND 4.0 |
 
 ## TV Shows · Technology · Intelligent Machines (6)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
+| [Intelligent Machines #903 - Intelligent Machines Best of 2026 - Our Favorite Interviews from 2026 (2026-12-29)](https://twit.tv/shows/intelligent-machines/episodes/903) | 123:28 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Intelligent Machines #902 - It's a Toy! - From Math Breakthroughs to Cyber Risks (2026-12-23)](https://twit.tv/shows/intelligent-machines/episodes/902) | 171:21 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Intelligent Machines #901 - Silver Balls - Inside the Wild Art of Benchmarking Probabilistic Models (2026-12-16)](https://twit.tv/shows/intelligent-machines/episodes/901) | 141:11 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Intelligent Machines #900 - Toobin' It - Meta Glasses in the Wild (2026-12-09)](https://twit.tv/shows/intelligent-machines/episodes/900) | 189:21 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Intelligent Machines #899 - They Call Me Baba - Jensen Huang's Testimony at Capitol Hill (2026-12-02)](https://twit.tv/shows/intelligent-machines/episodes/899) | 167:48 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Intelligent Machines #898 - We Hardly Missed You - Jensen Huang's Return, Anthropic's IPO, and the Vatican's AI (2026-11-25)](https://twit.tv/shows/intelligent-machines/episodes/898) | 165:52 | TWiT.tv · CC BY-NC-ND 4.0 |
-| [Intelligent Machines #897 - I Like Money Bro - Global Chip Games (2026-11-18)](https://twit.tv/shows/intelligent-machines/episodes/897) | 161:07 | TWiT.tv · CC BY-NC-ND 4.0 |
 
-## TV Shows · Technology · MacBreak Weekly (5)
+## TV Shows · Technology · MacBreak Weekly (6)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
+| [MacBreak Weekly #1057 - Best of 2026 - The MacBook Neo, John Ternus CEO, and the iPhone Duo (2026-12-29)](https://twit.tv/shows/macbreak-weekly/episodes/1057) | 120:01 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [MacBreak Weekly #1056 - The Scorpion and the Frog - Is This the End of the Vision Pro? (2026-12-22)](https://twit.tv/shows/macbreak-weekly/episodes/1056) | 163:05 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [MacBreak Weekly #1055 - Differently Disappointing - Siri Recap &amp; Live Rewind Features Indefinitely Delayed? (2026-12-15)](https://twit.tv/shows/macbreak-weekly/episodes/1055) | 130:59 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [MacBreak Weekly #1054 - Flash Palazzo - A HomeView With a Robotic Arm? (2026-12-08)](https://twit.tv/shows/macbreak-weekly/episodes/1054) | 155:11 | TWiT.tv · CC BY-NC-ND 4.0 |
@@ -4514,15 +4523,16 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 
 | Title | Origin / runtime | Source |
 |---|---|---|
+| [Tech News Weekly #468 - Best of 2026 - Courtroom Drama, iPhone Spyware, and An AI Deer (2026-12-29)](https://twit.tv/shows/tech-news-weekly/episodes/468) | 99:51 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Tech News Weekly #467 - Meta Puts Teens on the Clock - Siri AI, LG's Apple Cams, and Virtual Chips (2026-12-17)](https://twit.tv/shows/tech-news-weekly/episodes/467) | 70:20 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Tech News Weekly #466 - Your Apple Watch Is Listening - Apple's Live Rewind &amp; Siri Recap Features (2026-12-10)](https://twit.tv/shows/tech-news-weekly/episodes/466) | 74:26 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Tech News Weekly #465 - Mr. Huang Goes to Washington - Meta AI &amp; Mercedes? (2026-12-03)](https://twit.tv/shows/tech-news-weekly/episodes/465) | 67:47 | TWiT.tv · CC BY-NC-ND 4.0 |
-| [Tech News Weekly #464 - GTA VI, Ring's Drone, and a Hacked Web - Grand Theft Auto 6 Is Out Now (2026-11-19)](https://twit.tv/shows/tech-news-weekly/episodes/464) | 67:38 | TWiT.tv · CC BY-NC-ND 4.0 |
 
-## TV Shows · Technology · This Week in Tech (5)
+## TV Shows · Technology · This Week in Tech (6)
 
 | Title | Origin / runtime | Source |
 |---|---|---|
+| [This Week in Tech #1116 - Biggest Tech Moments of 2026 - Looking Back at the Year in Technology (2026-12-29)](https://twit.tv/shows/this-week-in-tech/episodes/1116) | 196:30 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [This Week in Tech #1115 - AI Ponytail - 81 US Government Agencies Hacked via IIS Vulnerability (2026-12-20)](https://twit.tv/shows/this-week-in-tech/episodes/1115) | 191:27 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [This Week in Tech #1114 - Claudolesence - The Fight Over Open-Weight Models &amp; Chinese Cars (2026-12-13)](https://twit.tv/shows/this-week-in-tech/episodes/1114) | 163:11 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [This Week in Tech #1113 - The Circus Will Move On - AI Puts Cryptography to the Test &amp; Security Experts on Edge (2026-12-06)](https://twit.tv/shows/this-week-in-tech/episodes/1113) | 201:10 | TWiT.tv · CC BY-NC-ND 4.0 |
@@ -4543,9 +4553,9 @@ Adapted links from [Doubo Public Channel Directory](https://github.com/streamlin
 
 | Title | Origin / runtime | Source |
 |---|---|---|
+| [Windows Weekly #1016 - A Look Back at 2026 - Recapping Microsoft's Roller-Coaster Year (2026-12-29)](https://twit.tv/shows/windows-weekly/episodes/1016) | 166:42 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Windows Weekly #1015 - A Breath of 30-Year-Old Air - Top Windows Story of 2026: Pain Points (2026-12-23)](https://twit.tv/shows/windows-weekly/episodes/1015) | 174:15 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Windows Weekly #1014 - No Touching! - IIS Vulnerability, Microsoft Store Awards 2026, &amp; VSR (2026-12-16)](https://twit.tv/shows/windows-weekly/episodes/1014) | 163:55 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Windows Weekly #1013 - The Monkey Punches YOU! - Arke Is the File Explorer Replacement of Your Dreams (2026-12-09)](https://twit.tv/shows/windows-weekly/episodes/1013) | 151:04 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Windows Weekly #1012 - Covered in Oil and Glitter - Windows 27H2, New Xbox CLI, Nvidia's Hot Seat (2026-12-03)](https://twit.tv/shows/windows-weekly/episodes/1012) | 158:33 | TWiT.tv · CC BY-NC-ND 4.0 |
 | [Windows Weekly #1011 - Is There a Worse Color Than Red - PowerShell 7 Coming to Windows 11 (2026-11-25)](https://twit.tv/shows/windows-weekly/episodes/1011) | 142:14 | TWiT.tv · CC BY-NC-ND 4.0 |
-| [Windows Weekly #1010 - You're in My Dreambeans Every Day - Outlook Outage &amp; Ignite 2026 Announcements (2026-11-18)](https://twit.tv/shows/windows-weekly/episodes/1010) | 160:30 | TWiT.tv · CC BY-NC-ND 4.0 |

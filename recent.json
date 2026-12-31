@@ -1,5 +1,96 @@
 [
   {
+    "id": "dn.2026-12-31",
+    "name": "Democracy Now! - 2026-12-31",
+    "url": "https://dts.podtrac.com/redirect.mp4/democracynow.cachefly.net/democracynow/video-podcast/dn2026-1231.mp4",
+    "evidence": "https://www.democracynow.org/shows/2026/12/31",
+    "duration": 3540,
+    "group": "episode",
+    "via": "democracy",
+    "language": "English",
+    "date": "2026-12-31",
+    "license": "CC BY-NC-ND 3.0 US",
+    "feed": "dn"
+  },
+  {
+    "id": "dn.2026-12-30",
+    "name": "Democracy Now! - 2026-12-30",
+    "url": "https://dts.podtrac.com/redirect.mp4/democracynow.cachefly.net/democracynow/video-podcast/dn2026-1230.mp4",
+    "evidence": "https://www.democracynow.org/shows/2026/12/30",
+    "duration": 3540,
+    "group": "episode",
+    "via": "democracy",
+    "language": "English",
+    "date": "2026-12-30",
+    "license": "CC BY-NC-ND 3.0 US",
+    "feed": "dn"
+  },
+  {
+    "id": "twit.ww.1016",
+    "name": "Windows Weekly #1016 - A Look Back at 2026 - Recapping Microsoft's Roller-Coaster Year (2026-12-29)",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/294/clrtpod.com/m/cdn.twit.tv/video/ww/ww1016/ww1016_h264m_1920x1080.mp4",
+    "evidence": "https://twit.tv/shows/windows-weekly/episodes/1016",
+    "duration": 10002,
+    "group": "episode",
+    "via": "twit",
+    "language": "English",
+    "date": "2026-12-29",
+    "license": "CC BY-NC-ND 4.0",
+    "feed": "ww"
+  },
+  {
+    "id": "twit.twit.1116",
+    "name": "This Week in Tech #1116 - Biggest Tech Moments of 2026 - Looking Back at the Year in Technology (2026-12-29)",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/294/clrtpod.com/m/cdn.twit.tv/video/twit/twit1116/twit1116_h264m_1920x1080.mp4",
+    "evidence": "https://twit.tv/shows/this-week-in-tech/episodes/1116",
+    "duration": 11790,
+    "group": "episode",
+    "via": "twit",
+    "language": "English",
+    "date": "2026-12-29",
+    "license": "CC BY-NC-ND 4.0",
+    "feed": "twit"
+  },
+  {
+    "id": "twit.twig.903",
+    "name": "Intelligent Machines #903 - Intelligent Machines Best of 2026 - Our Favorite Interviews from 2026 (2026-12-29)",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/294/clrtpod.com/m/cdn.twit.tv/video/twig/twig0903/twig0903_h264m_1920x1080.mp4",
+    "evidence": "https://twit.tv/shows/intelligent-machines/episodes/903",
+    "duration": 7408,
+    "group": "episode",
+    "via": "twit",
+    "language": "English",
+    "date": "2026-12-29",
+    "license": "CC BY-NC-ND 4.0",
+    "feed": "twig"
+  },
+  {
+    "id": "twit.tnw.468",
+    "name": "Tech News Weekly #468 - Best of 2026 - Courtroom Drama, iPhone Spyware, and An AI Deer (2026-12-29)",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/294/clrtpod.com/m/cdn.twit.tv/video/tnw/tnw0468/tnw0468_h264m_1920x1080.mp4",
+    "evidence": "https://twit.tv/shows/tech-news-weekly/episodes/468",
+    "duration": 5991,
+    "group": "episode",
+    "via": "twit",
+    "language": "English",
+    "date": "2026-12-29",
+    "license": "CC BY-NC-ND 4.0",
+    "feed": "tnw"
+  },
+  {
+    "id": "twit.mbw.1057",
+    "name": "MacBreak Weekly #1057 - Best of 2026 - The MacBook Neo, John Ternus CEO, and the iPhone Duo (2026-12-29)",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/294/clrtpod.com/m/cdn.twit.tv/video/mbw/mbw1057/mbw1057_h264m_1920x1080.mp4",
+    "evidence": "https://twit.tv/shows/macbreak-weekly/episodes/1057",
+    "duration": 7201,
+    "group": "episode",
+    "via": "twit",
+    "language": "English",
+    "date": "2026-12-29",
+    "license": "CC BY-NC-ND 4.0",
+    "feed": "mbw"
+  },
+  {
     "id": "dn.2026-12-29",
     "name": "Democracy Now! - 2026-12-29",
     "url": "https://dts.podtrac.com/redirect.mp4/democracynow.cachefly.net/democracynow/video-podcast/dn2026-1229.mp4",
@@ -247,19 +338,6 @@
     "feed": "twig"
   },
   {
-    "id": "dn.2026-12-16",
-    "name": "Democracy Now! - 2026-12-16",
-    "url": "https://dts.podtrac.com/redirect.mp4/democracynow.cachefly.net/democracynow/video-podcast/dn2026-1216.mp4",
-    "evidence": "https://www.democracynow.org/shows/2026/12/16",
-    "duration": 3540,
-    "group": "episode",
-    "via": "democracy",
-    "language": "English",
-    "date": "2026-12-16",
-    "license": "CC BY-NC-ND 3.0 US",
-    "feed": "dn"
-  },
-  {
     "id": "twit.mbw.1055",
     "name": "MacBreak Weekly #1055 - Differently Disappointing - Siri Recap & Live Rewind Features Indefinitely Delayed? (2026-12-15)",
     "url": "https://pscrb.fm/rss/p/mgln.ai/e/294/cdn.twit.tv/video/mbw/mbw1055/mbw1055_h264m_1920x1080.mp4",
@@ -271,19 +349,6 @@
     "date": "2026-12-15",
     "license": "CC BY-NC-ND 4.0",
     "feed": "mbw"
-  },
-  {
-    "id": "dn.2026-12-15",
-    "name": "Democracy Now! - 2026-12-15",
-    "url": "https://dts.podtrac.com/redirect.mp4/democracynow.cachefly.net/democracynow/video-podcast/dn2026-1215.mp4",
-    "evidence": "https://www.democracynow.org/shows/2026/12/15",
-    "duration": 3540,
-    "group": "episode",
-    "via": "democracy",
-    "language": "English",
-    "date": "2026-12-15",
-    "license": "CC BY-NC-ND 3.0 US",
-    "feed": "dn"
   },
   {
     "id": "twit.uls.283",
@@ -583,70 +648,5 @@
     "date": "2026-11-22",
     "license": "CC BY-NC-ND 4.0",
     "feed": "twit"
-  },
-  {
-    "id": "twit.tnw.464",
-    "name": "Tech News Weekly #464 - GTA VI, Ring's Drone, and a Hacked Web - Grand Theft Auto 6 Is Out Now (2026-11-19)",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/294/cdn.twit.tv/video/tnw/tnw0464/tnw0464_h264m_1920x1080.mp4",
-    "evidence": "https://twit.tv/shows/tech-news-weekly/episodes/464",
-    "duration": 4058,
-    "group": "episode",
-    "via": "twit",
-    "language": "English",
-    "date": "2026-11-19",
-    "license": "CC BY-NC-ND 4.0",
-    "feed": "tnw"
-  },
-  {
-    "id": "twit.howin.216",
-    "name": "Hands-On Windows #216 - Can a Local AI Laptop Really Replace the Cloud? - Inside the Power of RTX Spark for AI Enthusiasts (2026-11-19)",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/294/cdn.twit.tv/video/howin/howin0216/howin0216_h264m_1920x1080.mp4",
-    "evidence": "https://twit.tv/shows/hands-on-windows/episodes/216",
-    "duration": 1764,
-    "group": "episode",
-    "via": "twit",
-    "language": "English",
-    "date": "2026-11-19",
-    "license": "CC BY-NC-ND 4.0",
-    "feed": "howin"
-  },
-  {
-    "id": "twit.hoai.8",
-    "name": "Hands-On AI #8 - Ask Your Appliance Manuals Anything - Turn Your Appliance Manuals Into a Notebook That Answers Questions & Cites Its Sources. (2026-11-19)",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/294/cdn.twit.tv/video/hoai/hoai0008/hoai0008_h264m_1920x1080.mp4",
-    "evidence": "https://twit.tv/shows/hands-on-ai/episodes/8",
-    "duration": 2508,
-    "group": "episode",
-    "via": "twit",
-    "language": "English",
-    "date": "2026-11-19",
-    "license": "CC BY-NC-ND 4.0",
-    "feed": "hoai"
-  },
-  {
-    "id": "twit.ww.1010",
-    "name": "Windows Weekly #1010 - You're in My Dreambeans Every Day - Outlook Outage & Ignite 2026 Announcements (2026-11-18)",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/294/cdn.twit.tv/video/ww/ww1010/ww1010_h264m_1920x1080.mp4",
-    "evidence": "https://twit.tv/shows/windows-weekly/episodes/1010",
-    "duration": 9630,
-    "group": "episode",
-    "via": "twit",
-    "language": "English",
-    "date": "2026-11-18",
-    "license": "CC BY-NC-ND 4.0",
-    "feed": "ww"
-  },
-  {
-    "id": "twit.twig.897",
-    "name": "Intelligent Machines #897 - I Like Money Bro - Global Chip Games (2026-11-18)",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/294/cdn.twit.tv/video/twig/twig0897/twig0897_h264m_1920x1080.mp4",
-    "evidence": "https://twit.tv/shows/intelligent-machines/episodes/897",
-    "duration": 9667,
-    "group": "episode",
-    "via": "twit",
-    "language": "English",
-    "date": "2026-11-18",
-    "license": "CC BY-NC-ND 4.0",
-    "feed": "twig"
   }
 ]

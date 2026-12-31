@@ -1,6 +1,6 @@
 {
-  "first": "20261229",
-  "last": "20261231",
+  "first": "20261231",
+  "last": "20270102",
   "games": {
     "football/nfl": [
       {
@@ -12,164 +12,29 @@
         "nets": [
           "Prime Video"
         ]
-      }
-    ],
-    "basketball/nba": [
-      {
-        "id": "401910211",
-        "start": "2026-12-30T00:00Z",
-        "timed": true,
-        "home": "1",
-        "away": "4",
-        "nets": []
       },
       {
-        "id": "401910212",
-        "start": "2026-12-30T00:00Z",
+        "id": "401873160",
+        "start": "2027-01-02T21:30Z",
         "timed": true,
         "home": "30",
-        "away": "19",
-        "nets": []
-      },
-      {
-        "id": "401910213",
-        "start": "2026-12-30T00:00Z",
-        "timed": true,
-        "home": "11",
-        "away": "12",
-        "nets": [
-          "ClipperVision",
-          "DAZN IND"
-        ]
-      },
-      {
-        "id": "401910214",
-        "start": "2026-12-30T01:00Z",
-        "timed": true,
-        "home": "6",
-        "away": "14",
+        "away": "28",
         "nets": [
           "NBC"
         ]
       },
       {
-        "id": "401910215",
-        "start": "2026-12-30T01:00Z",
+        "id": "401873158",
+        "start": "2027-01-03T01:00Z",
         "timed": true,
-        "home": "29",
-        "away": "24",
+        "home": "24",
+        "away": "12",
         "nets": [
-          "DAZN MEM",
-          "DAZN SAS"
+          "Peacock"
         ]
-      },
-      {
-        "id": "401910216",
-        "start": "2026-12-30T01:00Z",
-        "timed": true,
-        "home": "25",
-        "away": "15",
-        "nets": [
-          "KSBI",
-          "Thunder App",
-          "MyMi",
-          "Bucks App"
-        ]
-      },
-      {
-        "id": "401910217",
-        "start": "2026-12-30T03:00Z",
-        "timed": true,
-        "home": "22",
-        "away": "17",
-        "nets": [
-          "KUNP 16",
-          "DAZN (YES)",
-          "BlazerVision"
-        ]
-      },
-      {
-        "id": "401910218",
-        "start": "2026-12-30T03:00Z",
-        "timed": true,
-        "home": "23",
-        "away": "20",
-        "nets": []
-      },
-      {
-        "id": "401910219",
-        "start": "2026-12-30T03:30Z",
-        "timed": true,
-        "home": "13",
-        "away": "10",
-        "nets": [
-          "NBC",
-          "Spectrum Sports Net",
-          "Spectrum Sports Net +"
-        ]
-      },
-      {
-        "id": "401910220",
-        "start": "2026-12-31T00:00Z",
-        "timed": true,
-        "home": "8",
-        "away": "3",
-        "nets": [
-          "GCSEN",
-          "Pelicans.com"
-        ]
-      },
-      {
-        "id": "401910221",
-        "start": "2026-12-31T00:30Z",
-        "timed": true,
-        "home": "28",
-        "away": "27",
-        "nets": [
-          "NBA TV",
-          "MNMT"
-        ]
-      },
-      {
-        "id": "401910222",
-        "start": "2026-12-31T01:00Z",
-        "timed": true,
-        "home": "4",
-        "away": "2",
-        "nets": []
-      },
-      {
-        "id": "401910223",
-        "start": "2026-12-31T02:00Z",
-        "timed": true,
-        "home": "21",
-        "away": "20",
-        "nets": [
-          "Suns Live",
-          "Arizona's Family 3TV"
-        ]
-      },
-      {
-        "id": "401910224",
-        "start": "2026-12-31T02:00Z",
-        "timed": true,
-        "home": "26",
-        "away": "18",
-        "nets": [
-          "KJZZ-TV",
-          "Jazz+"
-        ]
-      },
-      {
-        "id": "401910225",
-        "start": "2026-12-31T03:00Z",
-        "timed": true,
-        "home": "9",
-        "away": "10",
-        "nets": [
-          "NBA TV"
-        ]
-      },
+      }
+    ],
+    "basketball/nba": [
       {
         "id": "401910226",
         "start": "2026-12-31T18:00Z",
@@ -266,202 +131,184 @@
           "Arizona's Family 3TV",
           "Suns Live"
         ]
+      },
+      {
+        "id": "401910235",
+        "start": "2027-01-01T22:00Z",
+        "timed": true,
+        "home": "27",
+        "away": "24",
+        "nets": [
+          "NBA TV",
+          "DAZN SAS",
+          "MNMT"
+        ]
+      },
+      {
+        "id": "401910236",
+        "start": "2027-01-02T00:30Z",
+        "timed": true,
+        "home": "8",
+        "away": "19",
+        "nets": []
+      },
+      {
+        "id": "401910237",
+        "start": "2027-01-02T00:30Z",
+        "timed": true,
+        "home": "28",
+        "away": "12",
+        "nets": [
+          "ClipperVision"
+        ]
+      },
+      {
+        "id": "401910238",
+        "start": "2027-01-02T01:00Z",
+        "timed": true,
+        "home": "15",
+        "away": "20",
+        "nets": [
+          "MyMi",
+          "Bucks App"
+        ]
+      },
+      {
+        "id": "401910239",
+        "start": "2027-01-02T01:30Z",
+        "timed": true,
+        "home": "10",
+        "away": "6",
+        "nets": [
+          "NBA TV",
+          "KFAA-TV",
+          "MavsTV"
+        ]
+      },
+      {
+        "id": "401910240",
+        "start": "2027-01-02T02:30Z",
+        "timed": true,
+        "home": "26",
+        "away": "2",
+        "nets": [
+          "KJZZ-TV",
+          "Jazz+"
+        ]
+      },
+      {
+        "id": "401910241",
+        "start": "2027-01-02T18:00Z",
+        "timed": true,
+        "home": "30",
+        "away": "5",
+        "nets": []
+      },
+      {
+        "id": "401910242",
+        "start": "2027-01-02T22:00Z",
+        "timed": true,
+        "home": "7",
+        "away": "18",
+        "nets": [
+          "NBA TV"
+        ]
+      },
+      {
+        "id": "401910243",
+        "start": "2027-01-03T00:00Z",
+        "timed": true,
+        "home": "11",
+        "away": "16",
+        "nets": [
+          "DAZN IND",
+          "DAZN MIN"
+        ]
+      },
+      {
+        "id": "401910244",
+        "start": "2027-01-03T00:00Z",
+        "timed": true,
+        "home": "3",
+        "away": "14",
+        "nets": [
+          "GCSEN",
+          "Pelicans.com"
+        ]
+      },
+      {
+        "id": "401910245",
+        "start": "2027-01-03T00:30Z",
+        "timed": true,
+        "home": "1",
+        "away": "6",
+        "nets": [
+          "NBA TV",
+          "KFAA-TV",
+          "MavsTV"
+        ]
+      },
+      {
+        "id": "401910246",
+        "start": "2027-01-03T01:00Z",
+        "timed": true,
+        "home": "4",
+        "away": "13",
+        "nets": [
+          "Spectrum Sports Net",
+          "Spectrum Sports Net +"
+        ]
+      },
+      {
+        "id": "401910247",
+        "start": "2027-01-03T01:00Z",
+        "timed": true,
+        "home": "25",
+        "away": "26",
+        "nets": [
+          "KSBI",
+          "Thunder App",
+          "KJZZ-TV",
+          "Jazz+"
+        ]
+      },
+      {
+        "id": "401910248",
+        "start": "2027-01-03T01:30Z",
+        "timed": true,
+        "home": "9",
+        "away": "17",
+        "nets": [
+          "DAZN (YES)"
+        ]
+      },
+      {
+        "id": "401910249",
+        "start": "2027-01-03T02:00Z",
+        "timed": true,
+        "home": "21",
+        "away": "23",
+        "nets": [
+          "Suns Live",
+          "Arizona's Family 3TV"
+        ]
+      },
+      {
+        "id": "401910250",
+        "start": "2027-01-03T03:00Z",
+        "timed": true,
+        "home": "22",
+        "away": "2",
+        "nets": [
+          "NBA TV",
+          "KUNP 16",
+          "BlazerVision"
+        ]
       }
     ],
     "basketball/wnba": [],
     "baseball/mlb": [],
     "hockey/nhl": [
-      {
-        "id": "401893019",
-        "start": "2026-12-30T00:00Z",
-        "timed": true,
-        "home": "10",
-        "away": "29",
-        "nets": [
-          "ESPN+",
-          "CBJNHL"
-        ]
-      },
-      {
-        "id": "401893020",
-        "start": "2026-12-30T00:00Z",
-        "timed": true,
-        "home": "14",
-        "away": "9",
-        "nets": [
-          "ESPN+",
-          "Prime Video (Local)"
-        ]
-      },
-      {
-        "id": "401893021",
-        "start": "2026-12-30T00:00Z",
-        "timed": true,
-        "home": "20",
-        "away": "27",
-        "nets": [
-          "ESPN+",
-          "Scripps Sports",
-          "The Spot - MTN"
-        ]
-      },
-      {
-        "id": "401893022",
-        "start": "2026-12-30T00:00Z",
-        "timed": true,
-        "home": "13",
-        "away": "5",
-        "nets": [
-          "ESPN+",
-          "MSG",
-          "DSN"
-        ]
-      },
-      {
-        "id": "401893023",
-        "start": "2026-12-30T00:00Z",
-        "timed": true,
-        "home": "16",
-        "away": "7",
-        "nets": [
-          "ESPN+",
-          "CARNHL"
-        ]
-      },
-      {
-        "id": "401893024",
-        "start": "2026-12-30T01:00Z",
-        "timed": true,
-        "home": "4",
-        "away": "37",
-        "nets": [
-          "ESPN+",
-          "CHSN",
-          "Scripps Sports"
-        ]
-      },
-      {
-        "id": "401893025",
-        "start": "2026-12-30T01:00Z",
-        "timed": true,
-        "home": "3",
-        "away": "18",
-        "nets": [
-          "ESPN+",
-          "NBC Sports BA"
-        ]
-      },
-      {
-        "id": "401893026",
-        "start": "2026-12-30T02:00Z",
-        "timed": true,
-        "home": "17",
-        "away": "19",
-        "nets": [
-          "ESPN+",
-          "Blues App",
-          "Altitude Sports",
-          "KTVD-TV (My20)",
-          "BN+"
-        ]
-      },
-      {
-        "id": "401893027",
-        "start": "2026-12-30T02:00Z",
-        "timed": true,
-        "home": "129764",
-        "away": "11",
-        "nets": [
-          "ESPN+",
-          "MSGSN",
-          "Utah 16",
-          "Mammoth+"
-        ]
-      },
-      {
-        "id": "401893028",
-        "start": "2026-12-30T02:40Z",
-        "timed": true,
-        "home": "124292",
-        "away": "15",
-        "nets": [
-          "ESPN+",
-          "NBC Sports Phil",
-          "KONG",
-          "Prime Video (Local)"
-        ]
-      },
-      {
-        "id": "401893029",
-        "start": "2026-12-30T03:00Z",
-        "timed": true,
-        "home": "25",
-        "away": "21",
-        "nets": [
-          "ESPN+",
-          "KCOP",
-          "Prime Video (Local)",
-          "Fox 11 Plus"
-        ]
-      },
-      {
-        "id": "401893030",
-        "start": "2026-12-30T21:00Z",
-        "timed": true,
-        "home": "12",
-        "away": "23",
-        "nets": [
-          "ESPN+",
-          "MSGSN",
-          "MNMT"
-        ]
-      },
-      {
-        "id": "401893031",
-        "start": "2026-12-31T00:00Z",
-        "timed": true,
-        "home": "26",
-        "away": "2",
-        "nets": [
-          "ESPN+",
-          "MSGB",
-          "Scripps Sports"
-        ]
-      },
-      {
-        "id": "401893032",
-        "start": "2026-12-31T00:30Z",
-        "timed": true,
-        "home": "1",
-        "away": "6",
-        "nets": [
-          "ESPN+",
-          "NESN"
-        ]
-      },
-      {
-        "id": "401893033",
-        "start": "2026-12-31T02:30Z",
-        "timed": true,
-        "home": "22",
-        "away": "124292",
-        "nets": [
-          "ESPN+",
-          "KONG",
-          "Prime Video (Local)"
-        ]
-      },
-      {
-        "id": "401893034",
-        "start": "2026-12-31T03:00Z",
-        "timed": true,
-        "home": "8",
-        "away": "21",
-        "nets": [
-          "ESPN+",
-          "ABTV"
-        ]
-      },
       {
         "id": "401893035",
         "start": "2026-12-31T19:00Z",
@@ -554,212 +401,524 @@
           "KDFI",
           "Prime Video (Local)"
         ]
+      },
+      {
+        "id": "401893042",
+        "start": "2027-01-01T19:00Z",
+        "timed": true,
+        "home": "27",
+        "away": "26",
+        "nets": [
+          "ESPN+",
+          "Scripps Sports"
+        ]
+      },
+      {
+        "id": "401893043",
+        "start": "2027-01-01T20:00Z",
+        "timed": true,
+        "home": "4",
+        "away": "1",
+        "nets": [
+          "ESPN+",
+          "CHSN",
+          "NESN"
+        ]
+      },
+      {
+        "id": "401893044",
+        "start": "2027-01-01T21:00Z",
+        "timed": true,
+        "home": "25",
+        "away": "11",
+        "nets": [
+          "ESPN+",
+          "MSGSN",
+          "KCOP",
+          "Prime Video (Local)",
+          "Fox 11 Plus"
+        ]
+      },
+      {
+        "id": "401893045",
+        "start": "2027-01-01T21:00Z",
+        "timed": true,
+        "home": "18",
+        "away": "15",
+        "nets": [
+          "ESPN+",
+          "NBC Sports Phil",
+          "NBC Sports BA"
+        ]
+      },
+      {
+        "id": "401893046",
+        "start": "2027-01-01T23:00Z",
+        "timed": true,
+        "home": "16",
+        "away": "30",
+        "nets": [
+          "MINNHL",
+          "NHL Net"
+        ]
+      },
+      {
+        "id": "401893048",
+        "start": "2027-01-02T18:00Z",
+        "timed": true,
+        "home": "26",
+        "away": "10",
+        "nets": [
+          "ESPN+",
+          "Scripps Sports"
+        ]
+      },
+      {
+        "id": "401893047",
+        "start": "2027-01-02T20:30Z",
+        "timed": true,
+        "home": "5",
+        "away": "6",
+        "nets": [
+          "ESPN+",
+          "DSN",
+          "ABC32"
+        ]
+      },
+      {
+        "id": "401893049",
+        "start": "2027-01-03T00:00Z",
+        "timed": true,
+        "home": "20",
+        "away": "2",
+        "nets": [
+          "ESPN+",
+          "MSGB",
+          "The Spot - MTN"
+        ]
+      },
+      {
+        "id": "401893050",
+        "start": "2027-01-03T00:00Z",
+        "timed": true,
+        "home": "23",
+        "away": "14",
+        "nets": [
+          "ESPN+",
+          "MNMT"
+        ]
+      },
+      {
+        "id": "401893051",
+        "start": "2027-01-03T00:00Z",
+        "timed": true,
+        "home": "7",
+        "away": "27",
+        "nets": [
+          "ESPN+",
+          "Scripps Sports",
+          "CARNHL",
+          "WRAL-TV"
+        ]
+      },
+      {
+        "id": "401893052",
+        "start": "2027-01-03T00:00Z",
+        "timed": true,
+        "home": "29",
+        "away": "1",
+        "nets": [
+          "ESPN+",
+          "CBJNHL",
+          "NESN"
+        ]
+      },
+      {
+        "id": "401893053",
+        "start": "2027-01-03T00:00Z",
+        "timed": true,
+        "home": "30",
+        "away": "19",
+        "nets": [
+          "ESPN+",
+          "Blues App",
+          "MINNHL",
+          "BN+"
+        ]
+      },
+      {
+        "id": "401893054",
+        "start": "2027-01-03T00:00Z",
+        "timed": true,
+        "home": "28",
+        "away": "3",
+        "nets": [
+          "ESPN+"
+        ]
+      },
+      {
+        "id": "401893055",
+        "start": "2027-01-03T00:00Z",
+        "timed": true,
+        "home": "18",
+        "away": "21",
+        "nets": [
+          "ESPN+",
+          "NBC Sports BA"
+        ]
+      },
+      {
+        "id": "401893056",
+        "start": "2027-01-03T01:00Z",
+        "timed": true,
+        "home": "9",
+        "away": "4",
+        "nets": [
+          "ESPN+",
+          "CHSN",
+          "Prime Video (Local)"
+        ]
+      },
+      {
+        "id": "401893057",
+        "start": "2027-01-03T02:00Z",
+        "timed": true,
+        "home": "8",
+        "away": "11",
+        "nets": [
+          "ESPN+",
+          "MSG",
+          "ABTV"
+        ]
+      },
+      {
+        "id": "401893058",
+        "start": "2027-01-03T03:00Z",
+        "timed": true,
+        "home": "129764",
+        "away": "22",
+        "nets": [
+          "ESPN+",
+          "Utah 16",
+          "Mammoth+"
+        ]
+      },
+      {
+        "id": "401893059",
+        "start": "2027-01-03T03:00Z",
+        "timed": true,
+        "home": "37",
+        "away": "17",
+        "nets": [
+          "ESPN+",
+          "Scripps Sports",
+          "Altitude Sports"
+        ]
+      },
+      {
+        "id": "401893060",
+        "start": "2027-01-03T03:00Z",
+        "timed": true,
+        "home": "124292",
+        "away": "12",
+        "nets": [
+          "ESPN+",
+          "MSGSN",
+          "KONG",
+          "Prime Video (Local)"
+        ]
       }
     ],
     "soccer/usa.1": [],
     "soccer/eng.1": [
       {
-        "id": "401879190",
-        "start": "2026-12-29T19:30Z",
+        "id": "401879182",
+        "start": "2027-01-01T20:00Z",
         "timed": true,
-        "home": "306",
-        "away": "357",
-        "nets": [
-          "Peacock"
-        ]
-      },
-      {
-        "id": "401879186",
-        "start": "2026-12-29T19:30Z",
-        "timed": true,
-        "home": "367",
-        "away": "331",
-        "nets": [
-          "Peacock"
-        ]
-      },
-      {
-        "id": "401879192",
-        "start": "2026-12-29T20:15Z",
-        "timed": true,
-        "home": "368",
-        "away": "382",
+        "home": "357",
+        "away": "368",
         "nets": [
           "USA Net",
           "Universo"
         ]
       },
       {
-        "id": "401878730",
-        "start": "2026-12-30T19:30Z",
+        "id": "401878728",
+        "start": "2027-01-02T12:30Z",
         "timed": true,
-        "home": "388",
-        "away": "337",
-        "nets": [
-          "Peacock"
-        ]
-      },
-      {
-        "id": "401879193",
-        "start": "2026-12-30T19:30Z",
-        "timed": true,
-        "home": "384",
-        "away": "349",
-        "nets": [
-          "Peacock"
-        ]
-      },
-      {
-        "id": "401879191",
-        "start": "2026-12-30T19:30Z",
-        "timed": true,
-        "home": "370",
-        "away": "359",
-        "nets": [
-          "Peacock"
-        ]
-      },
-      {
-        "id": "401879188",
-        "start": "2026-12-30T19:30Z",
-        "timed": true,
-        "home": "360",
-        "away": "366",
-        "nets": [
-          "Peacock"
-        ]
-      },
-      {
-        "id": "401879187",
-        "start": "2026-12-30T19:30Z",
-        "timed": true,
-        "home": "361",
-        "away": "393",
-        "nets": [
-          "Peacock"
-        ]
-      },
-      {
-        "id": "401879194",
-        "start": "2026-12-30T20:15Z",
-        "timed": true,
-        "home": "362",
-        "away": "364",
+        "home": "331",
+        "away": "360",
         "nets": [
           "USA Net",
-          "Universo"
+          "Tele"
         ]
       },
       {
-        "id": "401879189",
-        "start": "2026-12-30T20:15Z",
+        "id": "401879185",
+        "start": "2027-01-02T15:00Z",
         "timed": true,
-        "home": "373",
-        "away": "363",
+        "home": "359",
+        "away": "373",
         "nets": [
           "Peacock"
+        ]
+      },
+      {
+        "id": "401879184",
+        "start": "2027-01-02T15:00Z",
+        "timed": true,
+        "home": "337",
+        "away": "384",
+        "nets": [
+          "Peacock"
+        ]
+      },
+      {
+        "id": "401879181",
+        "start": "2027-01-02T15:00Z",
+        "timed": true,
+        "home": "364",
+        "away": "388",
+        "nets": [
+          "USA Net",
+          "Tele"
+        ]
+      },
+      {
+        "id": "401879179",
+        "start": "2027-01-02T15:00Z",
+        "timed": true,
+        "home": "393",
+        "away": "370",
+        "nets": [
+          "Peacock"
+        ]
+      },
+      {
+        "id": "401879178",
+        "start": "2027-01-02T15:00Z",
+        "timed": true,
+        "home": "366",
+        "away": "306",
+        "nets": [
+          "Peacock"
+        ]
+      },
+      {
+        "id": "401878729",
+        "start": "2027-01-02T17:30Z",
+        "timed": true,
+        "home": "349",
+        "away": "362",
+        "nets": [
+          "NBC"
         ]
       }
     ],
-    "soccer/esp.1": [],
+    "soccer/esp.1": [
+      {
+        "id": "401882750",
+        "start": "2027-01-02T13:00Z",
+        "timed": true,
+        "home": "101",
+        "away": "1068",
+        "nets": [
+          "ESPN Deportes",
+          "ESPN+"
+        ]
+      },
+      {
+        "id": "401882753",
+        "start": "2027-01-02T15:15Z",
+        "timed": true,
+        "home": "1538",
+        "away": "94",
+        "nets": [
+          "ESPN Deportes",
+          "ESPN+"
+        ]
+      },
+      {
+        "id": "401882748",
+        "start": "2027-01-02T17:30Z",
+        "timed": true,
+        "home": "89",
+        "away": "97",
+        "nets": [
+          "ESPN+"
+        ]
+      },
+      {
+        "id": "401882754",
+        "start": "2027-01-02T20:00Z",
+        "timed": true,
+        "home": "88",
+        "away": "83",
+        "nets": [
+          "ESPN Deportes",
+          "ESPN+"
+        ]
+      }
+    ],
     "soccer/mex.1": [],
     "soccer/col.1": [],
-    "soccer/ita.1": [],
+    "soccer/ita.1": [
+      {
+        "id": "401875057",
+        "start": "2027-01-02T11:30Z",
+        "timed": true,
+        "home": "2925",
+        "away": "3263",
+        "nets": [
+          "Paramount+"
+        ]
+      },
+      {
+        "id": "401875014",
+        "start": "2027-01-02T14:00Z",
+        "timed": true,
+        "home": "109",
+        "away": "112",
+        "nets": [
+          "Paramount+"
+        ]
+      },
+      {
+        "id": "401875042",
+        "start": "2027-01-02T14:00Z",
+        "timed": true,
+        "home": "239",
+        "away": "17530",
+        "nets": [
+          "Paramount+"
+        ]
+      },
+      {
+        "id": "401875076",
+        "start": "2027-01-02T17:00Z",
+        "timed": true,
+        "home": "104",
+        "away": "4057",
+        "nets": [
+          "Paramount+"
+        ]
+      },
+      {
+        "id": "401874986",
+        "start": "2027-01-02T19:45Z",
+        "timed": true,
+        "home": "4007",
+        "away": "103",
+        "nets": [
+          "Paramount+"
+        ]
+      }
+    ],
     "soccer/eng.2": [
       {
-        "id": "401879666",
-        "start": "2026-12-29T18:00Z",
+        "id": "401879660",
+        "start": "2027-01-01T12:30Z",
         "timed": true,
-        "home": "352",
+        "home": "391",
+        "away": "380",
+        "nets": [
+          "Paramount+"
+        ]
+      },
+      {
+        "id": "401879665",
+        "start": "2027-01-01T15:00Z",
+        "timed": true,
+        "home": "392",
+        "away": "385",
+        "nets": [
+          "Paramount+"
+        ]
+      },
+      {
+        "id": "401879664",
+        "start": "2027-01-01T15:00Z",
+        "timed": true,
+        "home": "333",
+        "away": "371",
+        "nets": [
+          "Paramount+"
+        ]
+      },
+      {
+        "id": "401879662",
+        "start": "2027-01-01T15:00Z",
+        "timed": true,
+        "home": "374",
         "away": "365",
         "nets": []
       },
       {
-        "id": "401879676",
-        "start": "2026-12-29T19:45Z",
+        "id": "401879661",
+        "start": "2027-01-01T15:00Z",
         "timed": true,
-        "home": "333",
-        "away": "336",
-        "nets": []
+        "home": "369",
+        "away": "394",
+        "nets": [
+          "Paramount+"
+        ]
       },
       {
-        "id": "401879675",
-        "start": "2026-12-29T19:45Z",
+        "id": "401879659",
+        "start": "2027-01-01T15:00Z",
         "timed": true,
-        "home": "379",
+        "home": "381",
         "away": "314",
         "nets": []
       },
       {
-        "id": "401879674",
-        "start": "2026-12-29T19:45Z",
+        "id": "401879658",
+        "start": "2027-01-01T15:00Z",
         "timed": true,
-        "home": "374",
-        "away": "398",
-        "nets": []
-      },
-      {
-        "id": "401879673",
-        "start": "2026-12-29T19:45Z",
-        "timed": true,
-        "home": "369",
-        "away": "358",
-        "nets": []
-      },
-      {
-        "id": "401879672",
-        "start": "2026-12-29T19:45Z",
-        "timed": true,
-        "home": "391",
-        "away": "385",
-        "nets": []
-      },
-      {
-        "id": "401879671",
-        "start": "2026-12-29T19:45Z",
-        "timed": true,
-        "home": "381",
-        "away": "372",
-        "nets": []
-      },
-      {
-        "id": "401879669",
-        "start": "2026-12-29T19:45Z",
-        "timed": true,
-        "home": "318",
-        "away": "334",
-        "nets": []
-      },
-      {
-        "id": "401879668",
-        "start": "2026-12-29T19:45Z",
-        "timed": true,
-        "home": "395",
-        "away": "380",
-        "nets": []
-      },
-      {
-        "id": "401879667",
-        "start": "2026-12-29T19:45Z",
-        "timed": true,
-        "home": "383",
-        "away": "394",
-        "nets": []
-      },
-      {
-        "id": "401879677",
-        "start": "2026-12-29T20:00Z",
-        "timed": true,
-        "home": "392",
+        "home": "376",
         "away": "347",
         "nets": []
       },
       {
-        "id": "401879670",
-        "start": "2026-12-29T20:15Z",
+        "id": "401879657",
+        "start": "2027-01-01T15:00Z",
         "timed": true,
-        "home": "376",
-        "away": "371",
+        "home": "318",
+        "away": "372",
+        "nets": []
+      },
+      {
+        "id": "401880562",
+        "start": "2027-01-01T15:00Z",
+        "timed": true,
+        "home": "395",
+        "away": "334",
+        "nets": []
+      },
+      {
+        "id": "401880563",
+        "start": "2027-01-01T15:00Z",
+        "timed": true,
+        "home": "383",
+        "away": "336",
+        "nets": []
+      },
+      {
+        "id": "401880564",
+        "start": "2027-01-01T15:00Z",
+        "timed": true,
+        "home": "352",
+        "away": "358",
+        "nets": [
+          "Paramount+"
+        ]
+      },
+      {
+        "id": "401879663",
+        "start": "2027-01-01T17:30Z",
+        "timed": true,
+        "home": "379",
+        "away": "398",
         "nets": []
       }
     ],
@@ -767,32 +926,61 @@
     "soccer/ecu.1": [],
     "soccer/usa.nwsl": [],
     "soccer/ger.1": [],
-    "soccer/fra.1": [],
+    "soccer/fra.1": [
+      {
+        "id": "401876367",
+        "start": "2027-01-02T16:00Z",
+        "timed": true,
+        "home": "6997",
+        "away": "176",
+        "nets": [
+          "beIn Sports"
+        ]
+      },
+      {
+        "id": "401876363",
+        "start": "2027-01-02T20:00Z",
+        "timed": true,
+        "home": "174",
+        "away": "2502",
+        "nets": [
+          "beIn Sports"
+        ]
+      },
+      {
+        "id": "401876364",
+        "start": "2027-01-02T20:00Z",
+        "timed": true,
+        "home": "273",
+        "away": "172",
+        "nets": []
+      },
+      {
+        "id": "401876361",
+        "start": "2027-01-02T20:00Z",
+        "timed": true,
+        "home": "179",
+        "away": "7868",
+        "nets": []
+      },
+      {
+        "id": "401876360",
+        "start": "2027-01-02T20:00Z",
+        "timed": true,
+        "home": "170",
+        "away": "169",
+        "nets": []
+      }
+    ],
     "soccer/arg.1": [],
     "soccer/bra.1": [],
     "soccer/por.1": [
       {
-        "id": "401885357",
-        "start": "2026-12-29T18:45Z",
+        "id": "401885340",
+        "start": "2027-01-02T20:30Z",
         "timed": true,
-        "home": "21581",
-        "away": "12698",
-        "nets": []
-      },
-      {
-        "id": "401885350",
-        "start": "2026-12-29T20:45Z",
-        "timed": true,
-        "home": "1929",
-        "away": "2250",
-        "nets": []
-      },
-      {
-        "id": "401885356",
-        "start": "2026-12-30T20:15Z",
-        "timed": true,
-        "home": "12216",
-        "away": "21613",
+        "home": "2250",
+        "away": "12215",
         "nets": []
       }
     ]
