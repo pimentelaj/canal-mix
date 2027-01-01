@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-31",
+  "asof": "2027-01-01",
   "movies": [
     {
       "name": "Spin Wars",
@@ -18,14 +18,6 @@
       "page": "https://itunes.apple.com/us/movie/killing-castro/id6842096476?uo=2"
     },
     {
-      "name": "Dune: The Real Story",
-      "day": "2026-12-07",
-      "genres": [
-        "Documentary"
-      ],
-      "page": "https://itunes.apple.com/us/movie/dune-the-real-story/id6823661992?uo=2"
-    },
-    {
       "name": "Club Kid",
       "day": "2026-12-04",
       "genres": [
@@ -40,6 +32,22 @@
         "Thriller"
       ],
       "page": "https://itunes.apple.com/us/movie/de-gaulle-part-ii-liberty/id6830412128?uo=2"
+    },
+    {
+      "name": "Twinkle All The Way",
+      "day": "2026-12-01",
+      "genres": [
+        "Holiday"
+      ],
+      "page": "https://itunes.apple.com/us/movie/twinkle-all-the-way/id6835957448?uo=2"
+    },
+    {
+      "name": "Grinlocke: My Black Ahh Christmas Movie",
+      "day": "2026-11-27",
+      "genres": [
+        "Holiday"
+      ],
+      "page": "https://itunes.apple.com/us/movie/grinlocke-my-black-ahh-christmas-movie/id6849458196?uo=2"
     },
     {
       "name": "Drummer Boy",
@@ -88,6 +96,14 @@
         "Action & Adventure"
       ],
       "page": "https://itunes.apple.com/us/movie/the-hunger-games-sunrise-on-the-reaping/id6833116258?uo=2"
+    },
+    {
+      "name": "The Last Temptation of Becky",
+      "day": "2026-11-20",
+      "genres": [
+        "Action & Adventure"
+      ],
+      "page": "https://itunes.apple.com/us/movie/the-last-temptation-of-becky/id6828743254?uo=2"
     },
     {
       "name": "Ebenezer",
@@ -210,12 +226,12 @@
       "page": "https://itunes.apple.com/us/movie/the-cat-in-the-hat/id6823693602?uo=2"
     },
     {
-      "name": "Kings of the Beach",
-      "day": "2026-11-03",
+      "name": "Ebenezer Scrooge: A Christmas Carol Horror",
+      "day": "2026-10-30",
       "genres": [
-        "Documentary"
+        "Horror"
       ],
-      "page": "https://itunes.apple.com/us/movie/kings-of-the-beach/id6816267602?uo=2"
+      "page": "https://itunes.apple.com/us/movie/ebenezer-scrooge-a-christmas-carol-horror/id6830259751?uo=2"
     },
     {
       "name": "If I Go Will They Miss Me",
@@ -328,14 +344,6 @@
         "Horror"
       ],
       "page": "https://itunes.apple.com/us/movie/crawlers/id6818678657?uo=2"
-    },
-    {
-      "name": "Dreamquil",
-      "day": "2026-10-16",
-      "genres": [
-        "Sci-Fi & Fantasy"
-      ],
-      "page": "https://itunes.apple.com/us/movie/dreamquil/id6808044641?uo=2"
     },
     {
       "name": "Sense and Sensibility (2026)",
@@ -474,14 +482,6 @@
       "page": "https://itunes.apple.com/us/movie/verity/id6808034868?uo=2"
     },
     {
-      "name": "Charlie Harper",
-      "day": "2026-09-25",
-      "genres": [
-        "Romance"
-      ],
-      "page": "https://itunes.apple.com/us/movie/charlie-harper/id6815376105?uo=2"
-    },
-    {
       "name": "Forgotten Island",
       "day": "2026-09-25",
       "genres": [
@@ -594,6 +594,14 @@
       "page": "https://itunes.apple.com/us/movie/you-had-to-be-there/id6805961912?uo=2"
     },
     {
+      "name": "Mighty Mary",
+      "day": "2026-09-11",
+      "genres": [
+        "Documentary"
+      ],
+      "page": "https://itunes.apple.com/us/movie/mighty-mary/id6803634752?uo=2"
+    },
+    {
       "name": "Practical Magic 2",
       "day": "2026-09-11",
       "genres": [
@@ -616,14 +624,6 @@
         "Action & Adventure"
       ],
       "page": "https://itunes.apple.com/us/movie/hope/id6799248851?uo=2"
-    },
-    {
-      "name": "Occupational Hazard: The First Coral Reefers",
-      "day": "2026-09-05",
-      "genres": [
-        "Documentary"
-      ],
-      "page": "https://itunes.apple.com/us/movie/occupational-hazard-the-first-coral-reefers/id6815393965?uo=2"
     },
     {
       "name": "Fall 2: Deadpoint",
@@ -754,6 +754,14 @@
       "page": "https://itunes.apple.com/us/movie/never-stop-chasing/id6827507034?uo=2"
     },
     {
+      "name": "The Magic Faraway Tree",
+      "day": "2026-08-21",
+      "genres": [
+        "Kids & Family"
+      ],
+      "page": "https://itunes.apple.com/us/movie/the-magic-faraway-tree/id1896573268?uo=2"
+    },
+    {
       "name": "Tony",
       "day": "2026-08-21",
       "genres": [
@@ -784,14 +792,6 @@
         "Thriller"
       ],
       "page": "https://itunes.apple.com/us/movie/the-rivals-of-amziah-king/id6801665221?uo=2"
-    },
-    {
-      "name": "Ice Cream Man",
-      "day": "2026-08-07",
-      "genres": [
-        "Horror"
-      ],
-      "page": "https://itunes.apple.com/us/movie/ice-cream-man/id6802353829?uo=2"
     },
     {
       "name": "Late Fame",
@@ -864,6 +864,14 @@
         "Comedy"
       ],
       "page": "https://itunes.apple.com/us/movie/the-invite/id6786801261?uo=2"
+    },
+    {
+      "name": "The Isolate Thief",
+      "day": "2026-07-10",
+      "genres": [
+        "Western"
+      ],
+      "page": "https://itunes.apple.com/us/movie/the-isolate-thief/id6785937506?uo=2"
     }
   ],
   "shows": [
@@ -878,13 +886,243 @@
       ],
       "network": "Peacock",
       "official": "https://www.peacocktv.com/stream-tv/days-of-our-lives",
-      "season": 2026,
-      "number": 261,
-      "day": "2026-12-31",
-      "stamp": 1798736400.0,
-      "page": "https://www.tvmaze.com/episodes/3840792/days-of-our-lives-2026-12-31-ep-15543",
+      "season": 2027,
+      "number": 1,
+      "day": "2027-01-01",
+      "stamp": 1798822800.0,
+      "page": "https://www.tvmaze.com/episodes/3869087/days-of-our-lives-2027-01-01-ep-15544",
+      "language": "English",
+      "section": "Season premieres"
+    },
+    {
+      "show": 77419,
+      "name": "Allen Jackson Ministries",
+      "type": "Reality",
+      "genres": [
+        "Reality"
+      ],
+      "network": "TBN",
+      "official": "",
+      "season": 2027,
+      "number": 1,
+      "day": "2027-01-01",
+      "stamp": 1798817400.0,
+      "page": "https://www.tvmaze.com/episodes/3877455/allen-jackson-ministries-2027-01-01-episode-1",
+      "language": "English",
+      "section": "Season premieres"
+    },
+    {
+      "show": 86556,
+      "name": "Animal",
+      "type": "Scripted",
+      "genres": [
+        "Comedy"
+      ],
+      "network": "Netflix",
+      "official": "https://www.netflix.com/title/81711034",
+      "season": 2,
+      "number": 10,
+      "day": "2027-01-01",
+      "stamp": 1798804800.0,
+      "page": "https://www.tvmaze.com/episodes/3877712/animal-2x10-if-it-rains-let-it-rain",
+      "language": "Spanish",
+      "section": "Season premieres"
+    },
+    {
+      "show": 96815,
+      "name": "Cómo perderlo todo",
+      "type": "Scripted",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "network": "Netflix",
+      "official": "https://www.netflix.com/title/81911783",
+      "season": 1,
+      "number": 12,
+      "day": "2027-01-01",
+      "stamp": 1798804800.0,
+      "page": "https://www.tvmaze.com/episodes/3877723/como-perderlo-todo-1x12-sagitario",
+      "language": "Spanish",
+      "section": "Series premieres"
+    },
+    {
+      "show": 78665,
+      "name": "Dexter: Resurrection",
+      "type": "Scripted",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "network": "Paramount+",
+      "official": "https://www.paramountplus.com/shows/dexter-resurrection/",
+      "season": 2,
+      "number": 10,
+      "day": "2027-01-01",
+      "stamp": 1798804800.0,
+      "page": "https://www.tvmaze.com/episodes/3791179/dexter-resurrection-2x10-now-you-see-me",
       "language": "English",
       "section": "New episodes"
+    },
+    {
+      "show": 85216,
+      "name": "Frisco King",
+      "type": "Scripted",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Crime"
+      ],
+      "network": "Paramount+",
+      "official": "https://www.paramountplus.com/shows/frisco-king/",
+      "season": 1,
+      "number": 4,
+      "day": "2027-01-01",
+      "stamp": 1798804800.0,
+      "page": "https://www.tvmaze.com/episodes/3789733/frisco-king-1x04-where-dreams-come",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 96267,
+      "name": "Mark Rober's SCHOOLED!",
+      "type": "Reality",
+      "genres": [
+        "Reality"
+      ],
+      "network": "Netflix",
+      "official": "",
+      "season": 1,
+      "number": 4,
+      "day": "2027-01-01",
+      "stamp": 1798804800.0,
+      "page": "https://www.tvmaze.com/episodes/3844367/mark-robers-schooled-1x04-detention-snow-day",
+      "language": "English",
+      "section": "Series premieres"
+    },
+    {
+      "show": 75360,
+      "name": "The Twin",
+      "type": "Scripted",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "network": "Netflix",
+      "official": "https://www.netflix.com/title/81699678",
+      "season": 1,
+      "number": 6,
+      "day": "2027-01-01",
+      "stamp": 1798804800.0,
+      "page": "https://www.tvmaze.com/episodes/3873599/the-twin-1x06-episode-6",
+      "language": "English",
+      "section": "Series premieres"
+    },
+    {
+      "show": 36672,
+      "name": "Yellowjackets",
+      "type": "Scripted",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Supernatural"
+      ],
+      "network": "Paramount+",
+      "official": "",
+      "season": 4,
+      "number": 7,
+      "day": "2027-01-01",
+      "stamp": 1798804800.0,
+      "page": "https://www.tvmaze.com/episodes/3817394/yellowjackets-4x07-oops-all-berries",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 10026,
+      "name": "Dick Clark's New Year's Rockin' Eve with Ryan Seacrest",
+      "type": "Variety",
+      "genres": [
+        "Variety"
+      ],
+      "network": "ABC",
+      "official": "https://abc.com/shows/new-years-rockin-eve",
+      "season": 2026,
+      "number": 5,
+      "day": "2027-01-01",
+      "stamp": 1798788600.0,
+      "page": "https://www.tvmaze.com/episodes/3849197/dick-clarks-new-years-rockin-eve-with-ryan-seacrest-2026-12-31-dick-clarks-new-years-rockin-eve-with-ryan-seacrest-2027-part-3",
+      "language": "English",
+      "section": "Season premieres"
+    },
+    {
+      "show": 11017,
+      "name": "New Year's Eve Live with Anderson Cooper and Andy Cohen",
+      "type": "Variety",
+      "genres": [
+        "Variety"
+      ],
+      "network": "CNN",
+      "official": "",
+      "season": 2026,
+      "number": 2,
+      "day": "2027-01-01",
+      "stamp": 1798781400.0,
+      "page": "https://www.tvmaze.com/episodes/3866055/new-years-eve-live-with-anderson-cooper-and-andy-cohen-2026-12-31-new-years-eve-live-with-sara-sidner-and-cari-champion",
+      "language": "English",
+      "section": "Season premieres"
+    },
+    {
+      "show": 23457,
+      "name": "A Toast to...",
+      "type": "Variety",
+      "genres": [
+        "Family",
+        "Music"
+      ],
+      "network": "NBC",
+      "official": "",
+      "season": 2026,
+      "number": 1,
+      "day": "2026-12-31",
+      "stamp": 1798774200.0,
+      "page": "https://www.tvmaze.com/episodes/3824003/a-toast-to-2026-12-31-a-toast-to-2026",
+      "language": "English",
+      "section": "Season premieres"
+    },
+    {
+      "show": 63875,
+      "name": "New Year's Eve Live: Nashville's Big Bash",
+      "type": "Variety",
+      "genres": [
+        "Music"
+      ],
+      "network": "CBS",
+      "official": "",
+      "season": 2026,
+      "number": 2,
+      "day": "2026-12-31",
+      "stamp": 1798774200.0,
+      "page": "https://www.tvmaze.com/episodes/3793776/new-years-eve-live-nashvilles-big-bash-2026-12-31-new-years-eve-live-nashvilles-big-bash-part-2",
+      "language": "English",
+      "section": "Season premieres"
+    },
+    {
+      "show": 96757,
+      "name": "Abilene",
+      "type": "Scripted",
+      "genres": [
+        "Drama"
+      ],
+      "network": "Great American Pure Flix",
+      "official": "",
+      "season": 1,
+      "number": 1,
+      "day": "2026-12-31",
+      "stamp": 1798765200.0,
+      "page": "https://www.tvmaze.com/episodes/3872544/abilene-1x01-fair-haven",
+      "language": "English",
+      "section": "Series premieres"
     },
     {
       "show": 95352,
@@ -1549,7 +1787,7 @@
       "number": 16,
       "day": "2026-12-29",
       "stamp": 1798545600.0,
-      "page": "https://www.tvmaze.com/episodes/3870339/tyler-perrys-ruthless-6x16-episode-16",
+      "page": "https://www.tvmaze.com/episodes/3870339/tyler-perrys-ruthless-6x16-guess-whos-coming-to-the-wedding",
       "language": "English",
       "section": "New episodes"
     },
@@ -1951,23 +2189,6 @@
       "section": "New episodes"
     },
     {
-      "show": 85487,
-      "name": "Batman Exordium",
-      "type": "Animation",
-      "genres": [
-        "Animation"
-      ],
-      "network": "YouTube",
-      "official": "",
-      "season": 1,
-      "number": 2,
-      "day": "2026-12-27",
-      "stamp": 1798372800.0,
-      "page": "https://www.tvmaze.com/episodes/3842893/batman-exordium-1x02-ch2-ashes-to-empiricism",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
       "show": 18876,
       "name": "Good Morning America: Weekend Edition",
       "type": "Variety",
@@ -2314,44 +2535,6 @@
       "section": "New episodes"
     },
     {
-      "show": 78665,
-      "name": "Dexter: Resurrection",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ],
-      "network": "Paramount+",
-      "official": "https://www.paramountplus.com/shows/dexter-resurrection/",
-      "season": 2,
-      "number": 9,
-      "day": "2026-12-25",
-      "stamp": 1798200000.0,
-      "page": "https://www.tvmaze.com/episodes/3791170/dexter-resurrection-2x09-credit-where-credit-is-due",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 85216,
-      "name": "Frisco King",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Comedy",
-        "Crime"
-      ],
-      "network": "Paramount+",
-      "official": "https://www.paramountplus.com/shows/frisco-king/",
-      "season": 1,
-      "number": 3,
-      "day": "2026-12-25",
-      "stamp": 1798200000.0,
-      "page": "https://www.tvmaze.com/episodes/3789732/frisco-king-1x03-slow-ride",
-      "language": "English",
-      "section": "Series premieres"
-    },
-    {
       "show": 68803,
       "name": "Harry Potter",
       "type": "Scripted",
@@ -2368,25 +2551,6 @@
       "page": "https://www.tvmaze.com/episodes/3842044/harry-potter-1x02-the-sorting-hat",
       "language": "English",
       "section": "Series premieres"
-    },
-    {
-      "show": 36672,
-      "name": "Yellowjackets",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Horror",
-        "Supernatural"
-      ],
-      "network": "Paramount+",
-      "official": "",
-      "season": 4,
-      "number": 6,
-      "day": "2026-12-25",
-      "stamp": 1798200000.0,
-      "page": "https://www.tvmaze.com/episodes/3817393/yellowjackets-4x06-other-ty",
-      "language": "English",
-      "section": "New episodes"
     },
     {
       "show": 95765,
@@ -2702,6 +2866,23 @@
       "day": "2026-12-22",
       "stamp": 1797987600.0,
       "page": "https://www.tvmaze.com/episodes/3809676/beat-bobby-flay-holiday-throwdown-5x06-bahhh-humbug",
+      "language": "English",
+      "section": "New episodes"
+    },
+    {
+      "show": 10046,
+      "name": "Road to the NHL Winter Classic",
+      "type": "Documentary",
+      "genres": [
+        "Sports"
+      ],
+      "network": "TNT",
+      "official": "",
+      "season": 13,
+      "number": 3,
+      "day": "2026-12-22",
+      "stamp": 1797980400.0,
+      "page": "https://www.tvmaze.com/episodes/3877737/road-to-the-nhl-winter-classic-13x03-episode-3",
       "language": "English",
       "section": "New episodes"
     },
@@ -3317,432 +3498,6 @@
       "stamp": 1797656400.0,
       "page": "https://www.tvmaze.com/episodes/3806696/mujeres-asesinas-4x08-reyna",
       "language": "Spanish",
-      "section": "New episodes"
-    },
-    {
-      "show": 96261,
-      "name": "Breaking Alcatraz: New Evidence",
-      "type": "Documentary",
-      "genres": [
-        "Documentary"
-      ],
-      "network": "Discovery",
-      "official": "",
-      "season": 1,
-      "number": 3,
-      "day": "2026-12-18",
-      "stamp": 1797652920.0,
-      "page": "https://www.tvmaze.com/episodes/3844237/breaking-alcatraz-new-evidence-1x03-the-dna-breakthrough",
-      "language": "English",
-      "section": "Series premieres"
-    },
-    {
-      "show": 82705,
-      "name": "Boston Blue",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "network": "CBS",
-      "official": "https://www.cbs.com/shows/boston-blue/",
-      "season": 2,
-      "number": 8,
-      "day": "2026-12-18",
-      "stamp": 1797649200.0,
-      "page": "https://www.tvmaze.com/episodes/3796972/boston-blue-2x08-chaos",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 8752,
-      "name": "Craft in America",
-      "type": "Documentary",
-      "genres": [
-        "Documentary"
-      ],
-      "network": "PBS",
-      "official": "",
-      "season": 17,
-      "number": 4,
-      "day": "2026-12-18",
-      "stamp": 1797649200.0,
-      "page": "https://www.tvmaze.com/episodes/3612909/craft-in-america-17x04-south",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 77768,
-      "name": "The Rainmaker",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Legal"
-      ],
-      "network": "USA Network",
-      "official": "",
-      "season": 2,
-      "number": 10,
-      "day": "2026-12-18",
-      "stamp": 1797649200.0,
-      "page": "https://www.tvmaze.com/episodes/3717543/the-rainmaker-2x10-who-you-are",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 95603,
-      "name": "American Mayhem",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "Paramount Network",
-      "official": "",
-      "season": 1,
-      "number": 14,
-      "day": "2026-12-18",
-      "stamp": 1797647400.0,
-      "page": "https://www.tvmaze.com/episodes/3871545/american-mayhem-1x14-collateral-damage",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 2459,
-      "name": "Diners, Drive-Ins and Dives",
-      "type": "Reality",
-      "genres": [
-        "Food",
-        "Travel"
-      ],
-      "network": "Food Network",
-      "official": "",
-      "season": 2026,
-      "number": 22,
-      "day": "2026-12-18",
-      "stamp": 1797645600.0,
-      "page": "https://www.tvmaze.com/episodes/3805445/diners-drive-ins-and-dives-2026-12-18-northwest-southeast",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 60339,
-      "name": "Fire Country",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Action"
-      ],
-      "network": "CBS",
-      "official": "https://www.cbs.com/shows/fire-country/",
-      "season": 5,
-      "number": 8,
-      "day": "2026-12-18",
-      "stamp": 1797645600.0,
-      "page": "https://www.tvmaze.com/episodes/3796970/fire-country-5x08-let-it-burn",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 10260,
-      "name": "My Lottery Dream Home",
-      "type": "Reality",
-      "genres": [
-        "DIY"
-      ],
-      "network": "HGTV",
-      "official": "",
-      "season": 19,
-      "number": 21,
-      "day": "2026-12-18",
-      "stamp": 1797645600.0,
-      "page": "https://www.tvmaze.com/episodes/3855731/my-lottery-dream-home-19x21-dream-vacation-homes",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 45419,
-      "name": "The Circle",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "Hulu",
-      "official": "https://www.hulu.com/series/the-circle-9b7eb48e-e6a1-429a-a5af-6f7202b540d4",
-      "season": 8,
-      "number": 16,
-      "day": "2026-12-18",
-      "stamp": 1797645600.0,
-      "page": "https://www.tvmaze.com/episodes/3794046/the-circle-8x16-the-winners-circle",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 72615,
-      "name": "The UnBelievable with Dan Aykroyd",
-      "type": "Documentary",
-      "genres": [
-        "Mystery",
-        "History",
-        "Supernatural"
-      ],
-      "network": "History",
-      "official": "https://www.history.com/shows/the-unbelievable-with-dan-aykroyd",
-      "season": 4,
-      "number": 11,
-      "day": "2026-12-18",
-      "stamp": 1797645600.0,
-      "page": "https://www.tvmaze.com/episodes/3811817/the-unbelievable-with-dan-aykroyd-4x11-vicious-vengeance",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 702,
-      "name": "Gold Rush",
-      "type": "Reality",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Nature"
-      ],
-      "network": "Discovery",
-      "official": "",
-      "season": 17,
-      "number": 12,
-      "day": "2026-12-18",
-      "stamp": 1797642000.0,
-      "page": "https://www.tvmaze.com/episodes/3844139/gold-rush-17x12-catch-tony-if-you-can",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 8934,
-      "name": "Hollywood Christmas Parade",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "The CW",
-      "official": "",
-      "season": 2026,
-      "number": 1,
-      "day": "2026-12-18",
-      "stamp": 1797642000.0,
-      "page": "https://www.tvmaze.com/episodes/3797474/hollywood-christmas-parade-2026-12-18-the-94th-annual-hollywood-christmas-parade",
-      "language": "English",
-      "section": "Season premieres"
-    },
-    {
-      "show": 76568,
-      "name": "Sheriff Country",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "network": "CBS",
-      "official": "https://www.cbs.com/shows/sheriff-country/",
-      "season": 2,
-      "number": 8,
-      "day": "2026-12-18",
-      "stamp": 1797642000.0,
-      "page": "https://www.tvmaze.com/episodes/3796966/sheriff-country-2x08-justice-delayed",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 43708,
-      "name": "Spidey and His Amazing Friends",
-      "type": "Animation",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Children"
-      ],
-      "network": "Disney Junior",
-      "official": "",
-      "season": 5,
-      "number": 24,
-      "day": "2026-12-18",
-      "stamp": 1797597900.0,
-      "page": "https://www.tvmaze.com/episodes/3859442/spidey-and-his-amazing-friends-5x24-a-watery-webs-rescue",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 88484,
-      "name": "Awkwafina: The Unlikely Cook",
-      "type": "Reality",
-      "genres": [
-        "Food"
-      ],
-      "network": "Apple TV",
-      "official": "https://tv.apple.com/us/show/awkwafina-the-unlikely-cook/umc.cmc.1fhnal2vix2077ouh1hjy2eoc",
-      "season": 1,
-      "number": 8,
-      "day": "2026-12-18",
-      "stamp": 1797595200.0,
-      "page": "https://www.tvmaze.com/episodes/3803475/awkwafina-the-unlikely-cook-1x08-opening-night",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 95592,
-      "name": "Infamia",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "network": "HBO Max",
-      "official": "https://www.hbomax.com/es/es/show/1a72bd11-073e-482f-8c39-961c0119386c",
-      "season": 1,
-      "number": 6,
-      "day": "2026-12-18",
-      "stamp": 1797595200.0,
-      "page": "https://www.tvmaze.com/episodes/3816377/infamia-1x06-infamia",
-      "language": "Spanish",
-      "section": "New episodes"
-    },
-    {
-      "show": 95766,
-      "name": "Living the Dream",
-      "type": "Animation",
-      "genres": [
-        "Comedy"
-      ],
-      "network": "Netflix",
-      "official": "https://www.netflix.com/title/81682772",
-      "season": 1,
-      "number": 8,
-      "day": "2026-12-18",
-      "stamp": 1797595200.0,
-      "page": "https://www.tvmaze.com/episodes/3868163/living-the-dream-1x08-make-or-break",
-      "language": "English",
-      "section": "Series premieres"
-    },
-    {
-      "show": 93005,
-      "name": "Más allá de la sociedad",
-      "type": "Documentary",
-      "genres": [
-        "History"
-      ],
-      "network": "Netflix",
-      "official": "https://www.netflix.com/title/81947561",
-      "season": 1,
-      "number": 3,
-      "day": "2026-12-18",
-      "stamp": 1797595200.0,
-      "page": "https://www.tvmaze.com/episodes/3868236/mas-alla-de-la-sociedad-1x03-el-cuentito",
-      "language": "Spanish",
-      "section": "Series premieres"
-    },
-    {
-      "show": 94514,
-      "name": "Pac-Man: Snack Breaks",
-      "type": "Animation",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "network": "YouTube",
-      "official": "",
-      "season": 1,
-      "number": 8,
-      "day": "2026-12-18",
-      "stamp": 1797595200.0,
-      "page": "https://www.tvmaze.com/episodes/3868369/pac-man-snack-breaks-1x08-chompmas-carol",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 95753,
-      "name": "Raising the Cannons",
-      "type": "Reality",
-      "genres": [
-        "Reality"
-      ],
-      "network": "Netflix",
-      "official": "https://www.netflix.com/title/82096356",
-      "season": 1,
-      "number": 8,
-      "day": "2026-12-18",
-      "stamp": 1797595200.0,
-      "page": "https://www.tvmaze.com/episodes/3868176/raising-the-cannons-1x08-valentines-day",
-      "language": "English",
-      "section": "Series premieres"
-    },
-    {
-      "show": 93940,
-      "name": "Strawberry Shortcake's Bake Shop",
-      "type": "Animation",
-      "genres": [
-        "Animation"
-      ],
-      "network": "YouTube",
-      "official": "",
-      "season": 1,
-      "number": 7,
-      "day": "2026-12-18",
-      "stamp": 1797595200.0,
-      "page": "https://www.tvmaze.com/episodes/3865747/strawberry-shortcakes-bake-shop-1x07-episode-7",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 93859,
-      "name": "Teeny Mutant Ninja Turtles",
-      "type": "Animation",
-      "genres": [
-        "Animation"
-      ],
-      "network": "YouTube",
-      "official": "",
-      "season": 1,
-      "number": 19,
-      "day": "2026-12-18",
-      "stamp": 1797595200.0,
-      "page": "https://www.tvmaze.com/episodes/3867147/teeny-mutant-ninja-turtles-1x19-episode-19",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 59344,
-      "name": "Tulsa King",
-      "type": "Scripted",
-      "genres": [
-        "Drama",
-        "Comedy",
-        "Crime"
-      ],
-      "network": "Paramount+",
-      "official": "https://www.paramountplus.com/shows/tulsa-king/",
-      "season": 4,
-      "number": 10,
-      "day": "2026-12-18",
-      "stamp": 1797595200.0,
-      "page": "https://www.tvmaze.com/episodes/3743598/tulsa-king-4x10-exit-interview",
-      "language": "English",
-      "section": "New episodes"
-    },
-    {
-      "show": 80304,
-      "name": "Toon In with Me",
-      "type": "Scripted",
-      "genres": [
-        "Comedy",
-        "Children"
-      ],
-      "network": "Me-TV",
-      "official": "",
-      "season": 6,
-      "number": 208,
-      "day": "2026-12-18",
-      "stamp": 1797591600.0,
-      "page": "https://www.tvmaze.com/episodes/3871136/toon-in-with-me-6x208-holiday-hacks",
-      "language": "English",
       "section": "New episodes"
     }
   ]

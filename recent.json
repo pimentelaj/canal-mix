@@ -299,19 +299,6 @@
     "feed": "hoai"
   },
   {
-    "id": "dn.2026-12-17",
-    "name": "Democracy Now! - 2026-12-17",
-    "url": "https://dts.podtrac.com/redirect.mp4/democracynow.cachefly.net/democracynow/video-podcast/dn2026-1217.mp4",
-    "evidence": "https://www.democracynow.org/shows/2026/12/17",
-    "duration": 3540,
-    "group": "episode",
-    "via": "democracy",
-    "language": "English",
-    "date": "2026-12-17",
-    "license": "CC BY-NC-ND 3.0 US",
-    "feed": "dn"
-  },
-  {
     "id": "twit.ww.1014",
     "name": "Windows Weekly #1014 - No Touching! - IIS Vulnerability, Microsoft Store Awards 2026, & VSR (2026-12-16)",
     "url": "https://pscrb.fm/rss/p/mgln.ai/e/294/clrtpod.com/m/cdn.twit.tv/video/ww/ww1014/ww1014_h264m_1920x1080.mp4",

@@ -1,6 +1,6 @@
 # WEPA · Recent series
 
-**164 shows · 2026-12-18 to 2026-12-31 · Eastern time**
+**150 shows · 2026-12-19 to 2027-01-01 · Eastern time**
 
 [Recent films](CINEMA.md) · [Playable in Lit](GUIDE.md) · [Setup](README.md)
 
@@ -14,6 +14,10 @@ English and Spanish selections from U.S. and international web schedules. One ro
 
 | Air date | Show | Latest | Network or service | Type |
 |---|---|---|---|---|
+| 2027-01-01 | [Cómo perderlo todo](https://www.tvmaze.com/episodes/3877723/como-perderlo-todo-1x12-sagitario) | S01E12 | [Netflix](https://www.netflix.com/title/81911783) | Scripted · Spanish |
+| 2027-01-01 | [Mark Rober's SCHOOLED!](https://www.tvmaze.com/episodes/3844367/mark-robers-schooled-1x04-detention-snow-day) | S01E04 | Netflix | Reality · English |
+| 2027-01-01 | [The Twin](https://www.tvmaze.com/episodes/3873599/the-twin-1x06-episode-6) | S01E06 | [Netflix](https://www.netflix.com/title/81699678) | Scripted · English |
+| 2026-12-31 | [Abilene](https://www.tvmaze.com/episodes/3872544/abilene-1x01-fair-haven) | S01E01 | Great American Pure Flix | Scripted · English |
 | 2026-12-31 | [The Day](https://www.tvmaze.com/episodes/3824361/the-day-1x04-episode-4) | S01E04 | [Paramount+](https://www.paramountplus.com/shows/the-day/) | Scripted · English |
 | 2026-12-29 | [Quitters](https://www.tvmaze.com/episodes/3856826/quitters-1x02-the-rules) | S01E02 | Angel Studios | Scripted · English |
 | 2026-12-28 | [Rescue 911](https://www.tvmaze.com/episodes/3833975/rescue-911-1x01-suspended-semi) | S01E01 | Discovery | Reality · English |
@@ -21,18 +25,20 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-26 | [Animal Oddballs](https://www.tvmaze.com/episodes/3867722/animal-oddballs-1x03-scrappy-eaters) | S01E03 | National Geographic | Documentary · English |
 | 2026-12-26 | [Bad Girls Club: Unfinished Business](https://www.tvmaze.com/episodes/3875895/bad-girls-club-unfinished-business-1x04-breakfast-in-bed-part-2) | S01E04 | Fandango | Reality · English |
 | 2026-12-25 | [Knight Rider: Declassified](https://www.tvmaze.com/episodes/3623770/knight-rider-declassified-1x05-legacy-the-long-pursuit) | S01E05 | WheelHouse TV | Documentary · English |
-| 2026-12-25 | [Frisco King](https://www.tvmaze.com/episodes/3789732/frisco-king-1x03-slow-ride) | S01E03 | [Paramount+](https://www.paramountplus.com/shows/frisco-king/) | Scripted · English |
 | 2026-12-25 | [Harry Potter](https://www.tvmaze.com/episodes/3842044/harry-potter-1x02-the-sorting-hat) | S01E02 | [HBO Max](https://www.hbomax.com/show/9d3f89d6-da94-4780-88d1-d12a36887992) | Scripted · English |
 | 2026-12-19 | [Ho, Ho, Hold Up with Mrs. Claus](https://www.tvmaze.com/episodes/3872637/ho-ho-hold-up-with-mrs-claus-1x08-i-run-christmas-why-dont-i-feel-like-im-enough) | S01E08 | YouTube | Variety · English |
-| 2026-12-18 | [Breaking Alcatraz: New Evidence](https://www.tvmaze.com/episodes/3844237/breaking-alcatraz-new-evidence-1x03-the-dna-breakthrough) | S01E03 | Discovery | Documentary · English |
-| 2026-12-18 | [Living the Dream](https://www.tvmaze.com/episodes/3868163/living-the-dream-1x08-make-or-break) | S01E08 | [Netflix](https://www.netflix.com/title/81682772) | Animation · English |
-| 2026-12-18 | [Más allá de la sociedad](https://www.tvmaze.com/episodes/3868236/mas-alla-de-la-sociedad-1x03-el-cuentito) | S01E03 | [Netflix](https://www.netflix.com/title/81947561) | Documentary · Spanish |
-| 2026-12-18 | [Raising the Cannons](https://www.tvmaze.com/episodes/3868176/raising-the-cannons-1x08-valentines-day) | S01E08 | [Netflix](https://www.netflix.com/title/82096356) | Reality · English |
 
 ## Season premieres
 
 | Air date | Show | Latest | Network or service | Type |
 |---|---|---|---|---|
+| 2027-01-01 | [Days of Our Lives](https://www.tvmaze.com/episodes/3869087/days-of-our-lives-2027-01-01-ep-15544) | S2027E01 | [Peacock](https://www.peacocktv.com/stream-tv/days-of-our-lives) | Scripted · English |
+| 2027-01-01 | [Allen Jackson Ministries](https://www.tvmaze.com/episodes/3877455/allen-jackson-ministries-2027-01-01-episode-1) | S2027E01 | TBN | Reality · English |
+| 2027-01-01 | [Animal](https://www.tvmaze.com/episodes/3877712/animal-2x10-if-it-rains-let-it-rain) | S02E10 | [Netflix](https://www.netflix.com/title/81711034) | Scripted · Spanish |
+| 2027-01-01 | [Dick Clark's New Year's Rockin' Eve with Ryan Seacrest](https://www.tvmaze.com/episodes/3849197/dick-clarks-new-years-rockin-eve-with-ryan-seacrest-2026-12-31-dick-clarks-new-years-rockin-eve-with-ryan-seacrest-2027-part-3) | S2026E05 | [ABC](https://abc.com/shows/new-years-rockin-eve) | Variety · English |
+| 2027-01-01 | [New Year's Eve Live with Anderson Cooper and Andy Cohen](https://www.tvmaze.com/episodes/3866055/new-years-eve-live-with-anderson-cooper-and-andy-cohen-2026-12-31-new-years-eve-live-with-sara-sidner-and-cari-champion) | S2026E02 | CNN | Variety · English |
+| 2026-12-31 | [A Toast to...](https://www.tvmaze.com/episodes/3824003/a-toast-to-2026-12-31-a-toast-to-2026) | S2026E01 | NBC | Variety · English |
+| 2026-12-31 | [New Year's Eve Live: Nashville's Big Bash](https://www.tvmaze.com/episodes/3793776/new-years-eve-live-nashvilles-big-bash-2026-12-31-new-years-eve-live-nashvilles-big-bash-part-2) | S2026E02 | CBS | Variety · English |
 | 2026-12-30 | [Wife Swap: The Real Housewives Edition](https://www.tvmaze.com/episodes/3825306/wife-swap-the-real-housewives-edition-2x02-mommy-cheerest) | S02E02 | [Bravo](https://www.bravotv.com/wife-swap-the-real-housewives-edition) | Reality · English |
 | 2026-12-30 | [Expedition Unknown](https://www.tvmaze.com/episodes/3855539/expedition-unknown-18x01-biggest-american-treasure-hunt) | S18E01 | [Discovery](https://www.discovery.com/shows/expedition-unknown) | Reality · English |
 | 2026-12-30 | [The Later Daters](https://www.tvmaze.com/episodes/3875679/the-later-daters-2x06-episode-6) | S02E06 | [Netflix](https://www.netflix.com/title/81665880) | Reality · English |
@@ -48,13 +54,14 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-21 | [Anne Rice's Mayfair Witches](https://www.tvmaze.com/episodes/3785185/anne-rices-mayfair-witches-3x01-witch-city) | S03E01 | [AMC+](https://www.amc.com/shows/anne-rice-s-mayfair-witches--1059404) | Scripted · English |
 | 2026-12-21 | [Untold](https://www.tvmaze.com/episodes/3823372/untold-8x01-one-giant-upset) | S08E01 | [Netflix](https://www.netflix.com/untoldcollection) | Documentary · English |
 | 2026-12-19 | [Chibiverse](https://www.tvmaze.com/episodes/3871166/chibiverse-5x01-the-doof-that-ruined-christmas) | S05E01 | Disney Channel | Animation · English |
-| 2026-12-18 | [Hollywood Christmas Parade](https://www.tvmaze.com/episodes/3797474/hollywood-christmas-parade-2026-12-18-the-94th-annual-hollywood-christmas-parade) | S2026E01 | The CW | Reality · English |
 
 ## New episodes
 
 | Air date | Show | Latest | Network or service | Type |
 |---|---|---|---|---|
-| 2026-12-31 | [Days of Our Lives](https://www.tvmaze.com/episodes/3840792/days-of-our-lives-2026-12-31-ep-15543) | S2026E261 | [Peacock](https://www.peacocktv.com/stream-tv/days-of-our-lives) | Scripted · English |
+| 2027-01-01 | [Dexter: Resurrection](https://www.tvmaze.com/episodes/3791179/dexter-resurrection-2x10-now-you-see-me) | S02E10 | [Paramount+](https://www.paramountplus.com/shows/dexter-resurrection/) | Scripted · English |
+| 2027-01-01 | [Frisco King](https://www.tvmaze.com/episodes/3789733/frisco-king-1x04-where-dreams-come) | S01E04 | [Paramount+](https://www.paramountplus.com/shows/frisco-king/) | Scripted · English |
+| 2027-01-01 | [Yellowjackets](https://www.tvmaze.com/episodes/3817394/yellowjackets-4x07-oops-all-berries) | S04E07 | Paramount+ | Scripted · English |
 | 2026-12-31 | [El laberinto de las mariposas](https://www.tvmaze.com/episodes/3816421/el-laberinto-de-las-mariposas-1x08-episode-8) | S01E08 | AMC+ | Scripted · Spanish |
 | 2026-12-31 | [The Promised Land](https://www.tvmaze.com/episodes/3851535/the-promised-land-2x05-burden) | S02E05 | YouTube | Scripted · English |
 | 2026-12-30 | [Monsters Inside Me](https://www.tvmaze.com/episodes/3875723/monsters-inside-me-9x08-tba) | S09E08 | Discovery | Documentary · English |
@@ -86,7 +93,7 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-29 | [The Boulet Brothers' Dragula](https://www.tvmaze.com/episodes/3838314/the-boulet-brothers-dragula-7x10-the-grand-finale) | S07E10 | Shudder | Reality · English |
 | 2026-12-29 | [Celebrity Scares](https://www.tvmaze.com/episodes/3855671/celebrity-scares-1x02-ken-foree) | S01E02 | YouTube | Reality · English |
 | 2026-12-29 | [The Korean War](https://www.tvmaze.com/episodes/3875844/the-korean-war-2026-12-29-december-29-1952) | S2026E52 | YouTube | Documentary · English |
-| 2026-12-29 | [Tyler Perry's Ruthless](https://www.tvmaze.com/episodes/3870339/tyler-perrys-ruthless-6x16-episode-16) | S06E16 | [Paramount+](https://www.paramountplus.com/shows/tyler-perrys-ruthless/) | Scripted · English |
+| 2026-12-29 | [Tyler Perry's Ruthless](https://www.tvmaze.com/episodes/3870339/tyler-perrys-ruthless-6x16-guess-whos-coming-to-the-wedding) | S06E16 | [Paramount+](https://www.paramountplus.com/shows/tyler-perrys-ruthless/) | Scripted · English |
 | 2026-12-28 | [Harlan Coben's Final Twist](https://www.tvmaze.com/episodes/3824944/harlan-cobens-final-twist-2x12-a-voice-silenced) | S02E12 | [CBS](https://www.cbs.com/shows/harlan-cobens-final-twist/) | Documentary · English |
 | 2026-12-28 | [Hunt for Love: Between the Sheets](https://www.tvmaze.com/episodes/3873831/hunt-for-love-between-the-sheets-2x13-the-girl-who-came-knocking) | S02E13 | TLC | Reality · English |
 | 2026-12-28 | [90 Day: Hunt for Love](https://www.tvmaze.com/episodes/3855042/90-day-hunt-for-love-2x13-the-girl-who-came-knocking) | S02E13 | [TLC](https://www.tlc.com/shows/90-day-hunt-for-love) | Reality · English |
@@ -104,7 +111,6 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-27 | [Baddies USA](https://www.tvmaze.com/episodes/3839703/baddies-usa-3x09-detroit-we-outside) | S03E09 | Zeus | Reality · English |
 | 2026-12-27 | [The Simpsons](https://www.tvmaze.com/episodes/3848577/the-simpsons-38x13-lock-stock-and-one-stupid-narrator) | S38E13 | FOX | Animation · English |
 | 2026-12-27 | [Baddies Gone Wild: Cancun](https://www.tvmaze.com/episodes/3873829/baddies-gone-wild-cancun-1x16-there-are-gifts) | S01E16 | Zeus | Reality · English |
-| 2026-12-27 | [Batman Exordium](https://www.tvmaze.com/episodes/3842893/batman-exordium-1x02-ch2-ashes-to-empiricism) | S01E02 | YouTube | Animation · English |
 | 2026-12-27 | [Good Morning America: Weekend Edition](https://www.tvmaze.com/episodes/3865991/good-morning-america-weekend-edition-2026-12-27-dec-27-2026) | S2026E104 | [ABC](https://abc.com/shows/good-morning-america) | Variety · English |
 | 2026-12-27 | [Fashion Forward](https://www.tvmaze.com/episodes/3839644/fashion-forward-4x80-episode-80) | S04E80 | Ovation | Reality · English |
 | 2026-12-26 | [Ainsley McGregor Mysteries](https://www.tvmaze.com/episodes/3681759/ainsley-mcgregor-mysteries-2026-12-26-a-case-for-the-model-maker) | S2026E02 | Great American Pure Flix | Scripted · English |
@@ -121,8 +127,6 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-25 | [P-Valley](https://www.tvmaze.com/episodes/3844229/p-valley-3x05-eclipse) | S03E05 | [STARZ](https://www.starz.com/us/en/series/p-valley/46156) | Scripted · English |
 | 2026-12-25 | [Inside the College Football Playoff](https://www.tvmaze.com/episodes/3850195/inside-the-college-football-playoff-8x02-every-decision-matters) | S08E02 | [ESPN+](https://www.espn.com/watch/catalog/590dc3f9-139f-4adf-9954-6d4380e4138f/inside-the-college-football-playoff) | Documentary · English |
 | 2026-12-25 | [Ancient Civilizations](https://www.tvmaze.com/episodes/3872717/ancient-civilizations-8x05-dating-of-ancient-events) | S08E05 | Gaia | Documentary · English |
-| 2026-12-25 | [Dexter: Resurrection](https://www.tvmaze.com/episodes/3791170/dexter-resurrection-2x09-credit-where-credit-is-due) | S02E09 | [Paramount+](https://www.paramountplus.com/shows/dexter-resurrection/) | Scripted · English |
-| 2026-12-25 | [Yellowjackets](https://www.tvmaze.com/episodes/3817393/yellowjackets-4x06-other-ty) | S04E06 | Paramount+ | Scripted · English |
 | 2026-12-24 | [My Favorite Murder](https://www.tvmaze.com/episodes/3824817/my-favorite-murder-1x04-brooklyn) | S01E04 | HBO | Documentary · English |
 | 2026-12-24 | [Astartes](https://www.tvmaze.com/episodes/3870281/astartes-2x02-episode-2) | S02E02 | Warhammer+ | Animation · English |
 | 2026-12-24 | [Dessert Person with Claire Saffitz](https://www.tvmaze.com/episodes/3873076/dessert-person-with-claire-saffitz-16x39-perfect-savory-scones) | S16E39 | YouTube | Reality · English |
@@ -139,6 +143,7 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-22 | [The Golden Life](https://www.tvmaze.com/episodes/3838320/the-golden-life-1x10-tequila-for-world-peace) | S01E10 | E! | Reality · English |
 | 2026-12-22 | [The Curse of Oak Island](https://www.tvmaze.com/episodes/3811831/the-curse-of-oak-island-14x07-on-the-button) | S14E07 | [History](https://www.history.com/shows/the-curse-of-oak-island) | Reality · English |
 | 2026-12-22 | [Beat Bobby Flay: Holiday Throwdown](https://www.tvmaze.com/episodes/3809676/beat-bobby-flay-holiday-throwdown-5x06-bahhh-humbug) | S05E06 | [Food Network](https://www.foodnetwork.com/shows/beat-bobby-flay-holiday-throwdown) | Reality · English |
+| 2026-12-22 | [Road to the NHL Winter Classic](https://www.tvmaze.com/episodes/3877737/road-to-the-nhl-winter-classic-13x03-episode-3) | S13E03 | TNT | Documentary · English |
 | 2026-12-22 | [Honest Trailers](https://www.tvmaze.com/episodes/3874118/honest-trailers-2026-12-22-little-shop-of-horrors) | S2026E49 | YouTube | Scripted · English |
 | 2026-12-21 | [Whiskin' It All with Ms. Pat](https://www.tvmaze.com/episodes/3867237/whiskin-it-all-with-ms-pat-1x06-thou-shalt-eat) | S01E06 | VH1 | Reality · English |
 | 2026-12-21 | [Fatal Attraction](https://www.tvmaze.com/episodes/3858336/fatal-attraction-17x24-when-rumors-run-wild) | S17E24 | TV One | Documentary · English |
@@ -169,25 +174,6 @@ English and Spanish selections from U.S. and international web schedules. One ro
 | 2026-12-19 | [MotorWeek](https://www.tvmaze.com/episodes/3871315/motorweek-46x15-2026-lexus-is-350-f-sport-2027-ram-1500-trx-srt) | S46E15 | PBS | Reality · English |
 | 2026-12-19 | [We Baby Bears](https://www.tvmaze.com/episodes/3637592/we-baby-bears-2x39-the-box-and-the-fox) | S02E39 | [Cartoon Network](https://www.cartoonnetwork.com/video/We-Baby-Bears/index.html) | Animation · English |
 | 2026-12-19 | [Mujeres Asesinas](https://www.tvmaze.com/episodes/3806696/mujeres-asesinas-4x08-reyna) | S04E08 | [ViX](https://vix.com/es-es/detail/series-3974) | Scripted · Spanish |
-| 2026-12-18 | [Boston Blue](https://www.tvmaze.com/episodes/3796972/boston-blue-2x08-chaos) | S02E08 | [CBS](https://www.cbs.com/shows/boston-blue/) | Scripted · English |
-| 2026-12-18 | [Craft in America](https://www.tvmaze.com/episodes/3612909/craft-in-america-17x04-south) | S17E04 | PBS | Documentary · English |
-| 2026-12-18 | [The Rainmaker](https://www.tvmaze.com/episodes/3717543/the-rainmaker-2x10-who-you-are) | S02E10 | USA Network | Scripted · English |
-| 2026-12-18 | [American Mayhem](https://www.tvmaze.com/episodes/3871545/american-mayhem-1x14-collateral-damage) | S01E14 | Paramount Network | Reality · English |
-| 2026-12-18 | [Diners, Drive-Ins and Dives](https://www.tvmaze.com/episodes/3805445/diners-drive-ins-and-dives-2026-12-18-northwest-southeast) | S2026E22 | Food Network | Reality · English |
-| 2026-12-18 | [Fire Country](https://www.tvmaze.com/episodes/3796970/fire-country-5x08-let-it-burn) | S05E08 | [CBS](https://www.cbs.com/shows/fire-country/) | Scripted · English |
-| 2026-12-18 | [My Lottery Dream Home](https://www.tvmaze.com/episodes/3855731/my-lottery-dream-home-19x21-dream-vacation-homes) | S19E21 | HGTV | Reality · English |
-| 2026-12-18 | [The Circle](https://www.tvmaze.com/episodes/3794046/the-circle-8x16-the-winners-circle) | S08E16 | [Hulu](https://www.hulu.com/series/the-circle-9b7eb48e-e6a1-429a-a5af-6f7202b540d4) | Reality · English |
-| 2026-12-18 | [The UnBelievable with Dan Aykroyd](https://www.tvmaze.com/episodes/3811817/the-unbelievable-with-dan-aykroyd-4x11-vicious-vengeance) | S04E11 | [History](https://www.history.com/shows/the-unbelievable-with-dan-aykroyd) | Documentary · English |
-| 2026-12-18 | [Gold Rush](https://www.tvmaze.com/episodes/3844139/gold-rush-17x12-catch-tony-if-you-can) | S17E12 | Discovery | Reality · English |
-| 2026-12-18 | [Sheriff Country](https://www.tvmaze.com/episodes/3796966/sheriff-country-2x08-justice-delayed) | S02E08 | [CBS](https://www.cbs.com/shows/sheriff-country/) | Scripted · English |
-| 2026-12-18 | [Spidey and His Amazing Friends](https://www.tvmaze.com/episodes/3859442/spidey-and-his-amazing-friends-5x24-a-watery-webs-rescue) | S05E24 | Disney Junior | Animation · English |
-| 2026-12-18 | [Awkwafina: The Unlikely Cook](https://www.tvmaze.com/episodes/3803475/awkwafina-the-unlikely-cook-1x08-opening-night) | S01E08 | [Apple TV](https://tv.apple.com/us/show/awkwafina-the-unlikely-cook/umc.cmc.1fhnal2vix2077ouh1hjy2eoc) | Reality · English |
-| 2026-12-18 | [Infamia](https://www.tvmaze.com/episodes/3816377/infamia-1x06-infamia) | S01E06 | [HBO Max](https://www.hbomax.com/es/es/show/1a72bd11-073e-482f-8c39-961c0119386c) | Scripted · Spanish |
-| 2026-12-18 | [Pac-Man: Snack Breaks](https://www.tvmaze.com/episodes/3868369/pac-man-snack-breaks-1x08-chompmas-carol) | S01E08 | YouTube | Animation · English |
-| 2026-12-18 | [Strawberry Shortcake's Bake Shop](https://www.tvmaze.com/episodes/3865747/strawberry-shortcakes-bake-shop-1x07-episode-7) | S01E07 | YouTube | Animation · English |
-| 2026-12-18 | [Teeny Mutant Ninja Turtles](https://www.tvmaze.com/episodes/3867147/teeny-mutant-ninja-turtles-1x19-episode-19) | S01E19 | YouTube | Animation · English |
-| 2026-12-18 | [Tulsa King](https://www.tvmaze.com/episodes/3743598/tulsa-king-4x10-exit-interview) | S04E10 | [Paramount+](https://www.paramountplus.com/shows/tulsa-king/) | Scripted · English |
-| 2026-12-18 | [Toon In with Me](https://www.tvmaze.com/episodes/3871136/toon-in-with-me-6x208-holiday-hacks) | S06E208 | Me-TV | Scripted · English |
 
 ---
 
